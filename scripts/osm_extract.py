@@ -2,7 +2,7 @@
 
 In:  data/raw/osm/osm_kalymnos_<date>.json (latest), data/reference/sectors_boltbeta.csv,
      data/reference/name_aliases.csv
-Out: data/interim/osm/{crags,parking,paths}.geojson   (source = "osm", rank 5)
+Out: data/interim/osm/{crags,parking}.geojson   (source = "osm", rank 5)
      data/interim/osm/route_nodes.geojson             (route start points, for context)
 
 Everything here is a draft. Higher-priority sources (guidebook first) override it in
@@ -13,8 +13,8 @@ Crag geometry, best first (`geom_method`):
   line_buffer  open way along the cliff foot, buffered 12 m
   routes_hull  convex hull of the crag's route start points, buffered 12 m
   point_buffer single OSM point, buffered 25 m (location only)
-Paths: shortest walk on the OSM network from the nearest parking spot to each crag;
-roads cost 3x footpaths so approaches prefer trails.
+Approach paths are built later by approach_paths.py (they need the guidebook parking).
+build_graph() here is reused there.
 """
 from __future__ import annotations
 
@@ -23,11 +23,10 @@ import datetime as dt
 import json
 from collections import defaultdict
 
-import networkx as nx
+import networkx as nx  # used by build_graph
 from pyproj import Transformer
-from shapely import STRtree
-from shapely.geometry import LineString, MultiPoint, Point, Polygon, mapping, shape
-from shapely.ops import nearest_points, transform, unary_union
+from shapely.geometry import LineString, MultiPoint, Point, Polygon, mapping
+from shapely.ops import transform, unary_union
 
 from common import INTERIM, METRIC_EPSG, RAW, REFERENCE, island_of, norm, round_coords, slug, write_fc
 
@@ -37,9 +36,6 @@ INV = Transformer.from_crs(METRIC_EPSG, 4326, always_xy=True).transform
 METHOD_RANK = {"outline": 0, "line_buffer": 1, "routes_hull": 2, "point_buffer": 3}
 FOOT = {"path", "footway", "steps", "track", "bridleway", "pedestrian"}
 ROAD_COST = 3.0
-SNAP_PARKING_M = 150
-SNAP_CRAG_M = 150
-MAX_APPROACH_M = 5000
 
 
 def to_m(g):
@@ -204,64 +200,6 @@ def build_graph(elements):
     return G
 
 
-def build_paths(G, parking_m, crags_m):
-    nodes = list(G.nodes)
-    tree = STRtree([Point(n) for n in nodes])
-
-    def snap(geom, maxd):
-        i = tree.query_nearest(geom, max_distance=maxd)
-        return nodes[i[0]] if len(i) else None
-
-    src = {}
-    for pid, p in parking_m:
-        n = snap(p, SNAP_PARKING_M)
-        if n is not None:
-            src.setdefault(n, pid)
-    if not src:
-        return [], {}
-    dist, paths = nx.multi_source_dijkstra(G, set(src), weight="cost", cutoff=MAX_APPROACH_M * ROAD_COST)
-
-    parking_pt = dict(parking_m)
-    feats, status = [], {}
-    for cid, cg in crags_m.items():
-        end = snap(cg, SNAP_CRAG_M)
-        if end is None or end not in paths:
-            status[cid] = "no_network_near_crag" if end is None else "no_parking_reachable"
-            continue
-        route = paths[end]
-        pid = src[route[0]]
-        line = [(parking_pt[pid].x, parking_pt[pid].y), *route]
-        crag_pt = nearest_points(cg, Point(route[-1]))[0]
-        line.append((crag_pt.x, crag_pt.y))
-        line = [p for i, p in enumerate(line) if i == 0 or p != line[i - 1]]
-        if len(line) < 2:
-            status[cid] = "parking_at_crag"
-            continue
-        ls = LineString(line)
-        edges = list(zip(route, route[1:]))
-        foot_m = sum(G[a][b]["length"] for a, b in edges if G[a][b]["foot"])
-        road_m = sum(G[a][b]["length"] for a, b in edges if not G[a][b]["foot"])
-        flag = "ok" if ls.length <= MAX_APPROACH_M else "too_long_check"
-        status[cid] = flag
-        feats.append({
-            "type": "Feature",
-            "geometry": round_coords(mapping(to_ll(ls))),
-            "properties": {
-                "path_id": f"{pid}__{cid}",
-                "from_parking": pid,
-                "to_crag": cid,
-                "length_m": round(ls.length),
-                "footpath_m": round(foot_m),
-                "road_m": round(road_m),
-                "walk_min_est": round(ls.length / 1000 / 3.5 * 60),  # flat-ish 3.5 km/h, no elevation yet
-                "check": flag,
-                "source": "osm",
-                "date_mapped": TODAY,
-            },
-        })
-    return feats, status
-
-
 def build_route_nodes(elements):
     feats = []
     for el in elements:
@@ -282,22 +220,16 @@ def main():
 
     crags, crags_m = build_crags(elements, nodes_by_id)
     parking, parking_m = build_parking(elements)
-    G = build_graph(elements)
-    paths, status = build_paths(G, parking_m, crags_m)
-    for f in crags:
-        f["properties"]["path_status"] = status.get(f["properties"]["crag_id"], "no_parking_reachable")
 
     out = INTERIM / "osm"
     write_fc(out / "crags.geojson", crags)
     write_fc(out / "parking.geojson", parking)
-    write_fc(out / "paths.geojson", paths)
     write_fc(out / "route_nodes.geojson", build_route_nodes(elements))
     (out / "README.md").write_text(
         f"Derived from {raw.name} by scripts/osm_extract.py on {TODAY}.\n"
         "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).\n"
     )
-    print(f"{raw.name}: {len(crags)} crags, {len(parking)} parking, {len(paths)} paths, "
-          f"graph {G.number_of_nodes()} nodes")
+    print(f"{raw.name}: {len(crags)} crags, {len(parking)} parking (paths: see approach_paths.py)")
 
 
 if __name__ == "__main__":

@@ -56,12 +56,19 @@
    "properties": {
     "path_id": "osm_w255006731__afternoon",
     "from_parking": "osm_w255006731",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "afternoon",
+    "gb_id": "33",
     "length_m": 307,
     "footpath_m": 188,
     "road_m": 104,
-    "walk_min_est": 5,
-    "check": "ok",
+    "start_gap_m": 15,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 0.9,
+    "check": "length vs book time: 0.9 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -129,12 +136,19 @@
    "properties": {
     "path_id": "osm_w667555908__apollo",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "apollo",
+    "gb_id": "A17",
     "length_m": 222,
     "footpath_m": 0,
     "road_m": 180,
-    "walk_min_est": 4,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 31,
+    "book_walk_min": "2",
+    "implied_kmh": 6.7,
+    "check": "length vs book time: 6.7 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -318,12 +332,19 @@
    "properties": {
     "path_id": "osm_w1230555562__arginonta",
     "from_parking": "osm_w1230555562",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "arginonta",
+    "gb_id": "19",
     "length_m": 585,
     "footpath_m": 193,
     "road_m": 387,
-    "walk_min_est": 10,
-    "check": "ok",
+    "start_gap_m": 5,
+    "end_gap_m": 0,
+    "book_walk_min": "5-10",
+    "implied_kmh": 4.7,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -591,12 +612,19 @@
    "properties": {
     "path_id": "osm_w1230442301__arginonta_valley",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "arginonta_valley",
+    "gb_id": "21",
     "length_m": 718,
     "footpath_m": 584,
     "road_m": 129,
-    "walk_min_est": 12,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "5-25",
+    "implied_kmh": 2.9,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -756,12 +784,19 @@
    "properties": {
     "path_id": "osm_w1231142711__arhi",
     "from_parking": "osm_w1231142711",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "arhi",
+    "gb_id": "16",
     "length_m": 477,
     "footpath_m": 110,
     "road_m": 360,
-    "walk_min_est": 8,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 2,
+    "book_walk_min": "6-20",
+    "implied_kmh": 2.2,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -1041,12 +1076,19 @@
    "properties": {
     "path_id": "osm_w667555908__atena_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "atena_wall",
+    "gb_id": "",
     "length_m": 948,
     "footpath_m": 216,
     "road_m": 722,
-    "walk_min_est": 16,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -1270,12 +1312,19 @@
    "properties": {
     "path_id": "osm_w1230442301__black_buddha",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "black_buddha",
+    "gb_id": "21",
     "length_m": 676,
     "footpath_m": 541,
     "road_m": 129,
-    "walk_min_est": 12,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "5-25",
+    "implied_kmh": 2.7,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -1539,12 +1588,19 @@
    "properties": {
     "path_id": "osm_w299468223__dodoni",
     "from_parking": "osm_w299468223",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "dodoni",
+    "gb_id": "44",
     "length_m": 659,
     "footpath_m": 298,
     "road_m": 349,
-    "walk_min_est": 11,
-    "check": "ok",
+    "start_gap_m": 12,
+    "end_gap_m": 0,
+    "book_walk_min": "10",
+    "implied_kmh": 4.0,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -1612,12 +1668,19 @@
    "properties": {
     "path_id": "osm_w667555908__dolphin_bay",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "dolphin_bay",
+    "gb_id": "23",
     "length_m": 306,
     "footpath_m": 0,
     "road_m": 295,
-    "walk_min_est": 5,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "5-10",
+    "implied_kmh": 2.4,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -2785,12 +2848,19 @@
    "properties": {
     "path_id": "osm_n1601536571__e_t",
     "from_parking": "osm_n1601536571",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "e_t",
+    "gb_id": "47",
     "length_m": 4504,
     "footpath_m": 3802,
     "road_m": 604,
-    "walk_min_est": 77,
-    "check": "ok",
+    "start_gap_m": 7,
+    "end_gap_m": 92,
+    "book_walk_min": "20-30",
+    "implied_kmh": 10.8,
+    "check": "crag 92 m off network; length vs book time: 10.8 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -4374,12 +4444,19 @@
    "properties": {
     "path_id": "osm_w372580954__elephant_slide",
     "from_parking": "osm_w372580954",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "elephant_slide",
+    "gb_id": "A08",
     "length_m": 5939,
     "footpath_m": 3863,
     "road_m": 2054,
-    "walk_min_est": 102,
-    "check": "too_long_check",
+    "start_gap_m": 22,
+    "end_gap_m": 0,
+    "book_walk_min": "15",
+    "implied_kmh": 23.8,
+    "check": "length vs book time: 23.8 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -4699,12 +4776,19 @@
    "properties": {
     "path_id": "osm_w667555908__feta_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "feta_wall",
+    "gb_id": "",
     "length_m": 1126,
     "footpath_m": 393,
     "road_m": 722,
-    "walk_min_est": 19,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -5292,12 +5376,19 @@
    "properties": {
     "path_id": "osm_w1231142711__galatiani",
     "from_parking": "osm_w1231142711",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "galatiani",
+    "gb_id": "13",
     "length_m": 1937,
     "footpath_m": 429,
     "road_m": 1501,
-    "walk_min_est": 33,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "30",
+    "implied_kmh": 3.9,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -5753,12 +5844,19 @@
    "properties": {
     "path_id": "osm_w667555909__gerakios_main",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "gerakios_main",
+    "gb_id": "39",
     "length_m": 1423,
     "footpath_m": 401,
     "road_m": 1012,
-    "walk_min_est": 24,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "15-40",
+    "implied_kmh": 3.1,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -6806,12 +6904,19 @@
    "properties": {
     "path_id": "osm_w372580954__ghost_kitchen",
     "from_parking": "osm_w372580954",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "ghost_kitchen",
+    "gb_id": "11",
     "length_m": 2434,
     "footpath_m": 1313,
     "road_m": 1099,
-    "walk_min_est": 42,
-    "check": "ok",
+    "start_gap_m": 22,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 7.3,
+    "check": "length vs book time: 7.3 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -6871,12 +6976,19 @@
    "properties": {
     "path_id": "osm_w255006731__grande_grotta",
     "from_parking": "osm_w255006731",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "grande_grotta",
+    "gb_id": "34",
     "length_m": 307,
     "footpath_m": 188,
     "road_m": 104,
-    "walk_min_est": 5,
-    "check": "ok",
+    "start_gap_m": 15,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 0.9,
+    "check": "length vs book time: 0.9 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -9004,12 +9116,19 @@
    "properties": {
     "path_id": "osm_w299468236__griffig",
     "from_parking": "osm_w299468236",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "griffig",
+    "gb_id": "48",
     "length_m": 8539,
     "footpath_m": 7280,
     "road_m": 1255,
-    "walk_min_est": 146,
-    "check": "too_long_check",
+    "start_gap_m": 4,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 25.6,
+    "check": "longer than 6 km; length vs book time: 25.6 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -9021,16 +9140,8 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
-     ],
-     [
-      26.953129,
-      37.043278
-     ],
-     [
-      26.952872,
-      37.043264
+      26.952927,
+      37.04348
      ],
      [
       26.952777,
@@ -9123,14 +9234,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__heroes",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p08_09__heroes",
+    "from_parking": "gb_p08_09",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "heroes",
-    "length_m": 884,
-    "footpath_m": 823,
-    "road_m": 39,
-    "walk_min_est": 15,
-    "check": "ok",
+    "gb_id": "08",
+    "length_m": 840,
+    "footpath_m": 800,
+    "road_m": 23,
+    "start_gap_m": 17,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 2.5,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -9858,12 +9976,19 @@
    "properties": {
     "path_id": "osm_w667555909__hump_piste",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "hump_piste",
+    "gb_id": "A21",
     "length_m": 2928,
     "footpath_m": 1722,
     "road_m": 1196,
-    "walk_min_est": 50,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "25",
+    "implied_kmh": 7.0,
+    "check": "length vs book time: 7.0 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -10167,12 +10292,19 @@
    "properties": {
     "path_id": "osm_w667555908__iliada",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "iliada",
+    "gb_id": "29",
     "length_m": 1098,
     "footpath_m": 366,
     "road_m": 722,
-    "walk_min_est": 19,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "18-25",
+    "implied_kmh": 3.1,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -11644,12 +11776,19 @@
    "properties": {
     "path_id": "osm_w372580954__ilias_pillar",
     "from_parking": "osm_w372580954",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "ilias_pillar",
+    "gb_id": "A04",
     "length_m": 5514,
     "footpath_m": 3147,
     "road_m": 2346,
-    "walk_min_est": 95,
-    "check": "too_long_check",
+    "start_gap_m": 22,
+    "end_gap_m": 0,
+    "book_walk_min": "25",
+    "implied_kmh": 13.2,
+    "check": "length vs book time: 13.2 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -11933,12 +12072,19 @@
    "properties": {
     "path_id": "osm_w667555908__imia_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "imia_wall",
+    "gb_id": "",
     "length_m": 969,
     "footpath_m": 237,
     "road_m": 722,
-    "walk_min_est": 17,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -12086,7 +12232,7 @@
       37.00063
      ],
      [
-      26.942863,
+      26.942861,
       37.000673
      ]
     ]
@@ -12094,12 +12240,19 @@
    "properties": {
     "path_id": "osm_w667555909__ivory_tower",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "ivory_tower",
+    "gb_id": "36",
     "length_m": 609,
     "footpath_m": 578,
     "road_m": 16,
-    "walk_min_est": 10,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 5,
+    "book_walk_min": "25-30",
+    "implied_kmh": 1.3,
+    "check": "length vs book time: 1.3 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -12708,19 +12861,26 @@
      ],
      [
       26.978658,
-      37.0179
+      37.017899
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w1230555562__jagerwand",
     "from_parking": "osm_w1230555562",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "jagerwand",
+    "gb_id": "A13",
     "length_m": 2636,
     "footpath_m": 652,
     "road_m": 1965,
-    "walk_min_est": 45,
-    "check": "ok",
+    "start_gap_m": 5,
+    "end_gap_m": 14,
+    "book_walk_min": "15",
+    "implied_kmh": 10.5,
+    "check": "length vs book time: 10.5 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -14792,12 +14952,19 @@
    "properties": {
     "path_id": "osm_w667555909__je_t_aime",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "je_t_aime",
-    "length_m": 9813,
+    "gb_id": "A29",
+    "length_m": 9814,
     "footpath_m": 7740,
     "road_m": 2063,
-    "walk_min_est": 168,
-    "check": "too_long_check",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "3-10",
+    "implied_kmh": 90.6,
+    "check": "longer than 6 km; length vs book time: 90.6 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -16685,12 +16852,19 @@
    "properties": {
     "path_id": "osm_w667555909__julian",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "julian",
+    "gb_id": "A30",
     "length_m": 8657,
     "footpath_m": 7451,
     "road_m": 1196,
-    "walk_min_est": 148,
-    "check": "too_long_check",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "8-10",
+    "implied_kmh": 57.7,
+    "check": "longer than 6 km; length vs book time: 57.7 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -16842,12 +17016,19 @@
    "properties": {
     "path_id": "osm_w667555909__kalydna",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "kalydna",
+    "gb_id": "37",
     "length_m": 604,
     "footpath_m": 578,
     "road_m": 16,
-    "walk_min_est": 10,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 1.8,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -16991,12 +17172,19 @@
    "properties": {
     "path_id": "osm_w667555908__kasteli",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "kasteli",
+    "gb_id": "24",
     "length_m": 435,
     "footpath_m": 416,
     "road_m": 9,
-    "walk_min_est": 7,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "7-10",
+    "implied_kmh": 3.1,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -17660,20 +17848,27 @@
       37.020476
      ],
      [
-      26.977079,
-      37.020721
+      26.977073,
+      37.020727
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w1230555562__little_verdon",
     "from_parking": "osm_w1230555562",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "little_verdon",
+    "gb_id": "20",
     "length_m": 3002,
     "footpath_m": 988,
     "road_m": 1965,
-    "walk_min_est": 51,
-    "check": "ok",
+    "start_gap_m": 5,
+    "end_gap_m": 45,
+    "book_walk_min": "10-30",
+    "implied_kmh": 9.0,
+    "check": "length vs book time: 9.0 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -18177,12 +18372,19 @@
    "properties": {
     "path_id": "osm_w1230442301__local_freezer",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "local_freezer",
+    "gb_id": "22",
     "length_m": 2029,
     "footpath_m": 627,
     "road_m": 1397,
-    "walk_min_est": 35,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "3-45",
+    "implied_kmh": 5.1,
+    "check": "length vs book time: 5.1 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -18674,12 +18876,19 @@
    "properties": {
     "path_id": "osm_w1230442301__magoulias_wall",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "magoulias_wall",
+    "gb_id": "22",
     "length_m": 1990,
     "footpath_m": 588,
     "road_m": 1397,
-    "walk_min_est": 34,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "3-45",
+    "implied_kmh": 5.0,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -19843,12 +20052,19 @@
    "properties": {
     "path_id": "osm_n1601536571__main_buttress",
     "from_parking": "osm_n1601536571",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "main_buttress",
+    "gb_id": "47",
     "length_m": 4413,
     "footpath_m": 3802,
     "road_m": 604,
-    "walk_min_est": 76,
-    "check": "ok",
+    "start_gap_m": 7,
+    "end_gap_m": 0,
+    "book_walk_min": "20-30",
+    "implied_kmh": 10.6,
+    "check": "length vs book time: 10.6 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -20156,12 +20372,19 @@
    "properties": {
     "path_id": "osm_w667555908__marci_marc_cave",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "marci_marc_cave",
+    "gb_id": "",
     "length_m": 1077,
     "footpath_m": 345,
     "road_m": 722,
-    "walk_min_est": 18,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -22293,12 +22516,19 @@
    "properties": {
     "path_id": "osm_w299468236__milianos",
     "from_parking": "osm_w299468236",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "milianos",
+    "gb_id": "49",
     "length_m": 8462,
     "footpath_m": 7203,
     "road_m": 1255,
-    "walk_min_est": 145,
-    "check": "too_long_check",
+    "start_gap_m": 4,
+    "end_gap_m": 0,
+    "book_walk_min": "15-20",
+    "implied_kmh": 29.0,
+    "check": "longer than 6 km; length vs book time: 29.0 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -24430,12 +24660,19 @@
    "properties": {
     "path_id": "osm_w299468236__milianos_cave",
     "from_parking": "osm_w299468236",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "milianos_cave",
+    "gb_id": "49",
     "length_m": 8497,
     "footpath_m": 7238,
     "road_m": 1255,
-    "walk_min_est": 146,
-    "check": "too_long_check",
+    "start_gap_m": 4,
+    "end_gap_m": 0,
+    "book_walk_min": "15-20",
+    "implied_kmh": 29.1,
+    "check": "longer than 6 km; length vs book time: 29.1 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -25139,20 +25376,27 @@
       36.988149
      ],
      [
-      26.940499,
-      36.988086
+      26.940498,
+      36.988087
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w667555909__mystery",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "mystery",
+    "gb_id": "41",
     "length_m": 2826,
     "footpath_m": 1602,
     "road_m": 1196,
-    "walk_min_est": 48,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 18,
+    "book_walk_min": "10-15",
+    "implied_kmh": 13.6,
+    "check": "length vs book time: 13.6 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -25300,12 +25544,19 @@
    "properties": {
     "path_id": "osm_w667555908__north_cape",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "north_cape",
+    "gb_id": "25",
     "length_m": 401,
     "footpath_m": 216,
     "road_m": 174,
-    "walk_min_est": 7,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "5-12",
+    "implied_kmh": 2.8,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -25921,12 +26172,19 @@
    "properties": {
     "path_id": "osm_w667555908__olympic_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "olympic_wall",
+    "gb_id": "28",
     "length_m": 1662,
     "footpath_m": 930,
     "road_m": 722,
-    "walk_min_est": 28,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "30-45",
+    "implied_kmh": 2.7,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -26198,12 +26456,19 @@
    "properties": {
     "path_id": "osm_w667555908__on_the_verge",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "on_the_verge",
+    "gb_id": "",
     "length_m": 920,
     "footpath_m": 188,
     "road_m": 722,
-    "walk_min_est": 16,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -26511,12 +26776,19 @@
    "properties": {
     "path_id": "osm_w667555908__orion_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "orion_wall",
+    "gb_id": "",
     "length_m": 1077,
     "footpath_m": 345,
     "road_m": 722,
-    "walk_min_est": 18,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -27232,20 +27504,27 @@
       36.986309
      ],
      [
-      26.940357,
-      36.986474
+      26.940362,
+      36.986465
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w667555909__ourania",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "ourania",
+    "gb_id": "41",
     "length_m": 3103,
     "footpath_m": 1851,
     "road_m": 1196,
-    "walk_min_est": 53,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 46,
+    "book_walk_min": "10-15",
+    "implied_kmh": 14.9,
+    "check": "length vs book time: 14.9 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -27921,12 +28200,19 @@
    "properties": {
     "path_id": "osm_w1230555562__ovoland",
     "from_parking": "osm_w1230555562",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "ovoland",
+    "gb_id": "20",
     "length_m": 3108,
     "footpath_m": 1103,
     "road_m": 1965,
-    "walk_min_est": 53,
-    "check": "ok",
+    "start_gap_m": 5,
+    "end_gap_m": 36,
+    "book_walk_min": "10-30",
+    "implied_kmh": 9.3,
+    "check": "length vs book time: 9.3 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -27982,20 +28268,27 @@
       37.003878
      ],
      [
-      26.943959,
-      37.003634
+      26.943957,
+      37.003633
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w255006731__panorama",
     "from_parking": "osm_w255006731",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "panorama",
+    "gb_id": "35",
     "length_m": 335,
     "footpath_m": 188,
     "road_m": 104,
-    "walk_min_est": 6,
-    "check": "ok",
+    "start_gap_m": 15,
+    "end_gap_m": 28,
+    "book_walk_min": "25",
+    "implied_kmh": 0.8,
+    "check": "length vs book time: 0.8 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -28007,1360 +28300,20 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.972497,
+      37.042513
      ],
      [
-      26.953129,
-      37.043278
+      26.972465,
+      37.042478
      ],
      [
-      26.952872,
-      37.043264
+      26.97236,
+      37.042553
      ],
      [
-      26.952777,
-      37.043388
-     ],
-     [
-      26.952721,
-      37.043456
-     ],
-     [
-      26.95266,
-      37.04357
-     ],
-     [
-      26.952632,
-      37.043628
-     ],
-     [
-      26.95261,
-      37.043703
-     ],
-     [
-      26.952593,
-      37.043802
-     ],
-     [
-      26.952578,
-      37.043967
-     ],
-     [
-      26.952573,
-      37.04445
-     ],
-     [
-      26.952577,
-      37.04495
-     ],
-     [
-      26.952595,
-      37.045278
-     ],
-     [
-      26.952584,
-      37.045389
-     ],
-     [
-      26.952566,
-      37.045475
-     ],
-     [
-      26.952521,
-      37.045677
-     ],
-     [
-      26.952497,
-      37.045769
-     ],
-     [
-      26.952475,
-      37.045934
-     ],
-     [
-      26.952469,
-      37.045995
-     ],
-     [
-      26.95247,
-      37.046061
-     ],
-     [
-      26.952465,
-      37.046196
-     ],
-     [
-      26.952459,
-      37.046391
-     ],
-     [
-      26.952466,
-      37.046505
-     ],
-     [
-      26.952487,
-      37.046577
-     ],
-     [
-      26.952527,
-      37.04666
-     ],
-     [
-      26.952574,
-      37.046736
-     ],
-     [
-      26.952729,
-      37.046896
-     ],
-     [
-      26.952844,
-      37.047011
-     ],
-     [
-      26.952941,
-      37.047117
-     ],
-     [
-      26.952995,
-      37.047199
-     ],
-     [
-      26.953023,
-      37.047283
-     ],
-     [
-      26.953046,
-      37.047414
-     ],
-     [
-      26.953039,
-      37.047584
-     ],
-     [
-      26.953018,
-      37.047747
-     ],
-     [
-      26.952984,
-      37.047879
-     ],
-     [
-      26.95291,
-      37.048102
-     ],
-     [
-      26.952863,
-      37.048254
-     ],
-     [
-      26.952832,
-      37.048436
-     ],
-     [
-      26.952799,
-      37.048626
-     ],
-     [
-      26.952764,
-      37.048827
-     ],
-     [
-      26.952703,
-      37.049086
-     ],
-     [
-      26.952641,
-      37.049278
-     ],
-     [
-      26.952578,
-      37.049475
-     ],
-     [
-      26.952504,
-      37.049653
-     ],
-     [
-      26.952412,
-      37.049768
-     ],
-     [
-      26.952326,
-      37.049871
-     ],
-     [
-      26.952148,
-      37.050084
-     ],
-     [
-      26.952085,
-      37.050169
-     ],
-     [
-      26.952065,
-      37.05024
-     ],
-     [
-      26.952078,
-      37.050274
-     ],
-     [
-      26.952055,
-      37.050338
-     ],
-     [
-      26.952033,
-      37.050387
-     ],
-     [
-      26.952031,
-      37.050426
-     ],
-     [
-      26.952057,
-      37.050467
-     ],
-     [
-      26.952067,
-      37.050551
-     ],
-     [
-      26.952044,
-      37.050616
-     ],
-     [
-      26.951873,
-      37.050721
-     ],
-     [
-      26.951767,
-      37.050825
-     ],
-     [
-      26.951725,
-      37.050846
-     ],
-     [
-      26.951708,
-      37.050915
-     ],
-     [
-      26.95163,
-      37.051006
-     ],
-     [
-      26.951639,
-      37.051067
-     ],
-     [
-      26.951587,
-      37.05114
-     ],
-     [
-      26.951536,
-      37.051219
-     ],
-     [
-      26.951468,
-      37.051279
-     ],
-     [
-      26.951464,
-      37.05134
-     ],
-     [
-      26.951388,
-      37.05142
-     ],
-     [
-      26.951348,
-      37.051472
-     ],
-     [
-      26.951222,
-      37.051561
-     ],
-     [
-      26.951197,
-      37.05165
-     ],
-     [
-      26.951148,
-      37.051789
-     ],
-     [
-      26.951072,
-      37.051973
-     ],
-     [
-      26.950923,
-      37.052119
-     ],
-     [
-      26.950884,
-      37.052214
-     ],
-     [
-      26.950972,
-      37.052225
-     ],
-     [
-      26.95102,
-      37.052256
-     ],
-     [
-      26.951023,
-      37.052348
-     ],
-     [
-      26.951055,
-      37.0524
-     ],
-     [
-      26.951107,
-      37.052462
-     ],
-     [
-      26.951098,
-      37.052525
-     ],
-     [
-      26.951133,
-      37.052691
-     ],
-     [
-      26.951207,
-      37.052835
-     ],
-     [
-      26.951247,
-      37.052897
-     ],
-     [
-      26.951318,
-      37.053042
-     ],
-     [
-      26.95137,
-      37.05314
-     ],
-     [
-      26.951422,
-      37.053254
-     ],
-     [
-      26.951458,
-      37.053349
-     ],
-     [
-      26.951475,
-      37.053421
-     ],
-     [
-      26.951505,
-      37.053485
-     ],
-     [
-      26.95147,
-      37.053519
-     ],
-     [
-      26.951442,
-      37.053602
-     ],
-     [
-      26.951461,
-      37.053731
-     ],
-     [
-      26.951447,
-      37.053839
-     ],
-     [
-      26.951403,
-      37.053947
-     ],
-     [
-      26.951384,
-      37.05399
-     ],
-     [
-      26.951388,
-      37.054091
-     ],
-     [
-      26.951354,
-      37.054141
-     ],
-     [
-      26.951315,
-      37.054266
-     ],
-     [
-      26.951275,
-      37.054353
-     ],
-     [
-      26.951221,
-      37.054419
-     ],
-     [
-      26.951248,
-      37.054492
-     ],
-     [
-      26.95123,
-      37.054557
-     ],
-     [
-      26.951156,
-      37.05467
-     ],
-     [
-      26.951139,
-      37.054755
-     ],
-     [
-      26.951098,
-      37.054845
-     ],
-     [
-      26.951048,
-      37.054944
-     ],
-     [
-      26.95099,
-      37.055018
-     ],
-     [
-      26.950965,
-      37.055073
-     ],
-     [
-      26.950901,
-      37.055194
-     ],
-     [
-      26.950848,
-      37.055249
-     ],
-     [
-      26.95081,
-      37.055338
-     ],
-     [
-      26.950721,
-      37.055427
-     ],
-     [
-      26.950642,
-      37.055574
-     ],
-     [
-      26.950548,
-      37.055732
-     ],
-     [
-      26.950508,
-      37.055836
-     ],
-     [
-      26.950463,
-      37.055882
-     ],
-     [
-      26.950397,
-      37.05605
-     ],
-     [
-      26.950402,
-      37.056164
-     ],
-     [
-      26.950382,
-      37.056313
-     ],
-     [
-      26.950336,
-      37.056404
-     ],
-     [
-      26.950268,
-      37.056495
-     ],
-     [
-      26.950259,
-      37.056576
-     ],
-     [
-      26.950215,
-      37.056631
-     ],
-     [
-      26.950134,
-      37.056712
-     ],
-     [
-      26.950036,
-      37.056767
-     ],
-     [
-      26.950019,
-      37.056835
-     ],
-     [
-      26.950031,
-      37.05692
-     ],
-     [
-      26.950048,
-      37.056988
-     ],
-     [
-      26.949991,
-      37.057026
-     ],
-     [
-      26.949975,
-      37.057075
-     ],
-     [
-      26.950028,
-      37.057192
-     ],
-     [
-      26.950056,
-      37.057283
-     ],
-     [
-      26.95002,
-      37.05739
-     ],
-     [
-      26.950048,
-      37.057481
-     ],
-     [
-      26.95008,
-      37.057572
-     ],
-     [
-      26.950032,
-      37.057575
-     ],
-     [
-      26.95002,
-      37.057617
-     ],
-     [
-      26.950065,
-      37.057649
-     ],
-     [
-      26.95008,
-      37.057712
-     ],
-     [
-      26.950032,
-      37.057769
-     ],
-     [
-      26.949954,
-      37.057819
-     ],
-     [
-      26.949987,
-      37.057886
-     ],
-     [
-      26.950028,
-      37.058155
-     ],
-     [
-      26.950078,
-      37.058145
-     ],
-     [
-      26.950189,
-      37.05814
-     ],
-     [
-      26.950303,
-      37.058146
-     ],
-     [
-      26.950429,
-      37.058159
-     ],
-     [
-      26.950491,
-      37.058157
-     ],
-     [
-      26.950547,
-      37.058169
-     ],
-     [
-      26.950624,
-      37.058173
-     ],
-     [
-      26.950692,
-      37.058169
-     ],
-     [
-      26.950756,
-      37.058178
-     ],
-     [
-      26.950828,
-      37.058176
-     ],
-     [
-      26.950952,
-      37.058173
-     ],
-     [
-      26.951045,
-      37.058148
-     ],
-     [
-      26.951174,
-      37.05812
-     ],
-     [
-      26.951258,
-      37.058094
-     ],
-     [
-      26.951345,
-      37.05808
-     ],
-     [
-      26.951491,
-      37.057996
-     ],
-     [
-      26.951636,
-      37.057931
-     ],
-     [
-      26.951735,
-      37.0579
-     ],
-     [
-      26.951839,
-      37.057846
-     ],
-     [
-      26.951907,
-      37.057763
-     ],
-     [
-      26.951938,
-      37.057707
-     ],
-     [
-      26.952012,
-      37.057688
-     ],
-     [
-      26.952051,
-      37.057654
-     ],
-     [
-      26.952103,
-      37.057641
-     ],
-     [
-      26.952204,
-      37.057656
-     ],
-     [
-      26.952518,
-      37.057609
-     ],
-     [
-      26.952738,
-      37.057508
-     ],
-     [
-      26.952864,
-      37.057472
-     ],
-     [
-      26.952947,
-      37.057459
-     ],
-     [
-      26.953012,
-      37.057414
-     ],
-     [
-      26.953105,
-      37.057348
-     ],
-     [
-      26.953215,
-      37.057262
-     ],
-     [
-      26.953331,
-      37.057204
-     ],
-     [
-      26.953465,
-      37.056979
-     ],
-     [
-      26.953537,
-      37.056868
-     ],
-     [
-      26.953609,
-      37.056727
-     ],
-     [
-      26.953712,
-      37.056534
-     ],
-     [
-      26.95384,
-      37.056378
-     ],
-     [
-      26.953939,
-      37.056282
-     ],
-     [
-      26.954108,
-      37.056006
-     ],
-     [
-      26.954272,
-      37.055731
-     ],
-     [
-      26.954532,
-      37.055432
-     ],
-     [
-      26.954695,
-      37.055252
-     ],
-     [
-      26.954843,
-      37.055141
-     ],
-     [
-      26.955002,
-      37.054946
-     ],
-     [
-      26.955052,
-      37.054875
-     ],
-     [
-      26.955209,
-      37.054788
-     ],
-     [
-      26.95543,
-      37.054657
-     ],
-     [
-      26.955595,
-      37.054528
-     ],
-     [
-      26.955793,
-      37.054357
-     ],
-     [
-      26.956179,
-      37.053963
-     ],
-     [
-      26.95638,
-      37.053775
-     ],
-     [
-      26.956479,
-      37.053632
-     ],
-     [
-      26.956651,
-      37.053458
-     ],
-     [
-      26.956849,
-      37.053238
-     ],
-     [
-      26.957027,
-      37.053073
-     ],
-     [
-      26.95719,
-      37.05293
-     ],
-     [
-      26.957506,
-      37.052722
-     ],
-     [
-      26.957617,
-      37.052653
-     ],
-     [
-      26.957751,
-      37.052493
-     ],
-     [
-      26.957871,
-      37.052276
-     ],
-     [
-      26.95803,
-      37.052028
-     ],
-     [
-      26.958046,
-      37.051891
-     ],
-     [
-      26.958035,
-      37.051863
-     ],
-     [
-      26.957564,
-      37.0517
-     ],
-     [
-      26.957095,
-      37.051459
-     ],
-     [
-      26.957355,
-      37.051378
-     ],
-     [
-      26.9575,
-      37.051317
-     ],
-     [
-      26.95766,
-      37.051215
-     ],
-     [
-      26.957758,
-      37.05113
-     ],
-     [
-      26.957901,
-      37.050963
-     ],
-     [
-      26.958001,
-      37.05079
-     ],
-     [
-      26.9581,
-      37.050599
-     ],
-     [
-      26.958159,
-      37.050511
-     ],
-     [
-      26.958222,
-      37.050422
-     ],
-     [
-      26.958276,
-      37.050372
-     ],
-     [
-      26.958351,
-      37.050331
-     ],
-     [
-      26.958668,
-      37.050227
-     ],
-     [
-      26.959044,
-      37.050093
-     ],
-     [
-      26.959215,
-      37.050025
-     ],
-     [
-      26.959365,
-      37.049947
-     ],
-     [
-      26.959463,
-      37.049865
-     ],
-     [
-      26.959541,
-      37.049798
-     ],
-     [
-      26.960158,
-      37.049145
-     ],
-     [
-      26.960725,
-      37.048594
-     ],
-     [
-      26.960876,
-      37.048497
-     ],
-     [
-      26.961097,
-      37.048358
-     ],
-     [
-      26.961216,
-      37.048301
-     ],
-     [
-      26.961263,
-      37.048285
-     ],
-     [
-      26.961333,
-      37.04827
-     ],
-     [
-      26.961735,
-      37.048277
-     ],
-     [
-      26.961922,
-      37.048259
-     ],
-     [
-      26.962182,
-      37.048224
-     ],
-     [
-      26.96245,
-      37.048173
-     ],
-     [
-      26.962621,
-      37.048118
-     ],
-     [
-      26.962836,
-      37.048045
-     ],
-     [
-      26.96307,
-      37.047951
-     ],
-     [
-      26.963299,
-      37.047841
-     ],
-     [
-      26.96351,
-      37.04773
-     ],
-     [
-      26.963926,
-      37.047459
-     ],
-     [
-      26.964298,
-      37.047197
-     ],
-     [
-      26.964363,
-      37.047139
-     ],
-     [
-      26.964398,
-      37.047096
-     ],
-     [
-      26.964484,
-      37.046974
-     ],
-     [
-      26.964566,
-      37.046844
-     ],
-     [
-      26.964595,
-      37.046767
-     ],
-     [
-      26.964607,
-      37.046679
-     ],
-     [
-      26.964612,
-      37.046589
-     ],
-     [
-      26.964622,
-      37.046553
-     ],
-     [
-      26.964645,
-      37.046514
-     ],
-     [
-      26.964664,
-      37.046491
-     ],
-     [
-      26.964721,
-      37.046437
-     ],
-     [
-      26.96492,
-      37.046289
-     ],
-     [
-      26.964974,
-      37.046238
-     ],
-     [
-      26.965014,
-      37.046188
-     ],
-     [
-      26.965044,
-      37.046131
-     ],
-     [
-      26.965059,
-      37.046074
-     ],
-     [
-      26.965093,
-      37.045737
-     ],
-     [
-      26.965139,
-      37.045539
-     ],
-     [
-      26.965169,
-      37.045208
-     ],
-     [
-      26.965229,
-      37.045026
-     ],
-     [
-      26.965319,
-      37.044939
-     ],
-     [
-      26.965413,
-      37.044903
-     ],
-     [
-      26.965535,
-      37.04489
-     ],
-     [
-      26.965705,
-      37.044884
-     ],
-     [
-      26.96586,
-      37.044859
-     ],
-     [
-      26.966032,
-      37.044791
-     ],
-     [
-      26.966147,
-      37.044718
-     ],
-     [
-      26.966239,
-      37.044627
-     ],
-     [
-      26.966527,
-      37.044374
-     ],
-     [
-      26.966658,
-      37.044312
-     ],
-     [
-      26.966892,
-      37.044218
-     ],
-     [
-      26.967217,
-      37.04413
-     ],
-     [
-      26.967379,
-      37.04408
-     ],
-     [
-      26.967476,
-      37.044073
-     ],
-     [
-      26.967567,
-      37.044048
-     ],
-     [
-      26.967641,
-      37.044021
-     ],
-     [
-      26.967767,
-      37.043942
-     ],
-     [
-      26.967918,
-      37.04386
-     ],
-     [
-      26.967937,
-      37.04385
-     ],
-     [
-      26.967952,
-      37.043849
-     ],
-     [
-      26.967963,
-      37.043855
-     ],
-     [
-      26.967976,
-      37.043877
-     ],
-     [
-      26.967993,
-      37.043878
-     ],
-     [
-      26.968384,
-      37.043709
-     ],
-     [
-      26.968476,
-      37.043672
-     ],
-     [
-      26.968493,
-      37.043653
-     ],
-     [
-      26.968515,
-      37.043634
-     ],
-     [
-      26.968577,
-      37.043596
-     ],
-     [
-      26.968597,
-      37.043589
-     ],
-     [
-      26.968612,
-      37.04359
-     ],
-     [
-      26.968621,
-      37.043594
-     ],
-     [
-      26.968628,
-      37.043589
-     ],
-     [
-      26.968644,
-      37.043577
-     ],
-     [
-      26.968697,
-      37.043557
-     ],
-     [
-      26.968746,
-      37.043544
-     ],
-     [
-      26.968767,
-      37.043528
-     ],
-     [
-      26.968777,
-      37.043514
-     ],
-     [
-      26.968784,
-      37.043501
-     ],
-     [
-      26.968784,
-      37.043468
-     ],
-     [
-      26.968781,
-      37.043451
-     ],
-     [
-      26.968783,
-      37.043428
-     ],
-     [
-      26.968803,
-      37.043402
-     ],
-     [
-      26.968872,
-      37.043341
-     ],
-     [
-      26.96898,
-      37.043273
-     ],
-     [
-      26.969037,
-      37.04323
-     ],
-     [
-      26.969084,
-      37.0432
-     ],
-     [
-      26.969097,
-      37.04319
-     ],
-     [
-      26.969097,
-      37.043179
-     ],
-     [
-      26.969066,
-      37.043149
-     ],
-     [
-      26.969064,
-      37.043141
-     ],
-     [
-      26.969067,
-      37.043134
-     ],
-     [
-      26.969134,
-      37.043084
-     ],
-     [
-      26.969147,
-      37.043052
-     ],
-     [
-      26.96916,
-      37.042998
-     ],
-     [
-      26.969235,
-      37.042923
-     ],
-     [
-      26.969334,
-      37.042806
-     ],
-     [
-      26.96946,
-      37.042697
-     ],
-     [
-      26.969539,
-      37.042641
-     ],
-     [
-      26.969615,
-      37.042587
-     ],
-     [
-      26.969741,
-      37.042502
-     ],
-     [
-      26.969801,
-      37.042569
-     ],
-     [
-      26.969912,
-      37.04265
-     ],
-     [
-      26.970297,
-      37.042963
-     ],
-     [
-      26.970526,
-      37.043154
-     ],
-     [
-      26.970597,
-      37.043207
-     ],
-     [
-      26.970653,
-      37.043226
-     ],
-     [
-      26.970703,
-      37.043207
-     ],
-     [
-      26.970754,
-      37.043162
-     ],
-     [
-      26.970872,
-      37.043082
-     ],
-     [
-      26.971062,
-      37.042991
-     ],
-     [
-      26.971209,
-      37.042965
-     ],
-     [
-      26.971336,
-      37.04295
-     ],
-     [
-      26.97148,
-      37.042944
-     ],
-     [
-      26.971597,
-      37.042902
-     ],
-     [
-      26.97182,
-      37.042801
+      26.972152,
+      37.0427
      ],
      [
       26.971987,
@@ -29421,14 +28374,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__paradise_beach",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p07__paradise_beach",
+    "from_parking": "gb_p07",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "paradise_beach",
-    "length_m": 5147,
-    "footpath_m": 2731,
-    "road_m": 2346,
-    "walk_min_est": 88,
-    "check": "too_long_check",
+    "gb_id": "07",
+    "length_m": 339,
+    "footpath_m": 286,
+    "road_m": 0,
+    "start_gap_m": 5,
+    "end_gap_m": 48,
+    "book_walk_min": "12",
+    "implied_kmh": 1.7,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -29556,12 +28516,19 @@
    "properties": {
     "path_id": "osm_w667555908__peter",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "peter",
+    "gb_id": "A18",
     "length_m": 368,
     "footpath_m": 157,
     "road_m": 174,
-    "walk_min_est": 6,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 26,
+    "book_walk_min": "12",
+    "implied_kmh": 1.8,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -30097,12 +29064,19 @@
    "properties": {
     "path_id": "osm_w1230555562__piccalia",
     "from_parking": "osm_w1230555562",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "piccalia",
+    "gb_id": "20",
     "length_m": 2299,
     "footpath_m": 328,
     "road_m": 1965,
-    "walk_min_est": 39,
-    "check": "ok",
+    "start_gap_m": 5,
+    "end_gap_m": 0,
+    "book_walk_min": "10-30",
+    "implied_kmh": 6.9,
+    "check": "length vs book time: 6.9 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -30254,12 +29228,19 @@
    "properties": {
     "path_id": "osm_w667555909__poets_iannis",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "poets_iannis",
+    "gb_id": "38",
     "length_m": 569,
     "footpath_m": 535,
     "road_m": 16,
-    "walk_min_est": 10,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 8,
+    "book_walk_min": "15",
+    "implied_kmh": 2.3,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -30271,8 +29252,16 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.952927,
+      37.04348
+     ],
+     [
+      26.952777,
+      37.043388
+     ],
+     [
+      26.952872,
+      37.043264
      ],
      [
       26.953129,
@@ -30385,14 +29374,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__prophitis_andreas",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p08_09__prophitis_andreas",
+    "from_parking": "gb_p08_09",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "prophitis_andreas",
-    "length_m": 891,
-    "footpath_m": 870,
-    "road_m": 0,
-    "walk_min_est": 15,
-    "check": "ok",
+    "gb_id": "09",
+    "length_m": 925,
+    "footpath_m": 893,
+    "road_m": 16,
+    "start_gap_m": 17,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 2.8,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -32628,12 +31624,19 @@
    "properties": {
     "path_id": "osm_w667555909__rockland",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "rockland",
+    "gb_id": "A31",
     "length_m": 10218,
     "footpath_m": 8836,
     "road_m": 1372,
-    "walk_min_est": 175,
-    "check": "too_long_check",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "30",
+    "implied_kmh": 20.4,
+    "check": "longer than 6 km; length vs book time: 20.4 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -32997,12 +32000,19 @@
    "properties": {
     "path_id": "osm_w667555908__school",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "school",
+    "gb_id": "26",
     "length_m": 1279,
     "footpath_m": 547,
     "road_m": 722,
-    "walk_min_est": 22,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "20-25",
+    "implied_kmh": 3.4,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -33158,12 +32168,19 @@
    "properties": {
     "path_id": "osm_w1231142711__sea_breeze",
     "from_parking": "osm_w1231142711",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "sea_breeze",
+    "gb_id": "17",
     "length_m": 346,
     "footpath_m": 190,
     "road_m": 150,
-    "walk_min_est": 6,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "5-8",
+    "implied_kmh": 3.2,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -33175,828 +32192,16 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.9571,
+      37.051531
      ],
      [
-      26.953129,
-      37.043278
+      26.957095,
+      37.051459
      ],
      [
-      26.952872,
-      37.043264
-     ],
-     [
-      26.952777,
-      37.043388
-     ],
-     [
-      26.952721,
-      37.043456
-     ],
-     [
-      26.95266,
-      37.04357
-     ],
-     [
-      26.952632,
-      37.043628
-     ],
-     [
-      26.95261,
-      37.043703
-     ],
-     [
-      26.952593,
-      37.043802
-     ],
-     [
-      26.952578,
-      37.043967
-     ],
-     [
-      26.952573,
-      37.04445
-     ],
-     [
-      26.952577,
-      37.04495
-     ],
-     [
-      26.952595,
-      37.045278
-     ],
-     [
-      26.952584,
-      37.045389
-     ],
-     [
-      26.952566,
-      37.045475
-     ],
-     [
-      26.952521,
-      37.045677
-     ],
-     [
-      26.952497,
-      37.045769
-     ],
-     [
-      26.952475,
-      37.045934
-     ],
-     [
-      26.952469,
-      37.045995
-     ],
-     [
-      26.95247,
-      37.046061
-     ],
-     [
-      26.952465,
-      37.046196
-     ],
-     [
-      26.952459,
-      37.046391
-     ],
-     [
-      26.952466,
-      37.046505
-     ],
-     [
-      26.952487,
-      37.046577
-     ],
-     [
-      26.952527,
-      37.04666
-     ],
-     [
-      26.952574,
-      37.046736
-     ],
-     [
-      26.952729,
-      37.046896
-     ],
-     [
-      26.952844,
-      37.047011
-     ],
-     [
-      26.952941,
-      37.047117
-     ],
-     [
-      26.952995,
-      37.047199
-     ],
-     [
-      26.953023,
-      37.047283
-     ],
-     [
-      26.953046,
-      37.047414
-     ],
-     [
-      26.953039,
-      37.047584
-     ],
-     [
-      26.953018,
-      37.047747
-     ],
-     [
-      26.952984,
-      37.047879
-     ],
-     [
-      26.95291,
-      37.048102
-     ],
-     [
-      26.952863,
-      37.048254
-     ],
-     [
-      26.952832,
-      37.048436
-     ],
-     [
-      26.952799,
-      37.048626
-     ],
-     [
-      26.952764,
-      37.048827
-     ],
-     [
-      26.952703,
-      37.049086
-     ],
-     [
-      26.952641,
-      37.049278
-     ],
-     [
-      26.952578,
-      37.049475
-     ],
-     [
-      26.952504,
-      37.049653
-     ],
-     [
-      26.952412,
-      37.049768
-     ],
-     [
-      26.952326,
-      37.049871
-     ],
-     [
-      26.952148,
-      37.050084
-     ],
-     [
-      26.952085,
-      37.050169
-     ],
-     [
-      26.952065,
-      37.05024
-     ],
-     [
-      26.952078,
-      37.050274
-     ],
-     [
-      26.952055,
-      37.050338
-     ],
-     [
-      26.952033,
-      37.050387
-     ],
-     [
-      26.952031,
-      37.050426
-     ],
-     [
-      26.952057,
-      37.050467
-     ],
-     [
-      26.952067,
-      37.050551
-     ],
-     [
-      26.952044,
-      37.050616
-     ],
-     [
-      26.951873,
-      37.050721
-     ],
-     [
-      26.951767,
-      37.050825
-     ],
-     [
-      26.951725,
-      37.050846
-     ],
-     [
-      26.951708,
-      37.050915
-     ],
-     [
-      26.95163,
-      37.051006
-     ],
-     [
-      26.951639,
-      37.051067
-     ],
-     [
-      26.951587,
-      37.05114
-     ],
-     [
-      26.951536,
-      37.051219
-     ],
-     [
-      26.951468,
-      37.051279
-     ],
-     [
-      26.951464,
-      37.05134
-     ],
-     [
-      26.951388,
-      37.05142
-     ],
-     [
-      26.951348,
-      37.051472
-     ],
-     [
-      26.951222,
-      37.051561
-     ],
-     [
-      26.951197,
-      37.05165
-     ],
-     [
-      26.951148,
-      37.051789
-     ],
-     [
-      26.951072,
-      37.051973
-     ],
-     [
-      26.950923,
-      37.052119
-     ],
-     [
-      26.950884,
-      37.052214
-     ],
-     [
-      26.950972,
-      37.052225
-     ],
-     [
-      26.95102,
-      37.052256
-     ],
-     [
-      26.951023,
-      37.052348
-     ],
-     [
-      26.951055,
-      37.0524
-     ],
-     [
-      26.951107,
-      37.052462
-     ],
-     [
-      26.951098,
-      37.052525
-     ],
-     [
-      26.951133,
-      37.052691
-     ],
-     [
-      26.951207,
-      37.052835
-     ],
-     [
-      26.951247,
-      37.052897
-     ],
-     [
-      26.951318,
-      37.053042
-     ],
-     [
-      26.95137,
-      37.05314
-     ],
-     [
-      26.951422,
-      37.053254
-     ],
-     [
-      26.951458,
-      37.053349
-     ],
-     [
-      26.951475,
-      37.053421
-     ],
-     [
-      26.951505,
-      37.053485
-     ],
-     [
-      26.95147,
-      37.053519
-     ],
-     [
-      26.951442,
-      37.053602
-     ],
-     [
-      26.951461,
-      37.053731
-     ],
-     [
-      26.951447,
-      37.053839
-     ],
-     [
-      26.951403,
-      37.053947
-     ],
-     [
-      26.951384,
-      37.05399
-     ],
-     [
-      26.951388,
-      37.054091
-     ],
-     [
-      26.951354,
-      37.054141
-     ],
-     [
-      26.951315,
-      37.054266
-     ],
-     [
-      26.951275,
-      37.054353
-     ],
-     [
-      26.951221,
-      37.054419
-     ],
-     [
-      26.951248,
-      37.054492
-     ],
-     [
-      26.95123,
-      37.054557
-     ],
-     [
-      26.951156,
-      37.05467
-     ],
-     [
-      26.951139,
-      37.054755
-     ],
-     [
-      26.951098,
-      37.054845
-     ],
-     [
-      26.951048,
-      37.054944
-     ],
-     [
-      26.95099,
-      37.055018
-     ],
-     [
-      26.950965,
-      37.055073
-     ],
-     [
-      26.950901,
-      37.055194
-     ],
-     [
-      26.950848,
-      37.055249
-     ],
-     [
-      26.95081,
-      37.055338
-     ],
-     [
-      26.950721,
-      37.055427
-     ],
-     [
-      26.950642,
-      37.055574
-     ],
-     [
-      26.950548,
-      37.055732
-     ],
-     [
-      26.950508,
-      37.055836
-     ],
-     [
-      26.950463,
-      37.055882
-     ],
-     [
-      26.950397,
-      37.05605
-     ],
-     [
-      26.950402,
-      37.056164
-     ],
-     [
-      26.950382,
-      37.056313
-     ],
-     [
-      26.950336,
-      37.056404
-     ],
-     [
-      26.950268,
-      37.056495
-     ],
-     [
-      26.950259,
-      37.056576
-     ],
-     [
-      26.950215,
-      37.056631
-     ],
-     [
-      26.950134,
-      37.056712
-     ],
-     [
-      26.950036,
-      37.056767
-     ],
-     [
-      26.950019,
-      37.056835
-     ],
-     [
-      26.950031,
-      37.05692
-     ],
-     [
-      26.950048,
-      37.056988
-     ],
-     [
-      26.949991,
-      37.057026
-     ],
-     [
-      26.949975,
-      37.057075
-     ],
-     [
-      26.950028,
-      37.057192
-     ],
-     [
-      26.950056,
-      37.057283
-     ],
-     [
-      26.95002,
-      37.05739
-     ],
-     [
-      26.950048,
-      37.057481
-     ],
-     [
-      26.95008,
-      37.057572
-     ],
-     [
-      26.950032,
-      37.057575
-     ],
-     [
-      26.95002,
-      37.057617
-     ],
-     [
-      26.950065,
-      37.057649
-     ],
-     [
-      26.95008,
-      37.057712
-     ],
-     [
-      26.950032,
-      37.057769
-     ],
-     [
-      26.949954,
-      37.057819
-     ],
-     [
-      26.949987,
-      37.057886
-     ],
-     [
-      26.950028,
-      37.058155
-     ],
-     [
-      26.950078,
-      37.058145
-     ],
-     [
-      26.950189,
-      37.05814
-     ],
-     [
-      26.950303,
-      37.058146
-     ],
-     [
-      26.950429,
-      37.058159
-     ],
-     [
-      26.950491,
-      37.058157
-     ],
-     [
-      26.950547,
-      37.058169
-     ],
-     [
-      26.950624,
-      37.058173
-     ],
-     [
-      26.950692,
-      37.058169
-     ],
-     [
-      26.950756,
-      37.058178
-     ],
-     [
-      26.950828,
-      37.058176
-     ],
-     [
-      26.950952,
-      37.058173
-     ],
-     [
-      26.951045,
-      37.058148
-     ],
-     [
-      26.951174,
-      37.05812
-     ],
-     [
-      26.951258,
-      37.058094
-     ],
-     [
-      26.951345,
-      37.05808
-     ],
-     [
-      26.951491,
-      37.057996
-     ],
-     [
-      26.951636,
-      37.057931
-     ],
-     [
-      26.951735,
-      37.0579
-     ],
-     [
-      26.951839,
-      37.057846
-     ],
-     [
-      26.951907,
-      37.057763
-     ],
-     [
-      26.951938,
-      37.057707
-     ],
-     [
-      26.952012,
-      37.057688
-     ],
-     [
-      26.952051,
-      37.057654
-     ],
-     [
-      26.952103,
-      37.057641
-     ],
-     [
-      26.952204,
-      37.057656
-     ],
-     [
-      26.952518,
-      37.057609
-     ],
-     [
-      26.952738,
-      37.057508
-     ],
-     [
-      26.952864,
-      37.057472
-     ],
-     [
-      26.952947,
-      37.057459
-     ],
-     [
-      26.953012,
-      37.057414
-     ],
-     [
-      26.953105,
-      37.057348
-     ],
-     [
-      26.953215,
-      37.057262
-     ],
-     [
-      26.953331,
-      37.057204
-     ],
-     [
-      26.953465,
-      37.056979
-     ],
-     [
-      26.953537,
-      37.056868
-     ],
-     [
-      26.953609,
-      37.056727
-     ],
-     [
-      26.953712,
-      37.056534
-     ],
-     [
-      26.95384,
-      37.056378
-     ],
-     [
-      26.953939,
-      37.056282
-     ],
-     [
-      26.954108,
-      37.056006
-     ],
-     [
-      26.954272,
-      37.055731
-     ],
-     [
-      26.954532,
-      37.055432
-     ],
-     [
-      26.954695,
-      37.055252
-     ],
-     [
-      26.954843,
-      37.055141
-     ],
-     [
-      26.955002,
-      37.054946
-     ],
-     [
-      26.955052,
-      37.054875
-     ],
-     [
-      26.955209,
-      37.054788
-     ],
-     [
-      26.95543,
-      37.054657
-     ],
-     [
-      26.955595,
-      37.054528
-     ],
-     [
-      26.955793,
-      37.054357
-     ],
-     [
-      26.956179,
-      37.053963
-     ],
-     [
-      26.95638,
-      37.053775
-     ],
-     [
-      26.956479,
-      37.053632
-     ],
-     [
-      26.956651,
-      37.053458
-     ],
-     [
-      26.956849,
-      37.053238
-     ],
-     [
-      26.957027,
-      37.053073
-     ],
-     [
-      26.95719,
-      37.05293
-     ],
-     [
-      26.957506,
-      37.052722
-     ],
-     [
-      26.957617,
-      37.052653
-     ],
-     [
-      26.957751,
-      37.052493
-     ],
-     [
-      26.957871,
-      37.052276
-     ],
-     [
-      26.95803,
-      37.052028
-     ],
-     [
-      26.958046,
-      37.051891
+      26.957564,
+      37.0517
      ],
      [
       26.958035,
@@ -34125,14 +32330,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__secret_garden",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p05_06__secret_garden",
+    "from_parking": "gb_p05_06",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "secret_garden",
-    "length_m": 4104,
-    "footpath_m": 3266,
-    "road_m": 816,
-    "walk_min_est": 70,
-    "check": "ok",
+    "gb_id": "06",
+    "length_m": 1300,
+    "footpath_m": 1292,
+    "road_m": 0,
+    "start_gap_m": 8,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 3.9,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -34144,208 +32356,8 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
-     ],
-     [
-      26.953129,
-      37.043278
-     ],
-     [
-      26.952872,
-      37.043264
-     ],
-     [
-      26.952777,
-      37.043388
-     ],
-     [
-      26.952721,
-      37.043456
-     ],
-     [
-      26.95266,
-      37.04357
-     ],
-     [
-      26.952632,
-      37.043628
-     ],
-     [
-      26.95261,
-      37.043703
-     ],
-     [
-      26.952593,
-      37.043802
-     ],
-     [
-      26.952578,
-      37.043967
-     ],
-     [
-      26.952573,
-      37.04445
-     ],
-     [
-      26.952577,
-      37.04495
-     ],
-     [
-      26.952595,
-      37.045278
-     ],
-     [
-      26.952584,
-      37.045389
-     ],
-     [
-      26.952566,
-      37.045475
-     ],
-     [
-      26.952521,
-      37.045677
-     ],
-     [
-      26.952497,
-      37.045769
-     ],
-     [
-      26.952475,
-      37.045934
-     ],
-     [
-      26.952469,
-      37.045995
-     ],
-     [
-      26.95247,
-      37.046061
-     ],
-     [
-      26.952465,
-      37.046196
-     ],
-     [
-      26.952459,
-      37.046391
-     ],
-     [
-      26.952466,
-      37.046505
-     ],
-     [
-      26.952487,
-      37.046577
-     ],
-     [
-      26.952527,
-      37.04666
-     ],
-     [
-      26.952574,
-      37.046736
-     ],
-     [
-      26.952729,
-      37.046896
-     ],
-     [
-      26.952844,
-      37.047011
-     ],
-     [
-      26.952941,
-      37.047117
-     ],
-     [
-      26.952995,
-      37.047199
-     ],
-     [
-      26.953023,
-      37.047283
-     ],
-     [
-      26.953046,
-      37.047414
-     ],
-     [
-      26.953039,
-      37.047584
-     ],
-     [
-      26.953018,
-      37.047747
-     ],
-     [
-      26.952984,
-      37.047879
-     ],
-     [
-      26.95291,
-      37.048102
-     ],
-     [
-      26.952863,
-      37.048254
-     ],
-     [
-      26.952832,
-      37.048436
-     ],
-     [
-      26.952799,
-      37.048626
-     ],
-     [
-      26.952764,
-      37.048827
-     ],
-     [
-      26.952703,
-      37.049086
-     ],
-     [
-      26.952641,
-      37.049278
-     ],
-     [
-      26.952578,
-      37.049475
-     ],
-     [
-      26.952504,
-      37.049653
-     ],
-     [
-      26.952412,
-      37.049768
-     ],
-     [
-      26.952326,
-      37.049871
-     ],
-     [
-      26.952148,
-      37.050084
-     ],
-     [
-      26.952085,
-      37.050169
-     ],
-     [
-      26.952065,
-      37.05024
-     ],
-     [
-      26.952078,
-      37.050274
-     ],
-     [
-      26.952055,
-      37.050338
+      26.952091,
+      37.050397
      ],
      [
       26.952033,
@@ -34930,14 +32942,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__sikati_cave",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p04__sikati_cave",
+    "from_parking": "gb_p04",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "sikati_cave",
-    "length_m": 2813,
-    "footpath_m": 1969,
-    "road_m": 816,
-    "walk_min_est": 48,
-    "check": "ok",
+    "gb_id": "04",
+    "length_m": 1944,
+    "footpath_m": 1933,
+    "road_m": 0,
+    "start_gap_m": 5,
+    "end_gap_m": 6,
+    "book_walk_min": "30",
+    "implied_kmh": 3.9,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -35233,12 +33252,19 @@
    "properties": {
     "path_id": "osm_w667555908__sirene_wall",
     "from_parking": "osm_w667555908",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "sirene_wall",
+    "gb_id": "",
     "length_m": 1014,
     "footpath_m": 282,
     "road_m": 722,
-    "walk_min_est": 17,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "",
+    "implied_kmh": "",
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -35250,472 +33276,364 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.957804,
+      37.033891
      ],
      [
-      26.953129,
-      37.043278
+      26.957781,
+      37.03387
      ],
      [
-      26.952872,
-      37.043264
+      26.957759,
+      37.033911
      ],
      [
-      26.953034,
-      37.043086
+      26.957718,
+      37.033962
      ],
      [
-      26.953139,
-      37.042944
-     ],
-     [
-      26.95324,
-      37.042799
-     ],
-     [
-      26.953354,
-      37.042613
-     ],
-     [
-      26.953486,
-      37.042465
-     ],
-     [
-      26.953639,
-      37.042345
-     ],
-     [
-      26.953687,
-      37.042299
-     ],
-     [
-      26.953736,
-      37.042231
-     ],
-     [
-      26.953922,
-      37.041835
-     ],
-     [
-      26.954038,
-      37.041613
-     ],
-     [
-      26.954104,
-      37.041524
-     ],
-     [
-      26.954256,
-      37.04142
-     ],
-     [
-      26.954456,
-      37.041294
-     ],
-     [
-      26.954488,
-      37.041261
-     ],
-     [
-      26.954505,
-      37.041208
-     ],
-     [
-      26.954497,
-      37.041158
-     ],
-     [
-      26.954434,
-      37.041126
-     ],
-     [
-      26.954341,
-      37.041128
-     ],
-     [
-      26.954238,
-      37.041176
-     ],
-     [
-      26.954095,
-      37.041244
-     ],
-     [
-      26.953927,
-      37.041357
-     ],
-     [
-      26.953739,
-      37.0415
-     ],
-     [
-      26.953559,
-      37.041676
-     ],
-     [
-      26.95328,
-      37.041926
-     ],
-     [
-      26.95298,
-      37.042149
-     ],
-     [
-      26.952682,
-      37.042381
-     ],
-     [
-      26.952535,
-      37.042513
-     ],
-     [
-      26.95247,
-      37.042568
-     ],
-     [
-      26.952438,
-      37.042582
-     ],
-     [
-      26.952389,
-      37.042578
-     ],
-     [
-      26.952358,
-      37.042557
-     ],
-     [
-      26.952354,
-      37.04253
-     ],
-     [
-      26.952357,
-      37.042501
-     ],
-     [
-      26.952393,
-      37.042439
-     ],
-     [
-      26.952601,
-      37.042215
-     ],
-     [
-      26.952743,
-      37.042064
-     ],
-     [
-      26.952833,
-      37.041945
-     ],
-     [
-      26.952905,
-      37.041814
-     ],
-     [
-      26.953119,
-      37.041423
-     ],
-     [
-      26.953331,
-      37.041021
-     ],
-     [
-      26.953541,
-      37.040693
-     ],
-     [
-      26.953621,
-      37.040599
-     ],
-     [
-      26.953746,
-      37.040489
-     ],
-     [
-      26.953791,
-      37.040418
-     ],
-     [
-      26.953753,
-      37.040335
-     ],
-     [
-      26.953847,
-      37.04033
-     ],
-     [
-      26.954007,
-      37.040332
-     ],
-     [
-      26.954177,
-      37.040316
-     ],
-     [
-      26.954324,
-      37.040257
-     ],
-     [
-      26.954397,
-      37.040215
-     ],
-     [
-      26.954498,
-      37.04018
-     ],
-     [
-      26.954595,
-      37.040137
-     ],
-     [
-      26.954654,
-      37.04008
-     ],
-     [
-      26.954669,
-      37.040035
-     ],
-     [
-      26.954743,
-      37.039959
-     ],
-     [
-      26.954897,
-      37.039859
-     ],
-     [
-      26.954993,
-      37.0398
-     ],
-     [
-      26.955074,
-      37.039774
-     ],
-     [
-      26.95518,
-      37.039707
-     ],
-     [
-      26.955294,
-      37.039689
-     ],
-     [
-      26.955364,
-      37.039683
-     ],
-     [
-      26.955401,
-      37.039657
-     ],
-     [
-      26.955467,
-      37.039639
-     ],
-     [
-      26.955555,
-      37.039648
-     ],
-     [
-      26.955684,
-      37.039609
-     ],
-     [
-      26.955817,
-      37.039583
-     ],
-     [
-      26.955945,
-      37.039545
-     ],
-     [
-      26.956034,
-      37.039495
-     ],
-     [
-      26.956081,
-      37.03941
-     ],
-     [
-      26.956229,
-      37.039292
-     ],
-     [
-      26.956335,
-      37.039236
-     ],
-     [
-      26.956412,
-      37.039131
-     ],
-     [
-      26.956556,
-      37.039014
-     ],
-     [
-      26.956768,
-      37.038814
-     ],
-     [
-      26.956822,
-      37.03869
-     ],
-     [
-      26.956872,
-      37.038633
-     ],
-     [
-      26.956948,
-      37.038581
-     ],
-     [
-      26.957084,
-      37.038521
-     ],
-     [
-      26.957202,
-      37.038457
+      26.957505,
+      37.034193
      ],
      [
       26.957223,
-      37.038388
+      37.034454
      ],
      [
-      26.957206,
-      37.03832
+      26.957352,
+      37.034502
      ],
      [
-      26.957276,
-      37.038233
+      26.957476,
+      37.034553
      ],
      [
-      26.957381,
-      37.038139
+      26.957537,
+      37.03457
      ],
      [
-      26.957405,
-      37.038119
+      26.957635,
+      37.034613
      ],
      [
-      26.957456,
-      37.038102
+      26.957703,
+      37.034652
      ],
      [
-      26.957528,
-      37.038092
+      26.95779,
+      37.034695
      ],
      [
-      26.957569,
-      37.038072
+      26.957843,
+      37.034731
      ],
      [
-      26.957603,
-      37.038068
+      26.957859,
+      37.034744
      ],
      [
-      26.957656,
-      37.038066
+      26.957866,
+      37.034757
      ],
      [
-      26.957745,
-      37.038043
+      26.957864,
+      37.034769
      ],
      [
-      26.957793,
-      37.038008
+      26.957844,
+      37.034792
      ],
      [
-      26.957836,
-      37.037985
+      26.95771,
+      37.034887
      ],
      [
-      26.957852,
-      37.037946
+      26.957594,
+      37.034971
      ],
      [
-      26.957937,
-      37.037918
+      26.957648,
+      37.035024
      ],
      [
-      26.957997,
-      37.037904
+      26.957713,
+      37.035048
      ],
      [
-      26.958032,
-      37.037867
+      26.957761,
+      37.035106
      ],
      [
-      26.958072,
-      37.037829
+      26.957843,
+      37.035158
      ],
      [
-      26.95812,
-      37.037807
+      26.9579,
+      37.035191
      ],
      [
-      26.958187,
-      37.037823
+      26.957915,
+      37.035241
      ],
      [
-      26.958253,
-      37.037822
+      26.957969,
+      37.035295
      ],
      [
-      26.958262,
-      37.037803
+      26.958056,
+      37.035312
      ],
      [
-      26.958294,
-      37.037775
+      26.958131,
+      37.035321
      ],
      [
-      26.958348,
-      37.037739
+      26.958217,
+      37.035301
      ],
      [
-      26.958369,
-      37.037689
+      26.958242,
+      37.035327
      ],
      [
-      26.958409,
-      37.037658
+      26.958274,
+      37.035383
      ],
      [
-      26.958466,
-      37.037643
+      26.958364,
+      37.035419
      ],
      [
-      26.958484,
-      37.037587
+      26.95849,
+      37.035461
      ],
      [
-      26.958538,
-      37.037566
+      26.958518,
+      37.035493
      ],
      [
-      26.958581,
-      37.03754
+      26.958608,
+      37.035504
      ],
      [
-      26.958602,
-      37.037502
+      26.958665,
+      37.035558
      ],
      [
-      26.958634,
-      37.037401
+      26.958716,
+      37.035553
      ],
      [
-      26.958659,
-      37.037369
+      26.958745,
+      37.035602
      ],
      [
-      26.958696,
-      37.037333
+      26.95877,
+      37.035648
      ],
      [
-      26.95875,
-      37.037305
+      26.958806,
+      37.035639
+     ],
+     [
+      26.958809,
+      37.035685
+     ],
+     [
+      26.958945,
+      37.03567
+     ],
+     [
+      26.958945,
+      37.03577
+     ],
+     [
+      26.958945,
+      37.03584
+     ],
+     [
+      26.958967,
+      37.035891
+     ],
+     [
+      26.958978,
+      37.035925
+     ],
+     [
+      26.959017,
+      37.035928
+     ],
+     [
+      26.959015,
+      37.035971
+     ],
+     [
+      26.959003,
+      37.036012
+     ],
+     [
+      26.959004,
+      37.036039
+     ],
+     [
+      26.95902,
+      37.036059
+     ],
+     [
+      26.959076,
+      37.036056
+     ],
+     [
+      26.959143,
+      37.03605
+     ],
+     [
+      26.95917,
+      37.036028
+     ],
+     [
+      26.959218,
+      37.036028
+     ],
+     [
+      26.959277,
+      37.036035
+     ],
+     [
+      26.959323,
+      37.036027
+     ],
+     [
+      26.959342,
+      37.036048
+     ],
+     [
+      26.959331,
+      37.036091
+     ],
+     [
+      26.959333,
+      37.036136
+     ],
+     [
+      26.959323,
+      37.036183
+     ],
+     [
+      26.959325,
+      37.036206
+     ],
+     [
+      26.959365,
+      37.036204
+     ],
+     [
+      26.959368,
+      37.036234
+     ],
+     [
+      26.959427,
+      37.036223
+     ],
+     [
+      26.959499,
+      37.036232
+     ],
+     [
+      26.95954,
+      37.036251
+     ],
+     [
+      26.959572,
+      37.036287
+     ],
+     [
+      26.959545,
+      37.036315
+     ],
+     [
+      26.959518,
+      37.036345
+     ],
+     [
+      26.959516,
+      37.036392
+     ],
+     [
+      26.959505,
+      37.03646
+     ],
+     [
+      26.959516,
+      37.036501
+     ],
+     [
+      26.959491,
+      37.036544
+     ],
+     [
+      26.959512,
+      37.036563
+     ],
+     [
+      26.959485,
+      37.03663
+     ],
+     [
+      26.959489,
+      37.036691
+     ],
+     [
+      26.959386,
+      37.03677
+     ],
+     [
+      26.959304,
+      37.036807
+     ],
+     [
+      26.959242,
+      37.036839
+     ],
+     [
+      26.959213,
+      37.036886
+     ],
+     [
+      26.959181,
+      37.036903
+     ],
+     [
+      26.959136,
+      37.036957
+     ],
+     [
+      26.959103,
+      37.03701
+     ],
+     [
+      26.959058,
+      37.037027
+     ],
+     [
+      26.95901,
+      37.037085
+     ],
+     [
+      26.958953,
+      37.037121
+     ],
+     [
+      26.958911,
+      37.037169
+     ],
+     [
+      26.958843,
+      37.037196
+     ],
+     [
+      26.958777,
+      37.037217
      ],
      [
       26.958777,
@@ -35724,14 +33642,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__skalia_balcony",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p10__skalia_balcony",
+    "from_parking": "gb_p10",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "skalia_balcony",
-    "length_m": 1471,
-    "footpath_m": 629,
-    "road_m": 820,
-    "walk_min_est": 25,
-    "check": "ok",
+    "gb_id": "10",
+    "length_m": 614,
+    "footpath_m": 428,
+    "road_m": 183,
+    "start_gap_m": 3,
+    "end_gap_m": 0,
+    "book_walk_min": "15-25",
+    "implied_kmh": 1.8,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -35743,528 +33668,308 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.957804,
+      37.033891
      ],
      [
-      26.953129,
-      37.043278
+      26.957781,
+      37.03387
      ],
      [
-      26.952872,
-      37.043264
+      26.957759,
+      37.033911
      ],
      [
-      26.953034,
-      37.043086
+      26.957718,
+      37.033962
      ],
      [
-      26.953139,
-      37.042944
-     ],
-     [
-      26.95324,
-      37.042799
-     ],
-     [
-      26.953354,
-      37.042613
-     ],
-     [
-      26.953486,
-      37.042465
-     ],
-     [
-      26.953639,
-      37.042345
-     ],
-     [
-      26.953687,
-      37.042299
-     ],
-     [
-      26.953736,
-      37.042231
-     ],
-     [
-      26.953922,
-      37.041835
-     ],
-     [
-      26.954038,
-      37.041613
-     ],
-     [
-      26.954104,
-      37.041524
-     ],
-     [
-      26.954256,
-      37.04142
-     ],
-     [
-      26.954456,
-      37.041294
-     ],
-     [
-      26.954488,
-      37.041261
-     ],
-     [
-      26.954505,
-      37.041208
-     ],
-     [
-      26.954497,
-      37.041158
-     ],
-     [
-      26.954434,
-      37.041126
-     ],
-     [
-      26.954341,
-      37.041128
-     ],
-     [
-      26.954238,
-      37.041176
-     ],
-     [
-      26.954095,
-      37.041244
-     ],
-     [
-      26.953927,
-      37.041357
-     ],
-     [
-      26.953739,
-      37.0415
-     ],
-     [
-      26.953559,
-      37.041676
-     ],
-     [
-      26.95328,
-      37.041926
-     ],
-     [
-      26.95298,
-      37.042149
-     ],
-     [
-      26.952682,
-      37.042381
-     ],
-     [
-      26.952535,
-      37.042513
-     ],
-     [
-      26.95247,
-      37.042568
-     ],
-     [
-      26.952438,
-      37.042582
-     ],
-     [
-      26.952389,
-      37.042578
-     ],
-     [
-      26.952358,
-      37.042557
-     ],
-     [
-      26.952354,
-      37.04253
-     ],
-     [
-      26.952357,
-      37.042501
-     ],
-     [
-      26.952393,
-      37.042439
-     ],
-     [
-      26.952601,
-      37.042215
-     ],
-     [
-      26.952743,
-      37.042064
-     ],
-     [
-      26.952833,
-      37.041945
-     ],
-     [
-      26.952905,
-      37.041814
-     ],
-     [
-      26.953119,
-      37.041423
-     ],
-     [
-      26.953331,
-      37.041021
-     ],
-     [
-      26.953541,
-      37.040693
-     ],
-     [
-      26.953621,
-      37.040599
-     ],
-     [
-      26.953746,
-      37.040489
-     ],
-     [
-      26.953791,
-      37.040418
-     ],
-     [
-      26.953753,
-      37.040335
-     ],
-     [
-      26.953847,
-      37.04033
-     ],
-     [
-      26.954007,
-      37.040332
-     ],
-     [
-      26.954177,
-      37.040316
-     ],
-     [
-      26.954324,
-      37.040257
-     ],
-     [
-      26.954397,
-      37.040215
-     ],
-     [
-      26.954498,
-      37.04018
-     ],
-     [
-      26.954595,
-      37.040137
-     ],
-     [
-      26.954654,
-      37.04008
-     ],
-     [
-      26.954669,
-      37.040035
-     ],
-     [
-      26.954743,
-      37.039959
-     ],
-     [
-      26.954897,
-      37.039859
-     ],
-     [
-      26.954993,
-      37.0398
-     ],
-     [
-      26.955074,
-      37.039774
-     ],
-     [
-      26.95518,
-      37.039707
-     ],
-     [
-      26.955294,
-      37.039689
-     ],
-     [
-      26.955364,
-      37.039683
-     ],
-     [
-      26.955401,
-      37.039657
-     ],
-     [
-      26.955467,
-      37.039639
-     ],
-     [
-      26.955555,
-      37.039648
-     ],
-     [
-      26.955684,
-      37.039609
-     ],
-     [
-      26.955817,
-      37.039583
-     ],
-     [
-      26.955945,
-      37.039545
-     ],
-     [
-      26.956034,
-      37.039495
-     ],
-     [
-      26.956081,
-      37.03941
-     ],
-     [
-      26.956229,
-      37.039292
-     ],
-     [
-      26.956335,
-      37.039236
-     ],
-     [
-      26.956412,
-      37.039131
-     ],
-     [
-      26.956556,
-      37.039014
-     ],
-     [
-      26.956768,
-      37.038814
-     ],
-     [
-      26.956822,
-      37.03869
-     ],
-     [
-      26.956872,
-      37.038633
-     ],
-     [
-      26.956948,
-      37.038581
-     ],
-     [
-      26.957084,
-      37.038521
-     ],
-     [
-      26.957202,
-      37.038457
+      26.957505,
+      37.034193
      ],
      [
       26.957223,
-      37.038388
+      37.034454
      ],
      [
-      26.957206,
-      37.03832
+      26.957352,
+      37.034502
      ],
      [
-      26.957276,
-      37.038233
+      26.957476,
+      37.034553
      ],
      [
-      26.957381,
-      37.038139
+      26.957537,
+      37.03457
      ],
      [
-      26.957405,
-      37.038119
+      26.957635,
+      37.034613
      ],
      [
-      26.957456,
-      37.038102
+      26.957703,
+      37.034652
      ],
      [
-      26.957528,
-      37.038092
+      26.95779,
+      37.034695
      ],
      [
-      26.957569,
-      37.038072
+      26.957843,
+      37.034731
      ],
      [
-      26.957603,
-      37.038068
+      26.957859,
+      37.034744
      ],
      [
-      26.957656,
-      37.038066
+      26.957866,
+      37.034757
      ],
      [
-      26.957745,
-      37.038043
+      26.957864,
+      37.034769
      ],
      [
-      26.957793,
-      37.038008
+      26.957844,
+      37.034792
      ],
      [
-      26.957836,
-      37.037985
+      26.95771,
+      37.034887
      ],
      [
-      26.957852,
-      37.037946
+      26.957594,
+      37.034971
      ],
      [
-      26.957937,
-      37.037918
+      26.957648,
+      37.035024
      ],
      [
-      26.957997,
-      37.037904
+      26.957713,
+      37.035048
      ],
      [
-      26.958032,
-      37.037867
+      26.957761,
+      37.035106
      ],
      [
-      26.958072,
-      37.037829
+      26.957843,
+      37.035158
      ],
      [
-      26.95812,
-      37.037807
+      26.9579,
+      37.035191
      ],
      [
-      26.958187,
-      37.037823
+      26.957915,
+      37.035241
      ],
      [
-      26.958253,
-      37.037822
+      26.957969,
+      37.035295
      ],
      [
-      26.958262,
-      37.037803
+      26.958056,
+      37.035312
      ],
      [
-      26.958294,
-      37.037775
+      26.958131,
+      37.035321
      ],
      [
-      26.958348,
-      37.037739
+      26.958217,
+      37.035301
      ],
      [
-      26.958369,
-      37.037689
+      26.958242,
+      37.035327
      ],
      [
-      26.958409,
-      37.037658
+      26.958274,
+      37.035383
      ],
      [
-      26.958466,
-      37.037643
+      26.958364,
+      37.035419
      ],
      [
-      26.958484,
-      37.037587
+      26.95849,
+      37.035461
      ],
      [
-      26.958538,
-      37.037566
+      26.958518,
+      37.035493
      ],
      [
-      26.958581,
-      37.03754
+      26.958608,
+      37.035504
      ],
      [
-      26.958602,
-      37.037502
+      26.958665,
+      37.035558
      ],
      [
-      26.958634,
-      37.037401
+      26.958716,
+      37.035553
      ],
      [
-      26.958659,
-      37.037369
+      26.958745,
+      37.035602
      ],
      [
-      26.958696,
-      37.037333
+      26.95877,
+      37.035648
      ],
      [
-      26.95875,
-      37.037305
+      26.958806,
+      37.035639
      ],
      [
-      26.958777,
-      37.037264
+      26.958809,
+      37.035685
      ],
      [
-      26.958777,
-      37.037217
+      26.958945,
+      37.03567
      ],
      [
-      26.958843,
-      37.037196
+      26.958945,
+      37.03577
      ],
      [
-      26.958911,
-      37.037169
+      26.958945,
+      37.03584
      ],
      [
-      26.958953,
-      37.037121
+      26.958967,
+      37.035891
      ],
      [
-      26.95901,
-      37.037085
+      26.958978,
+      37.035925
      ],
      [
-      26.959058,
-      37.037027
+      26.959017,
+      37.035928
      ],
      [
-      26.959103,
-      37.03701
+      26.959015,
+      37.035971
      ],
      [
-      26.959136,
-      37.036957
+      26.959003,
+      37.036012
      ],
      [
-      26.959181,
-      37.036903
+      26.959004,
+      37.036039
      ],
      [
-      26.959213,
-      37.036886
+      26.95902,
+      37.036059
      ],
      [
-      26.959242,
-      37.036839
+      26.959076,
+      37.036056
      ],
      [
-      26.959304,
-      37.036807
+      26.959143,
+      37.03605
      ],
      [
-      26.959386,
-      37.03677
+      26.95917,
+      37.036028
+     ],
+     [
+      26.959218,
+      37.036028
+     ],
+     [
+      26.959277,
+      37.036035
+     ],
+     [
+      26.959323,
+      37.036027
+     ],
+     [
+      26.959342,
+      37.036048
+     ],
+     [
+      26.959331,
+      37.036091
+     ],
+     [
+      26.959333,
+      37.036136
+     ],
+     [
+      26.959323,
+      37.036183
+     ],
+     [
+      26.959325,
+      37.036206
+     ],
+     [
+      26.959365,
+      37.036204
+     ],
+     [
+      26.959368,
+      37.036234
+     ],
+     [
+      26.959427,
+      37.036223
+     ],
+     [
+      26.959499,
+      37.036232
+     ],
+     [
+      26.95954,
+      37.036251
+     ],
+     [
+      26.959572,
+      37.036287
+     ],
+     [
+      26.959545,
+      37.036315
+     ],
+     [
+      26.959518,
+      37.036345
+     ],
+     [
+      26.959516,
+      37.036392
+     ],
+     [
+      26.959505,
+      37.03646
+     ],
+     [
+      26.959516,
+      37.036501
+     ],
+     [
+      26.959491,
+      37.036544
+     ],
+     [
+      26.959512,
+      37.036563
+     ],
+     [
+      26.959485,
+      37.03663
      ],
      [
       26.959489,
@@ -36313,14 +34018,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__skalia_cave",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p10__skalia_cave",
+    "from_parking": "gb_p10",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "skalia_cave",
-    "length_m": 1661,
-    "footpath_m": 819,
-    "road_m": 820,
-    "walk_min_est": 28,
-    "check": "ok",
+    "gb_id": "10",
+    "length_m": 616,
+    "footpath_m": 430,
+    "road_m": 183,
+    "start_gap_m": 3,
+    "end_gap_m": 0,
+    "book_walk_min": "15-25",
+    "implied_kmh": 1.8,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -36332,396 +34044,440 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.957804,
+      37.033891
      ],
      [
-      26.953129,
-      37.043278
+      26.957781,
+      37.03387
      ],
      [
-      26.952872,
-      37.043264
+      26.957759,
+      37.033911
      ],
      [
-      26.953034,
-      37.043086
+      26.957718,
+      37.033962
      ],
      [
-      26.953139,
-      37.042944
-     ],
-     [
-      26.95324,
-      37.042799
-     ],
-     [
-      26.953354,
-      37.042613
-     ],
-     [
-      26.953486,
-      37.042465
-     ],
-     [
-      26.953639,
-      37.042345
-     ],
-     [
-      26.953687,
-      37.042299
-     ],
-     [
-      26.953736,
-      37.042231
-     ],
-     [
-      26.953922,
-      37.041835
-     ],
-     [
-      26.954038,
-      37.041613
-     ],
-     [
-      26.954104,
-      37.041524
-     ],
-     [
-      26.954256,
-      37.04142
-     ],
-     [
-      26.954456,
-      37.041294
-     ],
-     [
-      26.954488,
-      37.041261
-     ],
-     [
-      26.954505,
-      37.041208
-     ],
-     [
-      26.954497,
-      37.041158
-     ],
-     [
-      26.954434,
-      37.041126
-     ],
-     [
-      26.954341,
-      37.041128
-     ],
-     [
-      26.954238,
-      37.041176
-     ],
-     [
-      26.954095,
-      37.041244
-     ],
-     [
-      26.953927,
-      37.041357
-     ],
-     [
-      26.953739,
-      37.0415
-     ],
-     [
-      26.953559,
-      37.041676
-     ],
-     [
-      26.95328,
-      37.041926
-     ],
-     [
-      26.95298,
-      37.042149
-     ],
-     [
-      26.952682,
-      37.042381
-     ],
-     [
-      26.952535,
-      37.042513
-     ],
-     [
-      26.95247,
-      37.042568
-     ],
-     [
-      26.952438,
-      37.042582
-     ],
-     [
-      26.952389,
-      37.042578
-     ],
-     [
-      26.952358,
-      37.042557
-     ],
-     [
-      26.952354,
-      37.04253
-     ],
-     [
-      26.952357,
-      37.042501
-     ],
-     [
-      26.952393,
-      37.042439
-     ],
-     [
-      26.952601,
-      37.042215
-     ],
-     [
-      26.952743,
-      37.042064
-     ],
-     [
-      26.952833,
-      37.041945
-     ],
-     [
-      26.952905,
-      37.041814
-     ],
-     [
-      26.953119,
-      37.041423
-     ],
-     [
-      26.953331,
-      37.041021
-     ],
-     [
-      26.953541,
-      37.040693
-     ],
-     [
-      26.953621,
-      37.040599
-     ],
-     [
-      26.953746,
-      37.040489
-     ],
-     [
-      26.953791,
-      37.040418
-     ],
-     [
-      26.953753,
-      37.040335
-     ],
-     [
-      26.953847,
-      37.04033
-     ],
-     [
-      26.954007,
-      37.040332
-     ],
-     [
-      26.954177,
-      37.040316
-     ],
-     [
-      26.954324,
-      37.040257
-     ],
-     [
-      26.954397,
-      37.040215
-     ],
-     [
-      26.954498,
-      37.04018
-     ],
-     [
-      26.954595,
-      37.040137
-     ],
-     [
-      26.954654,
-      37.04008
-     ],
-     [
-      26.954669,
-      37.040035
-     ],
-     [
-      26.954743,
-      37.039959
-     ],
-     [
-      26.954897,
-      37.039859
-     ],
-     [
-      26.954993,
-      37.0398
-     ],
-     [
-      26.955074,
-      37.039774
-     ],
-     [
-      26.95518,
-      37.039707
-     ],
-     [
-      26.955294,
-      37.039689
-     ],
-     [
-      26.955364,
-      37.039683
-     ],
-     [
-      26.955401,
-      37.039657
-     ],
-     [
-      26.955467,
-      37.039639
-     ],
-     [
-      26.955555,
-      37.039648
-     ],
-     [
-      26.955684,
-      37.039609
-     ],
-     [
-      26.955817,
-      37.039583
-     ],
-     [
-      26.955945,
-      37.039545
-     ],
-     [
-      26.956034,
-      37.039495
-     ],
-     [
-      26.956081,
-      37.03941
-     ],
-     [
-      26.956229,
-      37.039292
-     ],
-     [
-      26.956335,
-      37.039236
-     ],
-     [
-      26.956412,
-      37.039131
-     ],
-     [
-      26.956556,
-      37.039014
-     ],
-     [
-      26.956768,
-      37.038814
-     ],
-     [
-      26.956822,
-      37.03869
-     ],
-     [
-      26.956872,
-      37.038633
-     ],
-     [
-      26.956948,
-      37.038581
-     ],
-     [
-      26.957084,
-      37.038521
-     ],
-     [
-      26.957202,
-      37.038457
+      26.957505,
+      37.034193
      ],
      [
       26.957223,
-      37.038388
+      37.034454
      ],
      [
-      26.957206,
-      37.03832
+      26.957352,
+      37.034502
      ],
      [
-      26.957276,
-      37.038233
+      26.957476,
+      37.034553
      ],
      [
-      26.957381,
-      37.038139
+      26.957537,
+      37.03457
      ],
      [
-      26.957405,
-      37.038119
+      26.957635,
+      37.034613
      ],
      [
-      26.957456,
-      37.038102
+      26.957703,
+      37.034652
      ],
      [
-      26.957528,
-      37.038092
+      26.95779,
+      37.034695
      ],
      [
-      26.957569,
-      37.038072
+      26.957843,
+      37.034731
      ],
      [
-      26.957603,
-      37.038068
+      26.957859,
+      37.034744
      ],
      [
-      26.957656,
-      37.038066
+      26.957866,
+      37.034757
      ],
      [
-      26.957745,
-      37.038043
+      26.957864,
+      37.034769
      ],
      [
-      26.957793,
-      37.038008
+      26.957844,
+      37.034792
      ],
      [
-      26.957836,
-      37.037985
+      26.95771,
+      37.034887
      ],
      [
-      26.957852,
-      37.037946
+      26.957594,
+      37.034971
      ],
      [
-      26.957937,
-      37.037918
+      26.957648,
+      37.035024
      ],
      [
-      26.957997,
-      37.037904
+      26.957713,
+      37.035048
+     ],
+     [
+      26.957761,
+      37.035106
+     ],
+     [
+      26.957843,
+      37.035158
+     ],
+     [
+      26.9579,
+      37.035191
+     ],
+     [
+      26.957915,
+      37.035241
+     ],
+     [
+      26.957969,
+      37.035295
+     ],
+     [
+      26.958056,
+      37.035312
+     ],
+     [
+      26.958131,
+      37.035321
+     ],
+     [
+      26.958217,
+      37.035301
+     ],
+     [
+      26.958242,
+      37.035327
+     ],
+     [
+      26.958274,
+      37.035383
+     ],
+     [
+      26.958364,
+      37.035419
+     ],
+     [
+      26.95849,
+      37.035461
+     ],
+     [
+      26.958518,
+      37.035493
+     ],
+     [
+      26.958608,
+      37.035504
+     ],
+     [
+      26.958665,
+      37.035558
+     ],
+     [
+      26.958716,
+      37.035553
+     ],
+     [
+      26.958745,
+      37.035602
+     ],
+     [
+      26.95877,
+      37.035648
+     ],
+     [
+      26.958806,
+      37.035639
+     ],
+     [
+      26.958809,
+      37.035685
+     ],
+     [
+      26.958945,
+      37.03567
+     ],
+     [
+      26.958945,
+      37.03577
+     ],
+     [
+      26.958945,
+      37.03584
+     ],
+     [
+      26.958967,
+      37.035891
+     ],
+     [
+      26.958978,
+      37.035925
+     ],
+     [
+      26.959017,
+      37.035928
+     ],
+     [
+      26.959015,
+      37.035971
+     ],
+     [
+      26.959003,
+      37.036012
+     ],
+     [
+      26.959004,
+      37.036039
+     ],
+     [
+      26.95902,
+      37.036059
+     ],
+     [
+      26.959076,
+      37.036056
+     ],
+     [
+      26.959143,
+      37.03605
+     ],
+     [
+      26.95917,
+      37.036028
+     ],
+     [
+      26.959218,
+      37.036028
+     ],
+     [
+      26.959277,
+      37.036035
+     ],
+     [
+      26.959323,
+      37.036027
+     ],
+     [
+      26.959342,
+      37.036048
+     ],
+     [
+      26.959331,
+      37.036091
+     ],
+     [
+      26.959333,
+      37.036136
+     ],
+     [
+      26.959323,
+      37.036183
+     ],
+     [
+      26.959325,
+      37.036206
+     ],
+     [
+      26.959365,
+      37.036204
+     ],
+     [
+      26.959368,
+      37.036234
+     ],
+     [
+      26.959427,
+      37.036223
+     ],
+     [
+      26.959499,
+      37.036232
+     ],
+     [
+      26.95954,
+      37.036251
+     ],
+     [
+      26.959572,
+      37.036287
+     ],
+     [
+      26.959545,
+      37.036315
+     ],
+     [
+      26.959518,
+      37.036345
+     ],
+     [
+      26.959516,
+      37.036392
+     ],
+     [
+      26.959505,
+      37.03646
+     ],
+     [
+      26.959516,
+      37.036501
+     ],
+     [
+      26.959491,
+      37.036544
+     ],
+     [
+      26.959512,
+      37.036563
+     ],
+     [
+      26.959485,
+      37.03663
+     ],
+     [
+      26.959489,
+      37.036691
+     ],
+     [
+      26.959386,
+      37.03677
+     ],
+     [
+      26.959304,
+      37.036807
+     ],
+     [
+      26.959242,
+      37.036839
+     ],
+     [
+      26.959213,
+      37.036886
+     ],
+     [
+      26.959181,
+      37.036903
+     ],
+     [
+      26.959136,
+      37.036957
+     ],
+     [
+      26.959103,
+      37.03701
+     ],
+     [
+      26.959058,
+      37.037027
+     ],
+     [
+      26.95901,
+      37.037085
+     ],
+     [
+      26.958953,
+      37.037121
+     ],
+     [
+      26.958911,
+      37.037169
+     ],
+     [
+      26.958843,
+      37.037196
+     ],
+     [
+      26.958777,
+      37.037217
+     ],
+     [
+      26.958777,
+      37.037264
+     ],
+     [
+      26.95875,
+      37.037305
+     ],
+     [
+      26.958696,
+      37.037333
+     ],
+     [
+      26.958659,
+      37.037369
+     ],
+     [
+      26.958634,
+      37.037401
+     ],
+     [
+      26.958602,
+      37.037502
+     ],
+     [
+      26.958581,
+      37.03754
+     ],
+     [
+      26.958538,
+      37.037566
+     ],
+     [
+      26.958484,
+      37.037587
+     ],
+     [
+      26.958466,
+      37.037643
+     ],
+     [
+      26.958409,
+      37.037658
+     ],
+     [
+      26.958369,
+      37.037689
+     ],
+     [
+      26.958348,
+      37.037739
+     ],
+     [
+      26.958294,
+      37.037775
+     ],
+     [
+      26.958262,
+      37.037803
+     ],
+     [
+      26.958253,
+      37.037822
+     ],
+     [
+      26.958187,
+      37.037823
+     ],
+     [
+      26.95812,
+      37.037807
+     ],
+     [
+      26.958072,
+      37.037829
      ],
      [
       26.958032,
@@ -36730,14 +34486,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__skalia_pillar",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p10__skalia_pillar",
+    "from_parking": "gb_p10",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "skalia_pillar",
-    "length_m": 1367,
-    "footpath_m": 525,
-    "road_m": 820,
-    "walk_min_est": 23,
-    "check": "ok",
+    "gb_id": "10",
+    "length_m": 718,
+    "footpath_m": 532,
+    "road_m": 183,
+    "start_gap_m": 3,
+    "end_gap_m": 0,
+    "book_walk_min": "15-25",
+    "implied_kmh": 2.2,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -36977,20 +34740,27 @@
       37.005613
      ],
      [
-      26.947839,
-      37.005552
+      26.947834,
+      37.005556
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w255006731__spartacus",
     "from_parking": "osm_w255006731",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "spartacus",
+    "gb_id": "31",
     "length_m": 959,
     "footpath_m": 831,
     "road_m": 104,
-    "walk_min_est": 16,
-    "check": "ok",
+    "start_gap_m": 15,
+    "end_gap_m": 9,
+    "book_walk_min": "25",
+    "implied_kmh": 2.3,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -37066,12 +34836,19 @@
    "properties": {
     "path_id": "osm_w255006731__spartan_wall",
     "from_parking": "osm_w255006731",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "spartan_wall",
+    "gb_id": "32",
     "length_m": 372,
     "footpath_m": 253,
     "road_m": 104,
-    "walk_min_est": 6,
-    "check": "ok",
+    "start_gap_m": 15,
+    "end_gap_m": 0,
+    "book_walk_min": "25",
+    "implied_kmh": 0.9,
+    "check": "length vs book time: 0.9 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -37219,20 +34996,27 @@
       37.00063
      ],
      [
-      26.943409,
-      37.001161
+      26.94341,
+      37.00116
      ]
     ]
    },
    "properties": {
     "path_id": "osm_w667555909__stankill",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "stankill",
+    "gb_id": "36",
     "length_m": 682,
     "footpath_m": 578,
     "road_m": 16,
-    "walk_min_est": 12,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 78,
+    "book_walk_min": "25-30",
+    "implied_kmh": 1.5,
+    "check": "crag 78 m off network; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -37700,12 +35484,19 @@
    "properties": {
     "path_id": "osm_w1230442301__summer_wine",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "summer_wine",
+    "gb_id": "22",
     "length_m": 1890,
     "footpath_m": 487,
     "road_m": 1397,
-    "walk_min_est": 32,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "3-45",
+    "implied_kmh": 4.7,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -38141,12 +35932,19 @@
    "properties": {
     "path_id": "osm_w1230442301__summertime",
     "from_parking": "osm_w1230442301",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "summertime",
+    "gb_id": "22",
     "length_m": 1784,
     "footpath_m": 382,
     "road_m": 1397,
-    "walk_min_est": 31,
-    "check": "ok",
+    "start_gap_m": 6,
+    "end_gap_m": 0,
+    "book_walk_min": "3-45",
+    "implied_kmh": 4.5,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -38870,12 +36668,19 @@
    "properties": {
     "path_id": "osm_w667555909__symplegades",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "symplegades",
+    "gb_id": "41",
     "length_m": 3119,
     "footpath_m": 1912,
     "road_m": 1196,
-    "walk_min_est": 53,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "10-15",
+    "implied_kmh": 15.0,
+    "check": "length vs book time: 15.0 km/h; start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -38887,572 +36692,272 @@
     "type": "LineString",
     "coordinates": [
      [
-      26.953011,
-      37.04345
+      26.9571,
+      37.051531
      ],
      [
-      26.953129,
-      37.043278
+      26.957095,
+      37.051459
      ],
      [
-      26.952872,
-      37.043264
+      26.957564,
+      37.0517
      ],
      [
-      26.952777,
-      37.043388
+      26.958035,
+      37.051863
      ],
      [
-      26.952721,
-      37.043456
+      26.958046,
+      37.051891
      ],
      [
-      26.95266,
-      37.04357
+      26.95803,
+      37.052028
      ],
      [
-      26.952632,
-      37.043628
+      26.957871,
+      37.052276
      ],
      [
-      26.95261,
-      37.043703
+      26.957751,
+      37.052493
      ],
      [
-      26.952593,
-      37.043802
+      26.957617,
+      37.052653
      ],
      [
-      26.952578,
-      37.043967
+      26.957506,
+      37.052722
      ],
      [
-      26.952573,
-      37.04445
+      26.95719,
+      37.05293
      ],
      [
-      26.952577,
-      37.04495
+      26.957027,
+      37.053073
      ],
      [
-      26.952595,
-      37.045278
+      26.956849,
+      37.053238
      ],
      [
-      26.952584,
-      37.045389
+      26.956651,
+      37.053458
      ],
      [
-      26.952566,
-      37.045475
+      26.956479,
+      37.053632
      ],
      [
-      26.952521,
-      37.045677
+      26.95638,
+      37.053775
      ],
      [
-      26.952497,
-      37.045769
+      26.956179,
+      37.053963
      ],
      [
-      26.952475,
-      37.045934
+      26.955793,
+      37.054357
      ],
      [
-      26.952469,
-      37.045995
+      26.955595,
+      37.054528
      ],
      [
-      26.95247,
-      37.046061
+      26.95543,
+      37.054657
      ],
      [
-      26.952465,
-      37.046196
+      26.955209,
+      37.054788
      ],
      [
-      26.952459,
-      37.046391
+      26.955052,
+      37.054875
      ],
      [
-      26.952466,
-      37.046505
+      26.955002,
+      37.054946
      ],
      [
-      26.952487,
-      37.046577
+      26.954843,
+      37.055141
      ],
      [
-      26.952527,
-      37.04666
+      26.954695,
+      37.055252
      ],
      [
-      26.952574,
-      37.046736
+      26.954532,
+      37.055432
      ],
      [
-      26.952729,
-      37.046896
+      26.954272,
+      37.055731
      ],
      [
-      26.952844,
-      37.047011
+      26.954108,
+      37.056006
      ],
      [
-      26.952941,
-      37.047117
+      26.953939,
+      37.056282
      ],
      [
-      26.952995,
-      37.047199
+      26.95384,
+      37.056378
      ],
      [
-      26.953023,
-      37.047283
+      26.953712,
+      37.056534
      ],
      [
-      26.953046,
-      37.047414
+      26.953609,
+      37.056727
      ],
      [
-      26.953039,
-      37.047584
+      26.953537,
+      37.056868
      ],
      [
-      26.953018,
-      37.047747
+      26.953465,
+      37.056979
      ],
      [
-      26.952984,
-      37.047879
+      26.953331,
+      37.057204
      ],
      [
-      26.95291,
-      37.048102
+      26.953215,
+      37.057262
      ],
      [
-      26.952863,
-      37.048254
+      26.953105,
+      37.057348
      ],
      [
-      26.952832,
-      37.048436
+      26.953012,
+      37.057414
      ],
      [
-      26.952799,
-      37.048626
+      26.952947,
+      37.057459
      ],
      [
-      26.952764,
-      37.048827
+      26.952864,
+      37.057472
      ],
      [
-      26.952703,
-      37.049086
+      26.952738,
+      37.057508
      ],
      [
-      26.952641,
-      37.049278
+      26.952518,
+      37.057609
      ],
      [
-      26.952578,
-      37.049475
+      26.952204,
+      37.057656
      ],
      [
-      26.952504,
-      37.049653
+      26.952103,
+      37.057641
      ],
      [
-      26.952412,
-      37.049768
+      26.952051,
+      37.057654
      ],
      [
-      26.952326,
-      37.049871
+      26.952012,
+      37.057688
      ],
      [
-      26.952148,
-      37.050084
+      26.951938,
+      37.057707
      ],
      [
-      26.952085,
-      37.050169
+      26.951907,
+      37.057763
      ],
      [
-      26.952065,
-      37.05024
+      26.951839,
+      37.057846
      ],
      [
-      26.952078,
-      37.050274
+      26.951735,
+      37.0579
      ],
      [
-      26.952055,
-      37.050338
+      26.951636,
+      37.057931
      ],
      [
-      26.952033,
-      37.050387
+      26.951491,
+      37.057996
      ],
      [
-      26.952031,
-      37.050426
+      26.951345,
+      37.05808
      ],
      [
-      26.952057,
-      37.050467
+      26.951258,
+      37.058094
      ],
      [
-      26.952067,
-      37.050551
+      26.951174,
+      37.05812
      ],
      [
-      26.952044,
-      37.050616
+      26.951045,
+      37.058148
      ],
      [
-      26.951873,
-      37.050721
+      26.950952,
+      37.058173
      ],
      [
-      26.951767,
-      37.050825
+      26.950828,
+      37.058176
      ],
      [
-      26.951725,
-      37.050846
+      26.950756,
+      37.058178
      ],
      [
-      26.951708,
-      37.050915
+      26.950692,
+      37.058169
      ],
      [
-      26.95163,
-      37.051006
+      26.950624,
+      37.058173
      ],
      [
-      26.951639,
-      37.051067
+      26.950547,
+      37.058169
      ],
      [
-      26.951587,
-      37.05114
+      26.950491,
+      37.058157
      ],
      [
-      26.951536,
-      37.051219
+      26.950429,
+      37.058159
      ],
      [
-      26.951468,
-      37.051279
+      26.950303,
+      37.058146
      ],
      [
-      26.951464,
-      37.05134
+      26.950189,
+      37.05814
      ],
      [
-      26.951388,
-      37.05142
-     ],
-     [
-      26.951348,
-      37.051472
-     ],
-     [
-      26.951222,
-      37.051561
-     ],
-     [
-      26.951197,
-      37.05165
-     ],
-     [
-      26.951148,
-      37.051789
-     ],
-     [
-      26.951072,
-      37.051973
-     ],
-     [
-      26.950923,
-      37.052119
-     ],
-     [
-      26.950884,
-      37.052214
-     ],
-     [
-      26.950972,
-      37.052225
-     ],
-     [
-      26.95102,
-      37.052256
-     ],
-     [
-      26.951023,
-      37.052348
-     ],
-     [
-      26.951055,
-      37.0524
-     ],
-     [
-      26.951107,
-      37.052462
-     ],
-     [
-      26.951098,
-      37.052525
-     ],
-     [
-      26.951133,
-      37.052691
-     ],
-     [
-      26.951207,
-      37.052835
-     ],
-     [
-      26.951247,
-      37.052897
-     ],
-     [
-      26.951318,
-      37.053042
-     ],
-     [
-      26.95137,
-      37.05314
-     ],
-     [
-      26.951422,
-      37.053254
-     ],
-     [
-      26.951458,
-      37.053349
-     ],
-     [
-      26.951475,
-      37.053421
-     ],
-     [
-      26.951505,
-      37.053485
-     ],
-     [
-      26.95147,
-      37.053519
-     ],
-     [
-      26.951442,
-      37.053602
-     ],
-     [
-      26.951461,
-      37.053731
-     ],
-     [
-      26.951447,
-      37.053839
-     ],
-     [
-      26.951403,
-      37.053947
-     ],
-     [
-      26.951384,
-      37.05399
-     ],
-     [
-      26.951388,
-      37.054091
-     ],
-     [
-      26.951354,
-      37.054141
-     ],
-     [
-      26.951315,
-      37.054266
-     ],
-     [
-      26.951275,
-      37.054353
-     ],
-     [
-      26.951221,
-      37.054419
-     ],
-     [
-      26.951248,
-      37.054492
-     ],
-     [
-      26.95123,
-      37.054557
-     ],
-     [
-      26.951156,
-      37.05467
-     ],
-     [
-      26.951139,
-      37.054755
-     ],
-     [
-      26.951098,
-      37.054845
-     ],
-     [
-      26.951048,
-      37.054944
-     ],
-     [
-      26.95099,
-      37.055018
-     ],
-     [
-      26.950965,
-      37.055073
-     ],
-     [
-      26.950901,
-      37.055194
-     ],
-     [
-      26.950848,
-      37.055249
-     ],
-     [
-      26.95081,
-      37.055338
-     ],
-     [
-      26.950721,
-      37.055427
-     ],
-     [
-      26.950642,
-      37.055574
-     ],
-     [
-      26.950548,
-      37.055732
-     ],
-     [
-      26.950508,
-      37.055836
-     ],
-     [
-      26.950463,
-      37.055882
-     ],
-     [
-      26.950397,
-      37.05605
-     ],
-     [
-      26.950402,
-      37.056164
-     ],
-     [
-      26.950382,
-      37.056313
-     ],
-     [
-      26.950336,
-      37.056404
-     ],
-     [
-      26.950268,
-      37.056495
-     ],
-     [
-      26.950259,
-      37.056576
-     ],
-     [
-      26.950215,
-      37.056631
-     ],
-     [
-      26.950134,
-      37.056712
-     ],
-     [
-      26.950036,
-      37.056767
-     ],
-     [
-      26.950019,
-      37.056835
-     ],
-     [
-      26.950031,
-      37.05692
-     ],
-     [
-      26.950048,
-      37.056988
-     ],
-     [
-      26.949991,
-      37.057026
-     ],
-     [
-      26.949975,
-      37.057075
-     ],
-     [
-      26.950028,
-      37.057192
-     ],
-     [
-      26.950056,
-      37.057283
-     ],
-     [
-      26.95002,
-      37.05739
-     ],
-     [
-      26.950048,
-      37.057481
-     ],
-     [
-      26.95008,
-      37.057572
-     ],
-     [
-      26.950032,
-      37.057575
-     ],
-     [
-      26.95002,
-      37.057617
-     ],
-     [
-      26.950065,
-      37.057649
-     ],
-     [
-      26.95008,
-      37.057712
-     ],
-     [
-      26.950032,
-      37.057769
-     ],
-     [
-      26.949954,
-      37.057819
-     ],
-     [
-      26.949987,
-      37.057886
+      26.950078,
+      37.058145
      ],
      [
       26.950028,
@@ -39505,14 +37010,21 @@
     ]
    },
    "properties": {
-    "path_id": "osm_w372580954__the_beach",
-    "from_parking": "osm_w372580954",
+    "path_id": "gb_p05_06__the_beach",
+    "from_parking": "gb_p05_06",
+    "parking_source": "guidebook_2025",
+    "start_method": "guidebook_parking",
     "to_crag": "the_beach",
-    "length_m": 2056,
-    "footpath_m": 1218,
-    "road_m": 816,
-    "walk_min_est": 35,
-    "check": "ok",
+    "gb_id": "05",
+    "length_m": 1385,
+    "footpath_m": 1377,
+    "road_m": 0,
+    "start_gap_m": 8,
+    "end_gap_m": 0,
+    "book_walk_min": "20",
+    "implied_kmh": 4.2,
+    "check": "",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5
@@ -39996,12 +37508,19 @@
    "properties": {
     "path_id": "osm_w667555909__yamas",
     "from_parking": "osm_w667555909",
+    "parking_source": "osm",
+    "start_method": "nearest_osm_parking",
     "to_crag": "yamas",
+    "gb_id": "39",
     "length_m": 1543,
     "footpath_m": 521,
     "road_m": 1012,
-    "walk_min_est": 26,
-    "check": "ok",
+    "start_gap_m": 10,
+    "end_gap_m": 0,
+    "book_walk_min": "15-40",
+    "implied_kmh": 3.4,
+    "check": "start = nearest OSM parking, not from guidebook",
+    "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5

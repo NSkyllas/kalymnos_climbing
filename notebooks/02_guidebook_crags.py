@@ -163,6 +163,10 @@ def _(crags_geo, folium, gb, mo, sel, sources, xw):
         name="Satellite",
     ).add_to(m)
     folium.TileLayer("OpenStreetMap", name="OpenStreetMap", show=False).add_to(m)
+    folium.TileLayer(
+        "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", name="OpenTopoMap (contours)", show=False, max_zoom=17,
+        attr="© OpenStreetMap contributors, SRTM | map style © OpenTopoMap (CC-BY-SA)",
+    ).add_to(m)
     if _feats:
         folium.GeoJson(
             {"type": "FeatureCollection", "features": _feats},

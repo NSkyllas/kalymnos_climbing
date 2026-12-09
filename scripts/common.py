@@ -34,7 +34,7 @@ SOURCES = {
         rank=1, kind="data", colour="#ff006e", label="Guidebook 2025 (Aris Theodoropoulos)",
         provides="Crag names, sector layout, parking, approaches, walking times: source of truth",
         licence="© A. Theodoropoulos / Climb Kalymnos; publication only with written permission",
-        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed 2026-12-09; no locations yet"),
+        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed; parking GPS for crags 01-10 (2026-12-09)"),
     "field_gps": dict(
         rank=2, kind="data", colour="#fb5607", label="Own GPS tracks",
         provides="Walked approach tracks and parking waypoints",
@@ -58,6 +58,16 @@ SOURCES = {
         provides="Satellite basemap (background only)",
         licence="© Esri, Maxar, Earthstar Geographics",
         url="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9", status="live tiles"),
+    "ktimatologio": dict(
+        rank=None, kind="context", colour="#fefae0", label="Hellenic Cadastre parcels (Ktimatologio)",
+        provides="Land parcels with their KAEK code: which parcels each crag, path and parking touches",
+        licence="© Hellenic Cadastre (Ktimatologio); reuse terms to check",
+        url="https://www.ktimatologio.gr", status="parcel extract 2026-12-04 (South Aegean shapefile)"),
+    "opentopomap": dict(
+        rank=None, kind="basemap", colour="#888888", label="OpenTopoMap",
+        provides="Topographic basemap: contours, hillshade, cliffs (from OSM + SRTM elevation)",
+        licence="© OpenStreetMap contributors, SRTM | map style © OpenTopoMap (CC-BY-SA)",
+        url="https://opentopomap.org/about", status="live tiles"),
     "osm_tiles": dict(
         rank=None, kind="basemap", colour="#888888", label="OpenStreetMap tiles",
         provides="Street-map basemap (background only)",

@@ -3,7 +3,12 @@
 Volunteer mapping project for [Rebolt Kalymnos](https://reboltkalymnos.org/)
 (Kalymnos Climbing Association). Agreed with Dimitris and Aris in October 2026.
 
-**Goal:** one map of the whole island (Kalymnos and probably Telendos) with
+**Purpose:** an inventory of every crag, approach path and parking spot on Kalymnos and
+Telendos, to support an official request (by the Kalymnos club and/or the Hellenic Mountaineering
+& Climbing Federation, EOOA) to the Municipality of Kalymnos and/or the Greek ministry to make them
+**protected areas**. Precision and transparency come first; this is not a consumer app. See `CLAUDE.md`.
+
+**Deliverable:** one map of the whole island (Kalymnos and probably Telendos) with
 
 | Layer | Geometry | File |
 |---|---|---|
@@ -51,6 +56,7 @@ source. See `docs/sources.md` for the full ranking and how the merge applies it.
 | 0. download OSM | `scripts/fetch_osm.py` | n/a |
 | 1. OSM → draft layers | `scripts/osm_extract.py` → `data/interim/osm/` | `notebooks/01_osm_draft.py` |
 | 2. guidebook Crag Planner → table + name links | `scripts/guidebook_planner.py` → `data/interim/guidebook_2025/{crags,crosswalk}.csv` | `notebooks/02_guidebook_crags.py` |
+| 3. draft approach paths (guidebook parking first) | `scripts/approach_paths.py` → `data/interim/osm/paths.geojson` | `notebooks/03_approaches.py` |
 | merge all sources by priority | `scripts/build_layers.py` → `data/geo/` + `notebooks/public/` | (used by all notebooks) |
 
 ```bash
@@ -58,7 +64,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
 .venv/bin/python scripts/fetch_osm.py        # optional: refresh OSM
 .venv/bin/python scripts/osm_extract.py
 .venv/bin/python scripts/guidebook_planner.py
+.venv/bin/python scripts/approach_paths.py
 .venv/bin/python scripts/build_layers.py
+.venv/bin/python scripts/ktimatologio_parcels.py   # needs data/raw/ktimatologio/ (not in git)
 .venv/bin/marimo edit notebooks/01_osm_draft.py   # explore / edit locally
 scripts/export_site.sh                            # static site in site/, runs in the browser
 python -m http.server --directory site            # preview, then host site/ anywhere static

@@ -88,6 +88,8 @@ def _(crags, mo, parking, paths, sources):
             _used = " · ".join(f"{n} {l}" for n, l in zip(_n, ("crags", "parking", "paths")))
         elif _s["kind"] == "reference":
             _used = "names → sector checklist"
+        elif _s["kind"] == "context":
+            _used = "background layer (step 4)"
         else:
             _used = "basemap"
         _name = f"<a href='{_s['url']}' target='_blank'>{_s['label']}</a>" if _s["url"] else _s["label"]
@@ -162,6 +164,10 @@ def _(crags, focus, folium, mo, parking, paths, route_nodes, source_counts, sour
         attr=_credits, name="Satellite",
     ).add_to(m)
     folium.TileLayer("OpenStreetMap", name="OpenStreetMap", show=False).add_to(m)
+    folium.TileLayer(
+        "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", name="OpenTopoMap (contours)", show=False, max_zoom=17,
+        attr="© OpenStreetMap contributors, SRTM | map style © OpenTopoMap (CC-BY-SA)",
+    ).add_to(m)
 
     # Crags: fill = source colour; solid border = real outline, dashed = approximate shape.
     for _src, _feats in _by_source(crags, "geometry_source"):
@@ -174,8 +180,8 @@ def _(crags, focus, folium, mo, parking, paths, route_nodes, source_counts, sour
                 "dashArray": None if f["properties"].get("geom_method") in (None, "outline") else "4 3",
             },
             tooltip=folium.GeoJsonTooltip(
-                ["name", "geometry_source", "sources_all", "geom_method", "island", "matched_by", "path_status"],
-                aliases=["Crag", "Shape from", "All sources", "Shape method", "Island", "Name match", "Path"],
+                ["name", "geometry_source", "sources_all", "geom_method", "island", "matched_by"],
+                aliases=["Crag", "Shape from", "All sources", "Shape method", "Island", "Name match"],
             ),
         ).add_to(m)
 
@@ -187,11 +193,11 @@ def _(crags, focus, folium, mo, parking, paths, route_nodes, source_counts, sour
             name=f"<span style='color:{_c}'>━</span> Paths · {_label(_src)}",
             style_function=lambda f, c=_c: {
                 "color": c, "weight": 3, "opacity": 0.9,
-                "dashArray": None if f["properties"].get("check", "ok") == "ok" else "7 6",
+                "dashArray": None if not f["properties"].get("check") else "7 6",
             },
             tooltip=folium.GeoJsonTooltip(
-                ["to_crag", "source", "from_parking", "length_m", "footpath_m", "road_m", "walk_min_est", "check"],
-                aliases=["To crag", "Source", "From parking", "Length (m)", "On trails (m)", "On roads (m)", "Walk (min, est.)", "Check"],
+                ["to_crag", "from_parking", "parking_source", "length_m", "footpath_m", "road_m", "book_walk_min", "implied_kmh", "check"],
+                aliases=["To crag", "From parking", "Parking from", "Length (m)", "On trails (m)", "On roads (m)", "Guidebook walk (min)", "Implied km/h", "Check"],
             ),
         ).add_to(m)
 
@@ -242,9 +248,9 @@ def _(mo):
     mo.md("""
     **How the OSM draft was made.** Crag shapes are approximate. When OSM only has a line
     along the cliff foot or the route start points, the crag is a 12 m buffer around them.
-    Paths are the shortest walk on OSM trails and roads from the nearest OSM parking spot,
-    with roads counted as 3× longer. Many real roadside parking spots are not in OSM yet,
-    so long paths are flagged. Telendos crags should start from the boat jetty, not from parking.
+    Paths are the shortest walk on OSM trails and roads (roads counted 3× longer), starting
+    from the guidebook's parking point where we have it, otherwise from the nearest OSM parking
+    spot (see step 3). Telendos crags should start from the boat jetty, not from parking.
 
     ## Sector checklist
     One row per Bolt Beta sector, plus crags that Bolt Beta doesn't list.

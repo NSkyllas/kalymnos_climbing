@@ -307,7 +307,6 @@
     "osm_refs": "node/1842633900; way/1112734594",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -630,7 +629,6 @@
     "osm_refs": "relation/21802652",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -1353,7 +1351,6 @@
     "osm_refs": "way/212411002; relation/18501917",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -2832,7 +2829,6 @@
     "osm_refs": "way/597190554",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -3315,7 +3311,6 @@
     "osm_refs": "way/241928309",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -3638,7 +3633,6 @@
     "osm_refs": "relation/21802690",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -3985,7 +3979,6 @@
     "osm_refs": "way/597190555",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -4272,7 +4265,6 @@
     "osm_refs": "relation/18501916",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_network_near_crag",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -4591,7 +4583,6 @@
     "osm_refs": "relation/21801994",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -4922,7 +4913,6 @@
     "osm_refs": "relation/21802650",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -5421,7 +5411,6 @@
     "osm_refs": "way/603268616",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -5800,7 +5789,6 @@
     "osm_refs": "way/602467319",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -6427,7 +6415,6 @@
     "osm_refs": "way/1228381082",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -6758,7 +6745,6 @@
     "osm_refs": "relation/21802680; relation/21802682",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -7443,7 +7429,6 @@
     "osm_refs": "way/1231950988; way/1231950989",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -7770,7 +7755,6 @@
     "osm_refs": "relation/18501934; relation/21801992",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -8529,7 +8513,6 @@
     "osm_refs": "way/227115786",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -9364,7 +9347,6 @@
     "osm_refs": "way/227178575",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -9675,7 +9657,6 @@
     "osm_refs": "node/3739948555; way/1112734595",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -10174,7 +10155,6 @@
     "osm_refs": "way/173451998",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -10605,7 +10585,6 @@
     "osm_refs": "way/982036012",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -11016,7 +10995,6 @@
     "osm_refs": "way/860424451",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -12219,7 +12197,6 @@
     "osm_refs": "way/367222133; relation/18501938",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -12574,7 +12551,6 @@
     "osm_refs": "way/1104012951",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -12901,7 +12877,6 @@
     "osm_refs": "relation/21802689",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -13756,7 +13731,6 @@
     "osm_refs": "way/1229119625",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -14087,7 +14061,6 @@
     "osm_refs": "way/1112734598",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -14466,7 +14439,6 @@
     "osm_refs": "way/602405926",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -15145,7 +15117,6 @@
     "osm_refs": "way/240998274",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -15472,7 +15443,6 @@
     "osm_refs": "way/602394650",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -15791,7 +15761,6 @@
     "osm_refs": "way/1112734600",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -16182,7 +16151,6 @@
     "osm_refs": "relation/21802658",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -16729,7 +16697,6 @@
     "osm_refs": "way/603268620",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_network_near_crag",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -17832,7 +17799,6 @@
     "osm_refs": "way/1228327396",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -18211,7 +18177,6 @@
     "osm_refs": "way/602405929",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -18618,7 +18583,6 @@
     "osm_refs": "way/581270737",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -18941,7 +18905,6 @@
     "osm_refs": "relation/21805087",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -19444,7 +19407,6 @@
     "osm_refs": "way/603268614",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -19763,7 +19725,6 @@
     "osm_refs": "relation/21802687",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -20710,7 +20671,6 @@
     "osm_refs": "way/1081708183; relation/18501935",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -21281,7 +21241,6 @@
     "osm_refs": "way/1081722946",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -21968,7 +21927,6 @@
     "osm_refs": "way/1229105024",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -22287,7 +22245,6 @@
     "osm_refs": "relation/21801997",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -22634,7 +22591,6 @@
     "osm_refs": "relation/21802655",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -23033,7 +22989,6 @@
     "osm_refs": "way/227223738",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -23352,7 +23307,6 @@
     "osm_refs": "relation/21802693",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -23671,7 +23625,6 @@
     "osm_refs": "relation/21802686",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -23986,7 +23939,6 @@
     "osm_refs": "relation/21801985",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -24533,7 +24485,6 @@
     "osm_refs": "way/602405927",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -24840,7 +24791,6 @@
     "osm_refs": "node/3739946746; way/1112734596",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -25235,7 +25185,6 @@
     "osm_refs": "way/1104566429",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -25642,7 +25591,6 @@
     "osm_refs": "way/227178580",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -25949,7 +25897,6 @@
     "osm_refs": "relation/21802654",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -26548,7 +26495,6 @@
     "osm_refs": "way/602405925",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -26843,7 +26789,6 @@
     "osm_refs": "way/1112734599",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -27390,7 +27335,6 @@
     "osm_refs": "way/1229119626",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -27833,7 +27777,6 @@
     "osm_refs": "way/372584452",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -28172,7 +28115,6 @@
     "osm_refs": "relation/21801995",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -29535,7 +29477,6 @@
     "osm_refs": "way/227758303",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "too_long_check",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -29846,7 +29787,6 @@
     "osm_refs": "relation/21802697",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -30577,7 +30517,6 @@
     "osm_refs": "way/227115784",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -31104,7 +31043,6 @@
     "osm_refs": "way/236069624",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -31219,7 +31157,6 @@
     "osm_refs": "way/236123341; way/993301352",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -31538,7 +31475,6 @@
     "osm_refs": "relation/21802688",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -32061,7 +31997,6 @@
     "osm_refs": "way/602467296",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -32548,7 +32483,6 @@
     "osm_refs": "way/602467302",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -33119,7 +33053,6 @@
     "osm_refs": "way/602467292",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -33650,7 +33583,6 @@
     "osm_refs": "way/1229119628",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -34573,7 +34505,6 @@
     "osm_refs": "way/1229119627",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -35028,7 +34959,6 @@
     "osm_refs": "way/1115958319",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -35391,7 +35321,6 @@
     "osm_refs": "way/1112734593",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -35798,7 +35727,6 @@
     "osm_refs": "way/1112734597",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -36193,7 +36121,6 @@
     "osm_refs": "way/1117116037",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -36660,7 +36587,6 @@
     "osm_refs": "way/236131363",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -37393,7 +37319,6 @@
     "osm_refs": "way/531234694; way/531234695",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -39008,7 +38933,6 @@
     "osm_refs": "way/1228407077; way/1230010430; way/1230010435",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -39707,7 +39631,6 @@
     "osm_refs": "way/236069625",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -40442,7 +40365,6 @@
     "osm_refs": "way/1229100455",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "no_parking_reachable",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
@@ -40749,7 +40671,6 @@
     "osm_refs": "relation/21801993",
     "source": "osm",
     "date_mapped": "2026-12-09",
-    "path_status": "ok",
     "source_rank": 5,
     "geometry_source": "osm",
     "sources_all": "osm"
