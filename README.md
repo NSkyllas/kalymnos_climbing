@@ -21,7 +21,7 @@ Telendos, to support an official request (by the Kalymnos club and/or the Hellen
 ```
 data/
   geo/          # final merged layers, GeoJSON, WGS84 (EPSG:4326) + coverage.csv
-  interim/      # one folder per source (guidebook_2025, field_gps, satellite_trace, osm)
+  interim/      # one folder per source (guidebook_2025, field_gps, satellite_trace, osm) + context (ktimatologio)
   reference/    # non-spatial lookups, e.g. the sector list from Bolt Beta
   raw/          # GPX tracks, field notes, downloads (git-ignored)
 docs/
@@ -57,6 +57,7 @@ source. See `docs/sources.md` for the full ranking and how the merge applies it.
 | 1. OSM → draft layers | `scripts/osm_extract.py` → `data/interim/osm/` | `notebooks/01_osm_draft.py` |
 | 2. guidebook Crag Planner → table + name links | `scripts/guidebook_planner.py` → `data/interim/guidebook_2025/{crags,crosswalk}.csv` | `notebooks/02_guidebook_crags.py` |
 | 3. draft approach paths (guidebook parking first) | `scripts/approach_paths.py` → `data/interim/osm/paths.geojson` | `notebooks/03_approaches.py` |
+| 4. cadastre parcels under crags/paths/parking | `scripts/ktimatologio_parcels.py` → `data/interim/ktimatologio/` | `notebooks/04_land_parcels.py` |
 | merge all sources by priority | `scripts/build_layers.py` → `data/geo/` + `notebooks/public/` | (used by all notebooks) |
 
 ```bash
@@ -66,7 +67,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
 .venv/bin/python scripts/guidebook_planner.py
 .venv/bin/python scripts/approach_paths.py
 .venv/bin/python scripts/build_layers.py
-.venv/bin/python scripts/ktimatologio_parcels.py   # needs data/raw/ktimatologio/ (not in git)
+.venv/bin/python scripts/ktimatologio_parcels.py   # step 4; run after build_layers   # needs data/raw/ktimatologio/ (not in git)
 .venv/bin/marimo edit notebooks/01_osm_draft.py   # explore / edit locally
 scripts/export_site.sh                            # static site in site/, runs in the browser
 python -m http.server --directory site            # preview, then host site/ anywhere static
@@ -84,7 +85,15 @@ folder can go on GitHub Pages or the Rebolt website to share with Aris and Dimit
 - **Guidebook 2025:** printed copy only. Crag index + Crag Planner (pp. 4–15) were hand-transcribed
   to `data/interim/guidebook_2025/planner_raw.csv` (99 crags, no descriptions). Photos of the pages
   are in `data/raw/guidebook_2025/scans/` (git-ignored, never published). The overview map photo
-  is deliberately **not** used for locations; parking coordinates will come from our own survey.
+  is deliberately **not** used for locations. Each crag page prints a `GPS` point = parking /
+  approach start; transcribed for crags **01–20** in `data/interim/guidebook_2025/gps_raw.csv`.
+- **Hellenic Cadastre (Ktimatologio):** South Aegean parcel shapefile, extract 2026-12-04, kept as the
+  original zip in `data/raw/ktimatologio/` (git-ignored) and read in place. Used as background
+  and to list which parcels (KAEK) each crag, path and parking touches. Reuse terms not yet checked.
+  The cadastre's open orthophoto WMS works in QGIS but not in browsers, so it is not a notebook basemap.
+- **Basemaps:** Esri satellite (default), OpenStreetMap, OpenTopoMap (contours, CC-BY-SA).
+- Checked and documented in `docs/data_sources.md`: OpenClimbing (= OSM, nothing new), Wikiloc,
+  theCrag, BMC RAD (blocked automated access; check by hand; reference only).
 
 ## Conventions
 

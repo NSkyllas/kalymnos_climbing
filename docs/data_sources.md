@@ -16,7 +16,7 @@ Rank = priority in `SOURCE_RANK` (`scripts/common.py`); lower wins. Updated 2026
 
 | Source | Would give | Rank | Notes |
 |---|---|---|---|
-| Guidebook crag pages 11–61 (GPS line) | parking / approach start for every book crag | 1 | photo of the header line, or typed list |
+| Guidebook crag pages 21–61 (GPS line) | parking / approach start for every book crag | 1 | photo of the header line, or typed list |
 | Own GPS (field_gps) | walked approach tracks, parking waypoints, crag outlines | 2 | GPX from phone; best precision we can get |
 | Satellite tracing in QGIS | crag outlines, paths | 3 | imagery licence to check (see official_requirements.md §5) |
 | Climb Kalymnos app (Aris/Katie) | locations + details of the 38 app-only crags | 1 | ask Aris for an export |

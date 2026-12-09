@@ -45,3 +45,13 @@ Collected 2026-12-09.
 ## 6. Process
 - Freeze a versioned dataset (git tag) for each submission; keep the audit trail
   raw → transcribed → derived reproducible with the scripts in `scripts/`.
+
+## Notes added 2026-12-09
+
+- **Cadastre (Ktimatologio):** step 4 lists the KAEK parcels each crag, path and parking touches
+  (`data/interim/ktimatologio/overlaps.csv`). Before the letter: confirm the cadastre's terms for
+  reusing/redistributing parcel data, and find out what the **ΕΚ (special property)** parcels are
+  (33 touched; they look like road and coastal strips). Overlaps are only as good as our draft
+  geometry and must be redone on surveyed shapes.
+- **Repo hygiene (resolved 2026-12-09):** a zip of guidebook page photos and the cadastre-derived
+  files had been pushed; both were removed from git history (force-push) and are now in `.gitignore`.
