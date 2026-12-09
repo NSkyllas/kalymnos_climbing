@@ -63,6 +63,14 @@ SOURCES = {
         provides="Land parcels with their KAEK code: which parcels each crag, path and parking touches",
         licence="© Hellenic Cadastre (Ktimatologio); reuse terms to check",
         url="https://www.ktimatologio.gr", status="parcel extract 2026-12-04 (South Aegean shapefile)"),
+    "dem": dict(
+        rank=None, kind="candidates", colour="#c77dff", label="Terrain candidates (Copernicus DEM 30 m + guidebook rules)",
+        provides="Possible locations of guidebook crags that have no shape yet: steep ground facing the book's "
+                 "direction, within walking reach. Candidates only, not part of the inventory",
+        licence="Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus 2014-2018, provided under COPERNICUS "
+                "by the European Union and ESA; all rights reserved (free licence)",
+        url="https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model",
+        status="scripts/crag_candidates.py, 2026-12-09"),
     "opentopomap": dict(
         rank=None, kind="basemap", colour="#888888", label="OpenTopoMap",
         provides="Topographic basemap: contours, hillshade, cliffs (from OSM + SRTM elevation)",

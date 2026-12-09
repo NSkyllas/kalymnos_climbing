@@ -12,7 +12,9 @@ Collected 2026-12-09.
 - Approximate geometry (today most OSM crag shapes are 12–25 m buffers I generated; paths are
   shortest-route guesses) must be clearly labelled and **replaced** before submission:
   - crag outlines: GPS survey on site or tracing on imagery, checked by Aris;
-  - approach paths: walked with GPS or confirmed on site.
+  - approach paths: walked with GPS or confirmed on site;
+  - the 35 crags without any shape: terrain candidates (`data/interim/dem/`) narrow the search,
+    but each must be confirmed and traced before it counts.
 - A verification status per feature (draft → checked → confirmed by the club).
 
 ## 2. Formats authorities expect

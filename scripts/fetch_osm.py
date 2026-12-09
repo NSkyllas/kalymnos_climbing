@@ -1,6 +1,8 @@
-"""Download OSM climbing features, parking and all highways (roads + footpaths) for Kalymnos + Telendos.
+"""Download OSM data for Kalymnos + Telendos (Overpass JSON, ODbL).
 
-Output: data/raw/osm/osm_kalymnos_<YYYYMMDD>.json (Overpass JSON, ODbL).
+Output: data/raw/osm/osm_kalymnos_<YYYYMMDD>.json  climbing features, parking, all highways
+        data/raw/osm/osm_cliffs_<YYYYMMDD>.json    every natural=cliff and named cave entrance
+        (many crags are mapped in OSM only as a named cliff, without climbing tags)
 Public Overpass servers are often overloaded, so this tries several with backoff.
 Usage: python scripts/fetch_osm.py
 """
@@ -26,13 +28,15 @@ QUERY = f"""[out:json][timeout:120];
   way["highway"]({b});
 );
 out geom;"""
+CLIFF_QUERY = (f'[out:json][timeout:120];(nwr["natural"="cliff"]({b});'
+               f'nwr["natural"="cave_entrance"]["name"]({b}););out geom;')
 
 OUT = pathlib.Path(__file__).resolve().parents[1] / "data/raw/osm"
 
 
-def fetch(max_rounds: int = 4) -> pathlib.Path:
+def fetch(query: str = QUERY, prefix: str = "osm_kalymnos", max_rounds: int = 4) -> pathlib.Path:
     OUT.mkdir(parents=True, exist_ok=True)
-    body = urllib.parse.urlencode({"data": QUERY}).encode()
+    body = urllib.parse.urlencode({"data": query}).encode()
     wait = 10
     for rnd in range(max_rounds):
         for ep in ENDPOINTS:
@@ -40,7 +44,7 @@ def fetch(max_rounds: int = 4) -> pathlib.Path:
                 req = urllib.request.Request(ep, data=body, headers={"User-Agent": "kalymnos-climbing-map/0.1"})
                 with urllib.request.urlopen(req, timeout=180) as r:
                     data = json.loads(r.read())
-                path = OUT / f"osm_kalymnos_{dt.date.today():%Y%m%d}.json"
+                path = OUT / f"{prefix}_{dt.date.today():%Y%m%d}.json"
                 path.write_text(json.dumps(data))
                 print(f"ok: {ep} -> {path} ({len(data['elements'])} elements)")
                 return path
@@ -54,3 +58,4 @@ def fetch(max_rounds: int = 4) -> pathlib.Path:
 
 if __name__ == "__main__":
     fetch()
+    fetch(CLIFF_QUERY, "osm_cliffs")

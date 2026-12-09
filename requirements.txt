@@ -6,3 +6,4 @@ pandas>=2.0
 pyproj>=3.6
 uv
 pyogrio
+rasterio>=1.3

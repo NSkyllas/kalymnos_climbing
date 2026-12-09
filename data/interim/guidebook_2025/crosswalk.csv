@@ -130,6 +130,7 @@ osm,Arhi,arhi,16,Arhi,crag,
 osm,Atena wall,atena_wall,,,unmatched,
 osm,Black Buddha,black_buddha,21,Arginonta Valley,sub_sector,Black Buddha
 osm,Comic Tree,comic_tree,21,Arginonta Valley,sub_sector,Comic Tree
+osm,Crystal Cave,crystal_cave,60,Crystal Cave,crag,
 osm,Dodoni,dodoni,44,Dodoni,crag,
 osm,Dolphin Bay,dolphin_bay,23,Dolphin Bay,crag,
 osm,E.T.,e_t,47,E.T.,crag,
@@ -143,10 +144,12 @@ osm,Glaros,glaros,57,Glaros,crag,
 osm,Grande Grotta,grande_grotta,34,Grande Grotta,crag,
 osm,Griffig,griffig,48,Griffig,crag,
 osm,Heroes,heroes,08,Heroes,crag,
+osm,Hotel California,hotel_california,10,Skalia,sub_sector,Hotel California
 osm,Hump Piste,hump_piste,A21,Hump Piste,crag,
 osm,Iliada,iliada,29,Iliada,crag,
 osm,Ilias Pillar,ilias_pillar,A04,Ilias Pillar,crag,
 osm,Imia wall,imia_wall,,,unmatched,
+osm,Inspiration Cave,inspiration_cave,A35,Inspiration,crag,
 osm,Irox,irox,56,Irox,crag,
 osm,Ivory Tower,ivory_tower,36,Ivory Tower,crag,
 osm,Jagerwand,jagerwand,A13,Jägerwand,crag,
@@ -154,6 +157,7 @@ osm,Je t'aime,je_t_aime,A29,Je T'Aime,crag,
 osm,Julian,julian,A30,Julian,crag,
 osm,Kalydna,kalydna,37,Kalydna,crag,
 osm,Kasteli,kasteli,24,Kasteli,crag,
+osm,Kastri,kastri,02,Kastri,crag,
 osm,Koukouvas,koukouvas,47,E.T.,sub_sector,Koukouvas
 osm,Lambda,lambda,59,Lambda,crag,
 osm,Little Verdon,little_verdon,20,Arginonta Skyline,sub_sector,Little Verdon
@@ -164,6 +168,7 @@ osm,Marci Marc cave,marci_marc_cave,,,unmatched,
 osm,Milianos,milianos,49,Milianos,crag,
 osm,Milianos Cave,milianos_cave,49,Milianos,sub_sector,
 osm,Miltiadis,miltiadis,54,Miltiadis,crag,
+osm,Monastery,monastery,42,Monastery,crag,
 osm,Mystery,mystery,41,Symplegades,sub_sector,Mystery
 osm,North Cape,north_cape,25,North Cape,crag,
 osm,Olympic Wall,olympic_wall,28,Olympic Wall,crag,
@@ -171,11 +176,15 @@ osm,On the verge,on_the_verge,,,unmatched,
 osm,Orion wall,orion_wall,,,unmatched,
 osm,Ourania,ourania,41,Symplegades,sub_sector,Ourania Cave
 osm,Ovoland,ovoland,20,Arginonta Skyline,sub_sector,Ovoland
+osm,Palace,palace,03,Palace,crag,
+osm,Palionisos Bay,palionisos_bay,07,Palionisos,sub_sector,
+osm,Palionisos Red Wall,palionisos_red_wall,07,Palionisos,sub_sector,
 osm,Panorama,panorama,35,Panorama,crag,
 osm,Paradise Beach,paradise_beach,07,Palionisos,sub_sector,
 osm,Pescatore,pescatore,58,Pescatore,crag,
 osm,Peter,peter,A18,Peter,crag,
 osm,Piccalia,piccalia,20,Arginonta Skyline,sub_sector,Piccalia
+osm,Poets,poets,38,Poets,crag,
 osm,Poets Iannis,poets_iannis,38,Poets,sub_sector,Iannis
 osm,Princess Canyon,princess_canyon,A33,Princess Canyon,crag,
 osm,Prophitis Andreas,prophitis_andreas,09,Prophitis Andreas,crag,
@@ -194,10 +203,13 @@ osm,South Face,south_face,61,Telendos South Face,crag,
 osm,Spartacus,spartacus,31,Spartacus,crag,
 osm,Spartan Wall,spartan_wall,32,Spartan Wall,crag,
 osm,Stankill,stankill,36,Ivory Tower,sub_sector,Stankill
+osm,Styx,styx,01,Styx,crag,
 osm,Summer Wine,summer_wine,22,Summertime,sub_sector,Summer Wine
 osm,Summertime,summertime,22,Summertime,crag,
 osm,Symplegades,symplegades,41,Symplegades,crag,
 osm,Telendos North Face,telendos_north_face,52,Telendos North Face,crag,
 osm,The Beach,the_beach,05,The Beach,crag,
+osm,The Cave,the_cave,12,Cave,crag,
 osm,Three Caves,three_caves,51,Three Caves,crag,
+osm,Walhalla,walhalla,50,Pezonda,sub_sector,Valhalla
 osm,Yamas,yamas,39,Gerakios,sub_sector,Yamas

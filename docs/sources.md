@@ -19,6 +19,15 @@ The ranks live in `SOURCE_RANK` in `scripts/common.py`; `scripts/build_layers.py
 - **Crags**, per `crag_id`: the geometry comes from the best-ranked source that has one.
   Each attribute comes from the best-ranked source where it is filled. `geometry_source`
   and `sources_all` record where each value came from.
+- **Which OSM features are crags** (`osm_extract.py`): anything tagged `climbing=crag` (or a
+  `sport=climbing` way), plus a named `natural=cliff`, named cave entrance or `sport=climbing` feature
+  **only if its name exactly matches a guidebook crag, sub-sector or alias** in
+  `data/reference/guidebook_aliases.csv` (many crags are mapped only as a named cliff; the cliffs
+  come from `data/raw/osm/osm_cliffs_<date>.json`). Unrelated cliffs stay out. Geometry, best first:
+  outline > cliff line + 12 m > hull of route points + 12 m > point + 25 m (`geom_method`).
+- **Crag candidates** (`crag_candidates.py`) are not a source and are never merged: they only
+  show where to look for guidebook crags that have no shape. A confirmed candidate enters through a
+  real source (satellite trace, field GPS, the guidebook/Aris).
 - **Paths**, per crag: all paths from the best-ranked source that has any. A guidebook
   approach replaces every OSM path to that crag.
 - **Parking**: all sources together, but a point within 40 m of a better-ranked point is dropped

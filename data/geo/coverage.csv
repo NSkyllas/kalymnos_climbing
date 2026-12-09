@@ -19,16 +19,16 @@ chinese_wall,Chinese Wall,True,False,,,,False
 cur_d_armeos,Cœur d'Armeos,True,False,,,,False
 comic_tree,Comic Tree,True,True,osm,point_buffer,Kalymnos,False
 crescendo,Crescendo,True,False,,,,False
-crystal_cave,Crystal Cave,True,False,,,,False
+crystal_cave,Crystal Cave,True,True,osm,point_buffer,Telendos,False
 dodoni,Dodoni,True,True,osm,routes_hull,Kalymnos,True
-dolphin_bay,Dolphin Bay,True,True,osm,routes_hull,Kalymnos,True
+dolphin_bay,Dolphin Bay,True,True,osm,line_buffer,Kalymnos,True
 e_t,E.T.,True,True,osm,line_buffer,Kalymnos,True
 elephant_slide,Elephant Slide,True,True,osm,line_buffer,Kalymnos,True
 eros,Eros,True,True,osm,line_buffer,Telendos,False
 galatiani,Galatianí,True,True,osm,line_buffer,Kalymnos,True
 gamos,Gamos,True,False,,,,False
 gatekeeper,Gatekeeper,True,False,,,,False
-gerakios_main,Gerakios Main,True,True,osm,routes_hull,Kalymnos,True
+gerakios_main,Gerakios Main,True,True,osm,line_buffer,Kalymnos,True
 gerakios_upper_cave,Gerakios Upper Cave,True,False,,,,False
 ghost_kitchen,Ghost Kitchen,True,True,osm,line_buffer,Kalymnos,True
 glaros,Glaros,True,True,osm,line_buffer,Telendos,False
@@ -37,7 +37,7 @@ griffig,Griffig,True,True,osm,line_buffer,Kalymnos,True
 hercules,Hercules,True,False,,,,False
 heroes,Heroes,True,True,osm,line_buffer,Kalymnos,True
 highlands,Highlands,True,False,,,,False
-hotel_california,Hotel California,True,False,,,,False
+hotel_california,Hotel California,True,True,osm,line_buffer,Kalymnos,True
 hump_piste,Hump Piste,True,True,osm,line_buffer,Kalymnos,True
 iannis,Iannis,True,False,,,,False
 iliada,Iliada,True,True,osm,line_buffer,Kalymnos,True
@@ -49,7 +49,7 @@ julian,Julian,True,True,osm,line_buffer,Kalymnos,True
 jurassic_park,Jurassic Park,True,False,,,,False
 kalydna,Kalydna,True,True,osm,line_buffer,Kalymnos,True
 kasteli,Kasteli,True,True,osm,routes_hull,Kalymnos,True
-kastri,Kastri,True,False,,,,False
+kastri,Kastri,True,True,osm,point_buffer,Kalymnos,True
 kefala,Kefala,True,False,,,,False
 lambda,Lambda,True,True,osm,line_buffer,Telendos,False
 little_eden,Little Eden,True,False,,,,False
@@ -57,28 +57,28 @@ local_freezer,Local Freezer,True,True,osm,line_buffer,Kalymnos,True
 meltemi,Meltemi,True,False,,,,False
 milianos,Milianos,True,True,osm,line_buffer,Kalymnos,True
 miltiadis,Miltiadis,True,True,osm,line_buffer,Telendos,False
-monastery,Monastery,True,False,,,,False
+monastery,Monastery,True,True,osm,line_buffer,Kalymnos,True
 multi_pitches,Multi-pitches,True,False,,,,False
 mystery,Mystery,True,True,osm,routes_hull,Kalymnos,True
 nera,Nera,True,False,,,,False
 nikoleta,Nikoleta,True,False,,,,False
-north_cape,North Cape,True,True,osm,routes_hull,Kalymnos,True
+north_cape,North Cape,True,True,osm,line_buffer,Kalymnos,True
 noufaro,Noúfaro,True,False,,,,False
 ocean_dream,Ocean Dream,True,False,,,,False
 odyssey,Odyssey,True,False,,,,False
 olympic_wall,Olympic Wall,True,True,osm,line_buffer,Kalymnos,True
-ourania,Ourania,True,True,osm,routes_hull,Kalymnos,True
-palace,Palace,True,False,,,,False
-palionisos_bay,Palionisos Bay,True,False,,,,False
-palionisos_red_wall,Palionisos Red Wall,True,False,,,,False
+ourania,Ourania,True,True,osm,line_buffer,Kalymnos,True
+palace,Palace,True,True,osm,point_buffer,Kalymnos,True
+palionisos_bay,Palionisos Bay,True,True,osm,point_buffer,Kalymnos,True
+palionisos_red_wall,Palionisos Red Wall,True,True,osm,line_buffer,Kalymnos,False
 panorama,Panorama,True,True,osm,line_buffer,Kalymnos,True
 pescatore,Pescatore,True,True,osm,line_buffer,Telendos,False
 pezonda,Pezonda,True,False,,,,False
-poets,Poets,True,False,,,,False
+poets,Poets,True,True,osm,point_buffer,Kalymnos,True
 princess_canyon,Princess Canyon,True,True,osm,line_buffer,Telendos,False
 prophet_elias,Prophet Elias,True,False,,,,False
 prophitis_andreas,Prophitis Andreas,True,True,osm,line_buffer,Kalymnos,True
-psili_riza,Psili Riza,True,True,osm,routes_hull,Kalymnos,False
+psili_riza,Psili Riza,True,True,osm,line_buffer,Kalymnos,False
 pyramid,Pyramid,True,False,,,,False
 rainbow_wall,Rainbow Wall,True,False,,,,False
 red_wine_wall,Red Wine Wall,True,False,,,,False
@@ -87,7 +87,7 @@ rockland,Rockland,True,True,osm,line_buffer,Kalymnos,True
 saint_constantine,Saint Constantine,True,False,,,,False
 saint_george,Saint George,True,False,,,,False
 saint_photis,Saint Photis,True,False,,,,False
-school,School,True,True,osm,routes_hull,Kalymnos,True
+school,School,True,True,osm,line_buffer,Kalymnos,True
 sea_breeze,Sea Breeze,True,True,osm,line_buffer,Kalymnos,True
 secret_garden,Secret Garden,True,True,osm,line_buffer,Kalymnos,True
 sevasti,Sevasti,True,False,,,,False
@@ -105,7 +105,7 @@ springtime,Springtime,True,False,,,,False
 stan_lee,Stan Lee,True,False,,,,False
 stankill,Stankill,True,True,osm,line_buffer,Kalymnos,True
 star_wall,Star Wall,True,False,,,,False
-styx,Styx,True,False,,,,False
+styx,Styx,True,True,osm,line_buffer,Kalymnos,True
 summertime,Summertime,True,True,osm,line_buffer,Kalymnos,True
 swan_song,Swan Song,True,False,,,,False
 symplegades,Symplegades,True,True,osm,line_buffer,Kalymnos,True
@@ -127,10 +127,11 @@ atena_wall,Atena wall,False,True,osm,routes_hull,Kalymnos,True
 feta_wall,Feta wall,False,True,osm,routes_hull,Kalymnos,True
 ilias_pillar,Ilias Pillar,False,True,osm,line_buffer,Kalymnos,True
 imia_wall,Imia wall,False,True,osm,routes_hull,Kalymnos,True
+inspiration_cave,Inspiration Cave,False,True,osm,point_buffer,Telendos,False
 jagerwand,Jagerwand,False,True,osm,line_buffer,Kalymnos,True
 koukouvas,Koukouvas,False,True,osm,line_buffer,Kalymnos,False
 little_verdon,Little Verdon,False,True,osm,line_buffer,Kalymnos,True
-magoulias_wall,Magoulias Wall,False,True,osm,routes_hull,Kalymnos,True
+magoulias_wall,Magoulias Wall,False,True,osm,line_buffer,Kalymnos,True
 main_buttress,Main Buttress,False,True,osm,line_buffer,Kalymnos,True
 marci_marc_cave,Marci Marc cave,False,True,osm,routes_hull,Kalymnos,True
 milianos_cave,Milianos Cave,False,True,osm,line_buffer,Kalymnos,True
@@ -138,9 +139,11 @@ on_the_verge,On the verge,False,True,osm,routes_hull,Kalymnos,True
 orion_wall,Orion wall,False,True,osm,routes_hull,Kalymnos,True
 ovoland,Ovoland,False,True,osm,line_buffer,Kalymnos,True
 paradise_beach,Paradise Beach,False,True,osm,line_buffer,Kalymnos,True
-peter,Peter,False,True,osm,routes_hull,Kalymnos,True
+peter,Peter,False,True,osm,line_buffer,Kalymnos,True
 piccalia,Piccalia,False,True,osm,line_buffer,Kalymnos,True
 poets_iannis,Poets Iannis,False,True,osm,line_buffer,Kalymnos,True
 sirene_wall,Sirene wall,False,True,osm,routes_hull,Kalymnos,True
 south_face,South Face,False,True,osm,line_buffer,Telendos,False
 summer_wine,Summer Wine,False,True,osm,line_buffer,Kalymnos,True
+the_cave,The Cave,False,True,osm,line_buffer,Kalymnos,True
+walhalla,Walhalla,False,True,osm,point_buffer,Kalymnos,True

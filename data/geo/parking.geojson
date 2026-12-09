@@ -23,7 +23,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "styx"
    }
   },
   {
@@ -47,7 +47,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "kastri"
    }
   },
   {
@@ -71,7 +71,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "palace"
    }
   },
   {
@@ -143,7 +143,7 @@
     "date_mapped": "2026-12-09",
     "notes": "93 m from nearest OSM road; on a trail; Taverna Ilias parking, Palionisos",
     "source_rank": 1,
-    "draft_path_to": "ilias_pillar;paradise_beach"
+    "draft_path_to": "ilias_pillar;palionisos_bay;paradise_beach"
    }
   },
   {
@@ -191,7 +191,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": "ghost_kitchen;skalia_balcony;skalia_cave;skalia_pillar"
+    "draft_path_to": "ghost_kitchen;hotel_california;skalia_balcony;skalia_cave;skalia_pillar"
    }
   },
   {
@@ -215,7 +215,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "the_cave"
    }
   },
   {
@@ -551,7 +551,7 @@
     "date_mapped": "2026-12-09",
     "notes": "",
     "source_rank": 1,
-    "draft_path_to": "kalydna;poets_iannis"
+    "draft_path_to": "kalydna;poets;poets_iannis"
    }
   },
   {
@@ -623,7 +623,7 @@
     "date_mapped": "2026-12-09",
     "notes": "start at Kantouni Beach",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "monastery"
    }
   },
   {
@@ -767,7 +767,7 @@
     "date_mapped": "2026-12-09",
     "notes": "32 m from nearest OSM way (a path)",
     "source_rank": 1,
-    "draft_path_to": ""
+    "draft_path_to": "walhalla"
    }
   },
   {

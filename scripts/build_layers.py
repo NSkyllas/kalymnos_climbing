@@ -124,7 +124,7 @@ def publish():
         shutil.copy(GEO / f"{layer}.geojson", dst / f"{layer}.geojson")
     shutil.copy(GEO / "coverage.csv", dst / "coverage.csv")
     (dst / "sources.json").write_text(json.dumps(SOURCES, ensure_ascii=False, indent=1))
-    for src in [*SOURCE_RANK, "ktimatologio"]:  # ranked sources + context layers
+    for src in [*SOURCE_RANK, "ktimatologio", "dem"]:  # ranked sources + context layers (dem: crag candidates)
         for p in [*(INTERIM / src).glob("*.geojson"), *(INTERIM / src).glob("*.csv")]:
             (dst / src).mkdir(exist_ok=True)
             shutil.copy(p, dst / src / p.name)

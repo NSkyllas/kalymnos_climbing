@@ -16,14 +16,22 @@ Telendos, to support an official request (by the Kalymnos club and/or the Hellen
 | Parking spots | Point | `data/geo/parking.geojson` |
 | Approach paths (parking → crag) | LineString | `data/geo/paths.geojson` |
 
+Plus a review-only layer, **not** part of the inventory: possible locations of guidebook crags that
+have no shape yet (`data/interim/dem/crag_candidates.geojson`, terrain + guidebook rules).
+
+**Status (2026-12-09):** parking for 99/99 guidebook crags; crag shapes for 64/99 (OSM: climbing
+features plus named cliffs/caves matching a guidebook name); 74 draft paths; terrain candidates for
+33 of the 35 crags without a shape (A07 Kardama and A38 Pserimos have none).
+
 ## Layout
 
 ```
 data/
   geo/          # final merged layers, GeoJSON, WGS84 (EPSG:4326) + coverage.csv
   interim/      # one folder per source (guidebook_2025, field_gps, satellite_trace, osm) + context (ktimatologio)
+                #   + dem/ (crag candidates from the terrain model; review only)
   reference/    # non-spatial lookups, e.g. the sector list from Bolt Beta
-  raw/          # GPX tracks, field notes, downloads (git-ignored)
+  raw/          # GPX tracks, field notes, downloads: osm/, dem/ (Copernicus tiles), ... (git-ignored)
 docs/
   schema.md     # attribute fields for each layer
   sources.md    # source ranking (guidebook first) and merge rules
@@ -38,11 +46,13 @@ notebooks/      # map.py: the one marimo notebook (map + checklist), exported to
 - **Scope:** Kalymnos and Telendos.
 - **Editing:** QGIS. Edit the per-source layers in `data/interim/<source>/`, never
   `data/geo/`, which `build_layers.py` regenerates.
+- **Crag shapes:** keep the OSM buffer method (cliff line + 12 m) for now; more area downhill of
+  the wall later. theCrag: cross-check by eye only (its API terms forbid storing its data).
 - **Geometry sources**, in priority order: the guidebook (2025), then our own GPS
   tracks, then satellite tracing, with OpenStreetMap as the automatic first draft. OSM-derived data
   is ODbL, so the map must credit OSM and any data we share back stays ODbL.
 - **Sharing:** one marimo notebook, `notebooks/map.py`, with a single map (parking, paths, crags,
-  touched cadastre parcels) and a per-crag checklist, exported as a static in-browser page
+  touched cadastre parcels, plus unconfirmed crag candidates as a separate layer) and a per-crag checklist, exported as a static in-browser page
   (`scripts/export_site.sh`).
 
 ## Source of truth
@@ -59,7 +69,8 @@ source. See `docs/sources.md` for the full ranking and how the merge applies it.
 | 2. guidebook planner + parking (book GPS, app coordinates, inferred links) | `scripts/guidebook_planner.py` | `data/interim/guidebook_2025/{crags,crosswalk}.csv`, `parking.geojson` |
 | 3. draft approach paths (guidebook parking first) | `scripts/approach_paths.py` | `data/interim/osm/paths.geojson` |
 | merge all sources by priority | `scripts/build_layers.py` | `data/geo/` + `notebooks/public/` |
-| 4. cadastre parcels under crags/paths/parking | `scripts/ktimatologio_parcels.py` | `data/interim/ktimatologio/` |
+| 4. **possible** locations of crags without a shape (terrain 30 m + guidebook rules; candidates only, not inventory) | `scripts/crag_candidates.py` | `data/interim/dem/` (needs `data/raw/dem/`, see its README) |
+| 5. cadastre parcels under crags/paths/parking | `scripts/ktimatologio_parcels.py` | `data/interim/ktimatologio/` |
 | review | `notebooks/map.py` (one map + checklist) | `site/` via `scripts/export_site.sh` |
 
 ```bash
@@ -69,7 +80,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
 .venv/bin/python scripts/guidebook_planner.py
 .venv/bin/python scripts/approach_paths.py
 .venv/bin/python scripts/build_layers.py
-.venv/bin/python scripts/ktimatologio_parcels.py   # step 4; run after build_layers   # needs data/raw/ktimatologio/ (not in git)
+.venv/bin/python scripts/crag_candidates.py       # step 4; needs data/raw/dem/ (not in git)
+.venv/bin/python scripts/ktimatologio_parcels.py   # step 5; run after build_layers (also republishes step 4)   # needs data/raw/ktimatologio/ (not in git)
 .venv/bin/marimo edit notebooks/map.py            # explore / edit locally
 scripts/export_site.sh                            # static site in site/, runs in the browser
 python -m http.server --directory site            # preview, then host site/ anywhere static

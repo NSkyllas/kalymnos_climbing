@@ -1,7 +1,8 @@
 """Step 1: turn the raw OSM download into draft crag / parking / path layers.
 
-In:  data/raw/osm/osm_kalymnos_<date>.json (latest), data/reference/sectors_boltbeta.csv,
-     data/reference/name_aliases.csv
+In:  data/raw/osm/osm_kalymnos_<date>.json and osm_cliffs_<date>.json (latest of each),
+     data/reference/sectors_boltbeta.csv, data/reference/name_aliases.csv,
+     data/interim/guidebook_2025/planner_raw.csv + data/reference/guidebook_aliases.csv (names only)
 Out: data/interim/osm/{crags,parking}.geojson   (source = "osm", rank 5)
      data/interim/osm/route_nodes.geojson             (route start points, for context)
 
@@ -13,6 +14,11 @@ Crag geometry, best first (`geom_method`):
   line_buffer  open way along the cliff foot, buffered 12 m
   routes_hull  convex hull of the crag's route start points, buffered 12 m
   point_buffer single OSM point, buffered 25 m (location only)
+Which OSM features count as a crag:
+  - climbing=crag, or a sport=climbing way without a climbing=* tag (as tagged by climbers);
+  - a natural=cliff, named natural=cave_entrance or sport=climbing feature without a climbing=* tag,
+    ONLY if its name exactly matches a guidebook crag, sub-sector or recorded guidebook alias
+    (many crags are mapped only as a named cliff; unrelated cliffs stay out).
 Approach paths are built later by approach_paths.py (they need the guidebook parking).
 build_graph() here is reused there.
 """
@@ -75,14 +81,29 @@ def resolve(osm_name, lon, lat, sectors, aliases):
     return osm_name, "osm_only"
 
 
-def crag_candidates(elements, nodes_by_id):
+def guidebook_names():
+    """Normalised guidebook crag / sub-sector / alias names (as printed; used only to pick OSM features)."""
+    names = set()
+    for r in csv.DictReader(open(INTERIM / "guidebook_2025/planner_raw.csv", encoding="utf-8")):
+        names.add(norm(r["name"]))
+        for sub in filter(None, (x.strip() for x in r["sub_sectors"].split(";"))):
+            names |= {norm(sub), norm(f"{r['name']} {sub}")}
+    for a in csv.DictReader(open(REFERENCE / "guidebook_aliases.csv", encoding="utf-8")):
+        names.add(norm(a["alias"]))
+    return names
+
+
+def crag_candidates(elements, nodes_by_id, gb_names=frozenset()):
     """Yield (osm_name, metric geometry, method, osm_ref) for crag-level OSM features."""
     for el in elements:
         t = el.get("tags", {})
+        name = t.get("name")
         is_crag = t.get("climbing") == "crag" or (
             t.get("sport") == "climbing" and el["type"] == "way" and "climbing" not in t
+        ) or (
+            "climbing" not in t and bool(name) and norm(name) in gb_names
+            and (t.get("natural") in ("cliff", "cave_entrance") or t.get("sport") == "climbing")
         )
-        name = t.get("name")
         if not is_crag or not name:
             continue
         ref = f"{el['type']}/{el['id']}"
@@ -120,7 +141,7 @@ def crag_candidates(elements, nodes_by_id):
 def build_crags(elements, nodes_by_id):
     sectors, aliases = load_names()
     groups = defaultdict(list)
-    for osm_name, g, method, ref in crag_candidates(elements, nodes_by_id):
+    for osm_name, g, method, ref in crag_candidates(elements, nodes_by_id, guidebook_names()):
         if osm_name.lower() == "kalymnos":
             continue
         c = to_ll(g.centroid)
@@ -216,6 +237,10 @@ def build_route_nodes(elements):
 def main():
     raw = sorted((RAW / "osm").glob("osm_kalymnos_*.json"))[-1]
     elements = json.loads(raw.read_text())["elements"]
+    cliffs = sorted((RAW / "osm").glob("osm_cliffs_*.json"))
+    if cliffs:
+        seen = {(e["type"], e["id"]) for e in elements}
+        elements += [e for e in json.loads(cliffs[-1].read_text())["elements"] if (e["type"], e["id"]) not in seen]
     nodes_by_id = {e["id"]: e for e in elements if e["type"] == "node"}
 
     crags, crags_m = build_crags(elements, nodes_by_id)
@@ -226,7 +251,7 @@ def main():
     write_fc(out / "parking.geojson", parking)
     write_fc(out / "route_nodes.geojson", build_route_nodes(elements))
     (out / "README.md").write_text(
-        f"Derived from {raw.name} by scripts/osm_extract.py on {TODAY}.\n"
+        f"Derived from {raw.name}{' + ' + cliffs[-1].name if cliffs else ''} by scripts/osm_extract.py on {TODAY}.\n"
         "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).\n"
     )
     print(f"{raw.name}: {len(crags)} crags, {len(parking)} parking (paths: see approach_paths.py)")
