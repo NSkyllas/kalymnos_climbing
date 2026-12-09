@@ -11,3 +11,13 @@ data/raw/*
 __marimo__/
 site/
 notebooks/public/
+
+# Copyrighted / licence-unclear material: never commit (see CLAUDE.md rule 5, docs/official_requirements.md)
+data/interim/ktimatologio/
+# files dropped into the repo root (WhatsApp zips, photos of guidebook pages, downloads)
+/*.zip
+/*.jpeg
+/*.jpg
+/*.png
+/*.heic
+/*.pdf
