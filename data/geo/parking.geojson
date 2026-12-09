@@ -145,9 +145,161 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p10",
-    "name": "Skalia",
-    "serves": "10",
+    "parking_id": "gb_p10_11",
+    "name": "Skalia / Ghost Kitchen",
+    "serves": "10;11",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.957479,
+     37.031102
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p12",
+    "name": "Cave",
+    "serves": "12",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.958038,
+     37.028176
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p13",
+    "name": "Galatianí",
+    "serves": "13",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.961287,
+     37.024526
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p14",
+    "name": "Noúfaro",
+    "serves": "14",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.96453,
+     37.020072
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p15_16",
+    "name": "Belgian Chocolates / Arhi",
+    "serves": "15;16",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.966431,
+     37.017997
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p17",
+    "name": "Sea Breeze",
+    "serves": "17",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.970426,
+     37.01576
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p18",
+    "name": "Star Wall",
+    "serves": "18",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.972157,
+     37.014301
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p19",
+    "name": "Arginonta",
+    "serves": "19",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.979585,
+     37.013144
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p20",
+    "name": "Arginonta Skyline",
+    "serves": "20",
     "kind": "approach start (crag page GPS)",
     "source": "guidebook_2025",
     "date_mapped": "2026-12-09",

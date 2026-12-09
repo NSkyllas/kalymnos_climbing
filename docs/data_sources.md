@@ -6,7 +6,7 @@ Rank = priority in `SOURCE_RANK` (`scripts/common.py`); lower wins. Updated 2026
 
 | Rank | Source | What we take | Status |
 |---|---|---|---|
-| 1 | Kalymnos Climbing Guidebook (revised 2025), A. Theodoropoulos | crag list (99), sub-sectors, approach times, route counts, exposure, shade, season; **GPS point per crag = parking / approach start** | planner + index transcribed; GPS for crags 01–10 |
+| 1 | Kalymnos Climbing Guidebook (revised 2025), A. Theodoropoulos | crag list (99), sub-sectors, approach times, route counts, exposure, shade, season; **GPS point per crag = parking / approach start** | planner + index transcribed; GPS for crags 01–20 |
 | 4 | Bolt Beta (boltbeta.org/kalymnos) | 123 sector names | names only; 118 linked to guidebook |
 | 5 | OpenStreetMap (Overpass) | crag features, route start points, parking, roads and trails (routing network) | downloaded 2026-12-09 |
 | – | Hellenic Cadastre (Ktimatologio) parcels | parcel outlines + KAEK, as background; which parcels each crag/path/parking touches (step 4) | South Aegean shapefile, extract 2026-12-04 (`data/raw/ktimatologio/periferia_notiou_egaiou.zip`, 161 MB, git-ignored) + Kalymnos AOI polygon drawn on maps.ktimatologio.gr; **reuse terms to check** |
