@@ -88,16 +88,16 @@ folder can go on GitHub Pages or the Rebolt website to share with Aris and Dimit
   to `data/interim/guidebook_2025/planner_raw.csv` (99 crags, no descriptions). Photos of the pages
   are in `data/raw/guidebook_2025/scans/` (git-ignored, never published). The overview map photo
   is deliberately **not** used for locations. Each crag page prints a `GPS` point = parking /
-  approach start; transcribed for crags **01–61** (not 32, page not yet photographed) in
+  approach start; transcribed for crags **01–61** (32 typed in by hand from the book, no photo) in
   `data/interim/guidebook_2025/gps_raw.csv`. All Telendos crags (51–61) print one point on Kalymnos
   at Myrties, probably the boat to Telendos.
-- **Guidebook app (Approach tab):** screenshots of the 38 app-only crags (A01–A38, A28 Cross missing).
+- **Guidebook app (Approach tab):** screenshots of the app-only crags A01–A38 (A28 Cross typed in by hand, no screenshot).
   Parking coordinates in the access text were transcribed to
-  `data/interim/guidebook_2025/app_access_raw.csv` (31 points for A01–A31; the Telendos and Pserimos app
+  `data/interim/guidebook_2025/app_access_raw.csv` (32 points for A01–A31; the Telendos and Pserimos app
   crags are reached by boat and give none). The app text itself is not copied.
-- Guidebook parking total (book + app, identical points merged): 52 spots serving 97 of 99 crags.
+- Guidebook parking total (book + app, identical points merged): 53 spots serving all 99 crags.
   Inferred, and labelled as such: the 6 Telendos app crags share the Myrties point; A38 Pserimos
-  starts at the Pothia ferry terminal (located from OSM). Missing: 32 Spartan Wall, A28 Cross.
+  starts at the Pothia ferry terminal (located from OSM).
   Every point lies within 32 m of an OSM road or path.
 - **Hellenic Cadastre (Ktimatologio):** South Aegean parcel shapefile, extract 2026-12-04, kept as the
   original zip in `data/raw/ktimatologio/` (git-ignored) and read in place. Used as background

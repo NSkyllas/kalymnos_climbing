@@ -516,9 +516,9 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p30_31_33_34_35_36",
-    "name": "Jurassic Park / Spartacus / Afternoon / Grande Grotta / Panorama / Ivory Tower",
-    "serves": "30;31;33;34;35;36",
+    "parking_id": "gb_p30_31_32_33_34_35_36",
+    "name": "Jurassic Park / Spartacus / Spartan Wall / Afternoon / Grande Grotta / Panorama / Ivory Tower",
+    "serves": "30;31;32;33;34;35;36",
     "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
     "printed_in": "book",
@@ -1150,6 +1150,30 @@
     "source": "guidebook_2025",
     "date_mapped": "2026-12-09",
     "notes": "",
+    "source_rank": 1,
+    "draft_path_to": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.018929,
+     36.993591
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA28",
+    "name": "Cross",
+    "serves": "A28",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "2 m from an OSM path",
     "source_rank": 1,
     "draft_path_to": ""
    }

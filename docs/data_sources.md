@@ -6,7 +6,7 @@ Rank = priority in `SOURCE_RANK` (`scripts/common.py`); lower wins. Updated 2026
 
 | Rank | Source | What we take | Status |
 |---|---|---|---|
-| 1 | Kalymnos Climbing Guidebook (revised 2025), A. Theodoropoulos | crag list (99), sub-sectors, approach times, route counts, exposure, shade, season; **GPS point per crag = parking / approach start** | planner + index transcribed; crag-page GPS for 01–61 (32 missing); app parking coordinates for A01–A31 (A28 missing; Telendos/Pserimos app crags print none) |
+| 1 | Kalymnos Climbing Guidebook (revised 2025), A. Theodoropoulos | crag list (99), sub-sectors, approach times, route counts, exposure, shade, season; **GPS point per crag = parking / approach start** | planner + index transcribed; crag-page GPS for 01–61 (32 typed by hand); app parking coordinates for A01–A31 (A28 typed by hand; Telendos/Pserimos app crags print none, linked by inference) |
 | 4 | Bolt Beta (boltbeta.org/kalymnos) | 123 sector names | names only; 118 linked to guidebook |
 | 5 | OpenStreetMap (Overpass) | crag features, route start points, parking, roads and trails (routing network) | downloaded 2026-12-09 |
 | – | Hellenic Cadastre (Ktimatologio) parcels | parcel outlines + KAEK, as background; which parcels each crag/path/parking touches (step 4) | South Aegean shapefile, extract 2026-12-04 (`data/raw/ktimatologio/periferia_notiou_egaiou.zip`, 161 MB, git-ignored) + Kalymnos AOI polygon drawn on maps.ktimatologio.gr; **reuse terms to check** |
@@ -16,10 +16,10 @@ Rank = priority in `SOURCE_RANK` (`scripts/common.py`); lower wins. Updated 2026
 
 | Source | Would give | Rank | Notes |
 |---|---|---|---|
-| Guidebook crag page 32 Spartan Wall (GPS line) | its parking / approach start | 1 | the only book crag page not yet photographed |
+| Photos of book page 32 and the app's A28 screen | evidence for the two hand-typed coordinates | 1 | optional, for the audit trail |
 | Own GPS (field_gps) | walked approach tracks, parking waypoints, crag outlines | 2 | GPX from phone; best precision we can get |
 | Satellite tracing in QGIS | crag outlines, paths | 3 | imagery licence to check (see official_requirements.md §5) |
-| Climb Kalymnos app (Aris/Katie) | crag locations (parking is done from Approach-tab screenshots, 2026-12-09); A28 Cross screenshot; access for A32–A38 | 1 | ask Aris for an export |
+| Climb Kalymnos app (Aris/Katie) | crag locations (parking is done from Approach-tab screenshots, 2026-12-09); access for A32–A38 | 1 | ask Aris for an export |
 | Copernicus DEM GLO-30 (open, AWS public bucket) | elevation → climb per path, better walk-time estimates, slope | – | 30 m resolution; free licence |
 | Natura 2000 sites (EEA, open) | existing protected areas overlapping crags | – | context for the protection request |
 | Ktimatologio orthophotos (open WMS `gis.ktimanet.gr/wms/wmsopen/wmsserver.aspx`, layer BASEMAP) | official aerial photos | – | works from scripts/QGIS in EPSG:4326 or 2100, but the server sends an error page to web browsers, so it can't be a notebook basemap. Use in QGIS for tracing |

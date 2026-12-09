@@ -34,7 +34,7 @@ SOURCES = {
         rank=1, kind="data", colour="#ff006e", label="Guidebook 2025 (Aris Theodoropoulos)",
         provides="Crag names, sector layout, parking, approaches, walking times: source of truth",
         licence="© A. Theodoropoulos / Climb Kalymnos; publication only with written permission",
-        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed; parking GPS for book crags 01-61 except 32 + app parking for A01-A31 except A28 (2026-12-09)"),
+        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed; parking for all 99 crags: book GPS 01-61, app coordinates A01-A31, inferred A32-A38 (2026-12-09)"),
     "field_gps": dict(
         rank=2, kind="data", colour="#fb5607", label="Own GPS tracks",
         provides="Walked approach tracks and parking waypoints",

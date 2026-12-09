@@ -30,6 +30,7 @@ gb_id,name,lat,lon,printed_as,scan,notes
 29,Iliada,37.011474,26.943004,"37.011474, 26.943004",crag_29_iliada_gps.jpeg,identical to 26 as printed
 30,Jurassic Park,37.004151,26.940815,"37.004151, 26.940815",crag_30_jurassic_park_gps.jpeg,
 31,Spartacus,37.004151,26.940815,"37.004151, 26.940815",crag_31_spartacus_gps.jpeg,identical to 30 as printed
+32,Spartan Wall,37.004151,26.940815,"37.004151, 26.940815","(none: typed by the user from the book, 2026-12-09)",identical to 30 as printed
 33,Afternoon,37.004151,26.940815,"37.004151, 26.940815",crag_33_afternoon_gps.jpeg,identical to 30 as printed
 34,Grande Grotta,37.004151,26.940815,"37.004151, 26.940815",crag_34_grande_grotta_gps.jpeg,identical to 30 as printed
 35,Panorama,37.004151,26.940815,"37.004151, 26.940815",crag_35_panorama_gps.jpeg,identical to 30 as printed

@@ -54,8 +54,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__afternoon",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__afternoon",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "afternoon",
@@ -3962,8 +3962,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__grande_grotta",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__grande_grotta",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "grande_grotta",
@@ -5058,8 +5058,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__ivory_tower",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__ivory_tower",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "ivory_tower",
@@ -8746,8 +8746,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__panorama",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__panorama",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "panorama",
@@ -12510,8 +12510,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__spartacus",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__spartacus",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "spartacus",
@@ -12598,10 +12598,10 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__spartan_wall",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__spartan_wall",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
-    "start_method": "nearest_parking",
+    "start_method": "guidebook_parking",
     "to_crag": "spartan_wall",
     "gb_id": "32",
     "length_m": 361,
@@ -12611,7 +12611,7 @@
     "end_gap_m": 0,
     "book_walk_min": "25",
     "implied_kmh": 0.9,
-    "check": "length vs book time: 0.9 km/h; start = nearest guidebook_2025 parking; the guidebook gives none for this crag",
+    "check": "length vs book time: 0.9 km/h",
     "network_source": "osm",
     "source": "osm",
     "date_mapped": "2026-12-09",
@@ -12810,8 +12810,8 @@
     ]
    },
    "properties": {
-    "path_id": "gb_p30_31_33_34_35_36__stankill",
-    "from_parking": "gb_p30_31_33_34_35_36",
+    "path_id": "gb_p30_31_32_33_34_35_36__stankill",
+    "from_parking": "gb_p30_31_32_33_34_35_36",
     "parking_source": "guidebook_2025",
     "start_method": "guidebook_parking",
     "to_crag": "stankill",
