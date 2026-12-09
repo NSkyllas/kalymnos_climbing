@@ -1,4 +1,4 @@
-"""Download OSM climbing features, parking and footpaths for Kalymnos + Telendos.
+"""Download OSM climbing features, parking and all highways (roads + footpaths) for Kalymnos + Telendos.
 
 Output: data/raw/osm/osm_kalymnos_<YYYYMMDD>.json (Overpass JSON, ODbL).
 Public Overpass servers are often overloaded, so this tries several with backoff.
@@ -23,7 +23,7 @@ QUERY = f"""[out:json][timeout:120];
   nwr["sport"="climbing"]({b});
   nwr["climbing"]({b});
   nwr["amenity"="parking"]({b});
-  way["highway"~"^(path|footway|track|steps)$"]({b});
+  way["highway"]({b});
 );
 out geom;"""
 

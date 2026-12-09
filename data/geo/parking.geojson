@@ -1,11 +1,443 @@
 {
-  "type": "FeatureCollection",
-  "name": "parking",
-  "crs": {
-    "type": "name",
-    "properties": {
-      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-    }
+ "type": "FeatureCollection",
+ "name": "parking",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.025197,
+     36.975313
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_n1601536571",
+    "name": "",
+    "access": "",
+    "osm_ref": "node/1601536571",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
   },
-  "features": []
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.981865,
+     36.949814
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_n3761379342",
+    "name": "",
+    "access": "",
+    "osm_ref": "node/3761379342",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942035,
+     36.96414
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w28448148",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/28448148",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94094,
+     37.004181
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w255006731",
+    "name": "",
+    "access": "permissive",
+    "osm_ref": "way/255006731",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.961201,
+     36.964648
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w299468223",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/299468223",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.958909,
+     36.967206
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w299468236",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/299468236",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.960411,
+     36.964974
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w299468258",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/299468258",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.969717,
+     36.954258
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w299471189",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/299471189",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939568,
+     36.969873
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w308973973",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/308973973",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938696,
+     36.974323
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w310380227",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/310380227",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.981065,
+     36.950525
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w372572926",
+    "name": "",
+    "access": "yes",
+    "osm_ref": "way/372572926",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.982313,
+     36.950123
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w372572927",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/372572927",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.953011,
+     37.04345
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w372580954",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/372580954",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93457,
+     36.968882
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w505070144",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/505070144",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93544,
+     36.969998
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w560286250",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/560286250",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941546,
+     37.016382
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w667555908",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/667555908",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939188,
+     37.000192
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w667555909",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/667555909",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.929094,
+     36.97433
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1106505069",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/1106505069",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.970017,
+     37.014325
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1230442301",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/1230442301",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.969259,
+     37.016005
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1230555562",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/1230555562",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.966045,
+     37.018647
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1231142711",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/1231142711",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.992435,
+     36.949254
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1231705732",
+    "name": "",
+    "access": "",
+    "osm_ref": "way/1231705732",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.981328,
+     36.949592
+    ]
+   },
+   "properties": {
+    "parking_id": "osm_w1311809874",
+    "name": "",
+    "access": "private",
+    "osm_ref": "way/1311809874",
+    "source": "osm",
+    "date_mapped": "2026-12-09",
+    "source_rank": 5
+   }
+  }
+ ]
 }

@@ -7,3 +7,7 @@ data/raw/*
 *.gpkg-journal
 *.gpkg-wal
 *.gpkg-shm
+.venv/
+__marimo__/
+site/
+notebooks/public/

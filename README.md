@@ -15,12 +15,15 @@ Volunteer mapping project for [Rebolt Kalymnos](https://reboltkalymnos.org/)
 
 ```
 data/
-  geo/          # the three map layers, GeoJSON, WGS84 (EPSG:4326)
+  geo/          # final merged layers, GeoJSON, WGS84 (EPSG:4326) + coverage.csv
+  interim/      # one folder per source (guidebook_2025, field_gps, satellite_trace, osm)
   reference/    # non-spatial lookups, e.g. the sector list from Bolt Beta
   raw/          # GPX tracks, field notes, downloads (git-ignored)
 docs/
   schema.md     # attribute fields for each layer
-scripts/        # validation and map-building scripts
+  sources.md    # source ranking (guidebook first) and merge rules
+scripts/        # pipeline steps
+notebooks/      # one marimo notebook per step (interactive map), exported to site/
 ```
 
 ## Decisions (2026-12-09)
@@ -28,18 +31,47 @@ scripts/        # validation and map-building scripts
 - **Deliverable:** an interactive web map (Leaflet or MapLibre) that can be embedded on
   reboltkalymnos.org.
 - **Scope:** Kalymnos and Telendos.
-- **Editing:** QGIS, editing `data/geo/*.geojson` directly.
-- **Geometry sources:** (1) OpenStreetMap, as the starting point for crags, parking and
-  footpaths (`scripts/fetch_osm.py`); (2) traces drawn on satellite imagery; (3) the
-  Rebolt / Climb Kalymnos guidebook data, if Aris and Katie agree. OSM-derived data
+- **Editing:** QGIS. Edit the per-source layers in `data/interim/<source>/`, never
+  `data/geo/`, which `build_layers.py` regenerates.
+- **Geometry sources**, in priority order: the guidebook (2025), then our own GPS
+  tracks, then satellite tracing, with OpenStreetMap as the automatic first draft. OSM-derived data
   is ODbL, so the map must credit OSM and any data we share back stays ODbL.
+- **Sharing:** every step gets a marimo notebook with an interactive map, exported as a
+  static in-browser site (`scripts/export_site.sh`).
+
+## Source of truth
+
+Aris' **Kalymnos Climbing Guidebook (revised 2025)** always has priority over every other
+source. See `docs/sources.md` for the full ranking and how the merge applies it.
+
+## Pipeline: every step has an interactive map notebook
+
+| Step | Script | Notebook (marimo) |
+|---|---|---|
+| 0. download OSM | `scripts/fetch_osm.py` | n/a |
+| 1. OSM → draft layers | `scripts/osm_extract.py` → `data/interim/osm/` | `notebooks/01_osm_draft.py` |
+| merge all sources by priority | `scripts/build_layers.py` → `data/geo/` + `notebooks/public/` | (used by all notebooks) |
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
+.venv/bin/python scripts/fetch_osm.py        # optional: refresh OSM
+.venv/bin/python scripts/osm_extract.py
+.venv/bin/python scripts/build_layers.py
+.venv/bin/marimo edit notebooks/01_osm_draft.py   # explore / edit locally
+scripts/export_site.sh                            # static site in site/, runs in the browser
+python -m http.server --directory site            # preview, then host site/ anywhere static
+```
+
+The exported pages run fully in the browser (WebAssembly), with no server, so the `site/`
+folder can go on GitHub Pages or the Rebolt website to share with Aris and Dimitris.
 
 ## Data sources so far
 
 - **Sector names:** 123 sectors listed on <https://boltbeta.org/kalymnos>
   (retrieved 2026-12-09) → `data/reference/sectors_boltbeta.csv`. Bolt Beta has no
   coordinates, so every geometry has to come from elsewhere.
-- Geometry sources still to be decided (see open questions in `docs/schema.md`).
+- **OpenStreetMap** (2026-12-09): 57/123 sectors have a crag shape, 45 have a path. Draft only.
+- **Guidebook 2025:** not yet received (`data/interim/guidebook_2025/`).
 
 ## Conventions
 

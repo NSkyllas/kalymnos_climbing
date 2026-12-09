@@ -1,0 +1,10 @@
+alias,crag_name,confidence,notes
+Kastelli,Kasteli,sure,OSM spelling
+Prophet Andreas,Prophitis Andreas,sure,OSM spelling
+Πεσκατόρε,Pescatore,sure,Greek spelling in OSM
+"Ourania, Hump Piste",Hump Piste,check,OSM names it as part of Ourania
+E.T. Cave,E.T.,check,
+Gerakios,Gerakios Main,check,OSM relation(s) named just Gerakios
+"Galatianí, Left Wall & Calcite Cave",Galatianí,check,sub-wall in OSM
+"Galatianí, Reservoir Dogs",Galatianí,check,sub-wall in OSM
+North Face,Telendos North Face,check,only if located on Telendos

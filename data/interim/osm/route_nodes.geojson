@@ -1,0 +1,6698 @@
+{
+ "type": "FeatureCollection",
+ "name": "route_nodes",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.911043,
+     37.004786
+    ]
+   },
+   "properties": {
+    "name": "Pericles",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939067,
+     36.991986
+    ]
+   },
+   "properties": {
+    "name": "Délits d’Élus",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939066,
+     36.991974
+    ]
+   },
+   "properties": {
+    "name": "Vent d’État",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939065,
+     36.991961
+    ]
+   },
+   "properties": {
+    "name": "Twou d’Abal",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939063,
+     36.991949
+    ]
+   },
+   "properties": {
+    "name": "Yamas Glou Glou",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939062,
+     36.991937
+    ]
+   },
+   "properties": {
+    "name": "Paul et Mike",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939061,
+     36.991924
+    ]
+   },
+   "properties": {
+    "name": "Paul et Mike Ext",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93906,
+     36.991912
+    ]
+   },
+   "properties": {
+    "name": "Un Des 100",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939059,
+     36.9919
+    ]
+   },
+   "properties": {
+    "name": "Un Des 100 Ext",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939058,
+     36.991887
+    ]
+   },
+   "properties": {
+    "name": "Gaz Pas Chaud",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963607,
+     36.967863
+    ]
+   },
+   "properties": {
+    "name": "Maria",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963611,
+     36.967808
+    ]
+   },
+   "properties": {
+    "name": "Theo the Snail",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963615,
+     36.967754
+    ]
+   },
+   "properties": {
+    "name": "Anna",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963619,
+     36.967699
+    ]
+   },
+   "properties": {
+    "name": "Themelina",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963623,
+     36.967644
+    ]
+   },
+   "properties": {
+    "name": "St. George School",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963627,
+     36.967589
+    ]
+   },
+   "properties": {
+    "name": "Chocorelo",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963631,
+     36.967535
+    ]
+   },
+   "properties": {
+    "name": "Chocorelo Ext",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963635,
+     36.96748
+    ]
+   },
+   "properties": {
+    "name": "Gouter",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963639,
+     36.967425
+    ]
+   },
+   "properties": {
+    "name": "Apple",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963643,
+     36.96737
+    ]
+   },
+   "properties": {
+    "name": "Yogo Berries",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.954776,
+     36.982884
+    ]
+   },
+   "properties": {
+    "name": "Sunrise",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.954823,
+     36.982857
+    ]
+   },
+   "properties": {
+    "name": "X Ray",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.95487,
+     36.98283
+    ]
+   },
+   "properties": {
+    "name": "Rewind",
+    "grade": "8c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.954916,
+     36.982803
+    ]
+   },
+   "properties": {
+    "name": "Goofy",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.954963,
+     36.982775
+    ]
+   },
+   "properties": {
+    "name": "Drill Story",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.95501,
+     36.982748
+    ]
+   },
+   "properties": {
+    "name": "Tizi",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955057,
+     36.982721
+    ]
+   },
+   "properties": {
+    "name": "Jonas",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955104,
+     36.982694
+    ]
+   },
+   "properties": {
+    "name": "Schatz",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955151,
+     36.982666
+    ]
+   },
+   "properties": {
+    "name": "Whit and Whitout",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955198,
+     36.982639
+    ]
+   },
+   "properties": {
+    "name": "Matt",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955245,
+     36.982612
+    ]
+   },
+   "properties": {
+    "name": "Matt Ext 1",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955292,
+     36.982585
+    ]
+   },
+   "properties": {
+    "name": "Matt Ext 2",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955339,
+     36.982557
+    ]
+   },
+   "properties": {
+    "name": "Full",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955386,
+     36.98253
+    ]
+   },
+   "properties": {
+    "name": "Kurt",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955433,
+     36.982503
+    ]
+   },
+   "properties": {
+    "name": "Fruit Ninja",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955479,
+     36.982475
+    ]
+   },
+   "properties": {
+    "name": "Boboule Barquette",
+    "grade": "9a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955526,
+     36.982448
+    ]
+   },
+   "properties": {
+    "name": "Early Bird",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.95557,
+     36.982419
+    ]
+   },
+   "properties": {
+    "name": "Les Vent Nous Portera",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955591,
+     36.982376
+    ]
+   },
+   "properties": {
+    "name": "Sandmann",
+    "grade": "9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955612,
+     36.982332
+    ]
+   },
+   "properties": {
+    "name": "Cottero",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955633,
+     36.982289
+    ]
+   },
+   "properties": {
+    "name": "Pumf",
+    "grade": "8c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955654,
+     36.982246
+    ]
+   },
+   "properties": {
+    "name": "Jeune et Con",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955675,
+     36.982203
+    ]
+   },
+   "properties": {
+    "name": "Il Re della Pioggia",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955705,
+     36.982168
+    ]
+   },
+   "properties": {
+    "name": "Sexy Grip",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955762,
+     36.982157
+    ]
+   },
+   "properties": {
+    "name": "Melissa",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955818,
+     36.982146
+    ]
+   },
+   "properties": {
+    "name": "Camilla",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955874,
+     36.982135
+    ]
+   },
+   "properties": {
+    "name": "Cialvrina",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955918,
+     36.982107
+    ]
+   },
+   "properties": {
+    "name": "Dédé Genère",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955955,
+     36.982072
+    ]
+   },
+   "properties": {
+    "name": "Ravouette",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955993,
+     36.982036
+    ]
+   },
+   "properties": {
+    "name": "Itchy",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956031,
+     36.982001
+    ]
+   },
+   "properties": {
+    "name": "Scratchy",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940513,
+     36.987141
+    ]
+   },
+   "properties": {
+    "name": "Challenger",
+    "grade": "8c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940523,
+     36.987111
+    ]
+   },
+   "properties": {
+    "name": "Change",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940532,
+     36.987082
+    ]
+   },
+   "properties": {
+    "name": "Terra Incognita",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940542,
+     36.987052
+    ]
+   },
+   "properties": {
+    "name": "Travel",
+    "grade": "8a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940551,
+     36.987023
+    ]
+   },
+   "properties": {
+    "name": "Ourania",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94056,
+     36.986993
+    ]
+   },
+   "properties": {
+    "name": "Jugs",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94057,
+     36.986964
+    ]
+   },
+   "properties": {
+    "name": "Star Wars",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940579,
+     36.986934
+    ]
+   },
+   "properties": {
+    "name": "Captain Caveman",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940589,
+     36.986904
+    ]
+   },
+   "properties": {
+    "name": "Facatelendos",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940598,
+     36.986875
+    ]
+   },
+   "properties": {
+    "name": "Sponge Beach",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940607,
+     36.986845
+    ]
+   },
+   "properties": {
+    "name": "Kolotumba",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940617,
+     36.986816
+    ]
+   },
+   "properties": {
+    "name": "Save the Planet",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940626,
+     36.986786
+    ]
+   },
+   "properties": {
+    "name": "Grolarama",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940636,
+     36.986756
+    ]
+   },
+   "properties": {
+    "name": "1789",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940624,
+     36.986729
+    ]
+   },
+   "properties": {
+    "name": "Miraculix",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940606,
+     36.986702
+    ]
+   },
+   "properties": {
+    "name": "Kaly-aroma",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940589,
+     36.986675
+    ]
+   },
+   "properties": {
+    "name": "Le Boulet d'Or",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940571,
+     36.986648
+    ]
+   },
+   "properties": {
+    "name": "Democracy",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940554,
+     36.986621
+    ]
+   },
+   "properties": {
+    "name": "Democracy Ext",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940536,
+     36.986593
+    ]
+   },
+   "properties": {
+    "name": "Flying Salad Left",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940518,
+     36.986567
+    ]
+   },
+   "properties": {
+    "name": "Flying Salad",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940501,
+     36.986539
+    ]
+   },
+   "properties": {
+    "name": "Oily Body",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940483,
+     36.986512
+    ]
+   },
+   "properties": {
+    "name": "Oily Body Ext",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937853,
+     36.992163
+    ]
+   },
+   "properties": {
+    "name": "unknow_4",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937867,
+     36.992144
+    ]
+   },
+   "properties": {
+    "name": "unknow_3",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937882,
+     36.992124
+    ]
+   },
+   "properties": {
+    "name": "Bigblock",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937896,
+     36.992104
+    ]
+   },
+   "properties": {
+    "name": "unknow_2",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937911,
+     36.992084
+    ]
+   },
+   "properties": {
+    "name": "unknow_1",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937925,
+     36.992065
+    ]
+   },
+   "properties": {
+    "name": "Drill",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937939,
+     36.992045
+    ]
+   },
+   "properties": {
+    "name": "Pita-Rita",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937954,
+     36.992025
+    ]
+   },
+   "properties": {
+    "name": "Surprice",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937968,
+     36.992006
+    ]
+   },
+   "properties": {
+    "name": "Price",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937983,
+     36.991986
+    ]
+   },
+   "properties": {
+    "name": "Sharp",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.937997,
+     36.991966
+    ]
+   },
+   "properties": {
+    "name": "Needle",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938011,
+     36.991946
+    ]
+   },
+   "properties": {
+    "name": "November Sun",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938026,
+     36.991927
+    ]
+   },
+   "properties": {
+    "name": "Beach House",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93804,
+     36.991907
+    ]
+   },
+   "properties": {
+    "name": "Climbing House",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938054,
+     36.991887
+    ]
+   },
+   "properties": {
+    "name": "Stefanos",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938059,
+     36.991865
+    ]
+   },
+   "properties": {
+    "name": "Chimney",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938063,
+     36.991842
+    ]
+   },
+   "properties": {
+    "name": "Zio Gio",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938066,
+     36.99182
+    ]
+   },
+   "properties": {
+    "name": "Little Gio",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93807,
+     36.991797
+    ]
+   },
+   "properties": {
+    "name": "Ona tu Była",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938074,
+     36.991774
+    ]
+   },
+   "properties": {
+    "name": "Wow Man",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938077,
+     36.991752
+    ]
+   },
+   "properties": {
+    "name": "Titis Blues",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938081,
+     36.991729
+    ]
+   },
+   "properties": {
+    "name": "Blues Man",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938085,
+     36.991706
+    ]
+   },
+   "properties": {
+    "name": "Open Book",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938088,
+     36.991684
+    ]
+   },
+   "properties": {
+    "name": "Reader",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938092,
+     36.991661
+    ]
+   },
+   "properties": {
+    "name": "Trip",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938096,
+     36.991639
+    ]
+   },
+   "properties": {
+    "name": "Flag",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938099,
+     36.991616
+    ]
+   },
+   "properties": {
+    "name": "Grueffelo",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938103,
+     36.991593
+    ]
+   },
+   "properties": {
+    "name": "Hannah",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938107,
+     36.991571
+    ]
+   },
+   "properties": {
+    "name": "Port",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940668,
+     36.988127
+    ]
+   },
+   "properties": {
+    "name": "Bouc et Mystère",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940655,
+     36.988104
+    ]
+   },
+   "properties": {
+    "name": "Katiefelix",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940643,
+     36.988081
+    ]
+   },
+   "properties": {
+    "name": "Zickenschule",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94063,
+     36.988058
+    ]
+   },
+   "properties": {
+    "name": "Mystère et Boule de Gomme",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940618,
+     36.988035
+    ]
+   },
+   "properties": {
+    "name": "Dièdre Oublié",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940605,
+     36.988011
+    ]
+   },
+   "properties": {
+    "name": "Klettern Paradise",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940593,
+     36.987988
+    ]
+   },
+   "properties": {
+    "name": "Stranger in Paradise",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94058,
+     36.987965
+    ]
+   },
+   "properties": {
+    "name": "Paradise natural",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940568,
+     36.987942
+    ]
+   },
+   "properties": {
+    "name": "911",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940555,
+     36.987919
+    ]
+   },
+   "properties": {
+    "name": "Olymbiakos",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940545,
+     36.987895
+    ]
+   },
+   "properties": {
+    "name": "Aquarella",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940548,
+     36.98787
+    ]
+   },
+   "properties": {
+    "name": "Haralampos",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94055,
+     36.987845
+    ]
+   },
+   "properties": {
+    "name": "Witch",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940553,
+     36.98782
+    ]
+   },
+   "properties": {
+    "name": "Farapopoulos",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940556,
+     36.987795
+    ]
+   },
+   "properties": {
+    "name": "Tufa's Story",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940559,
+     36.98777
+    ]
+   },
+   "properties": {
+    "name": "Son Venthous des Windes",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940562,
+     36.987745
+    ]
+   },
+   "properties": {
+    "name": "Grenzpfeiler",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963626,
+     36.967324
+    ]
+   },
+   "properties": {
+    "name": "Dodoni",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963567,
+     36.967297
+    ]
+   },
+   "properties": {
+    "name": "Parfait",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963507,
+     36.967271
+    ]
+   },
+   "properties": {
+    "name": "Mocha",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963447,
+     36.967244
+    ]
+   },
+   "properties": {
+    "name": "Mullemaus",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963387,
+     36.967217
+    ]
+   },
+   "properties": {
+    "name": "Game Boys",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963327,
+     36.96719
+    ]
+   },
+   "properties": {
+    "name": "Stratsiatela",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.963267,
+     36.967163
+    ]
+   },
+   "properties": {
+    "name": "Nuts & Berries",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940564,
+     36.98772
+    ]
+   },
+   "properties": {
+    "name": "Pet",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940567,
+     36.987695
+    ]
+   },
+   "properties": {
+    "name": "Fact",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94057,
+     36.987669
+    ]
+   },
+   "properties": {
+    "name": "Act",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940573,
+     36.987644
+    ]
+   },
+   "properties": {
+    "name": "Fun",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940576,
+     36.987619
+    ]
+   },
+   "properties": {
+    "name": "Ego",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940579,
+     36.987594
+    ]
+   },
+   "properties": {
+    "name": "Stone Bakery",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943643,
+     37.016283
+    ]
+   },
+   "properties": {
+    "name": "Mixed",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94368,
+     37.016264
+    ]
+   },
+   "properties": {
+    "name": "Otti",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943716,
+     37.016245
+    ]
+   },
+   "properties": {
+    "name": "Windy",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943752,
+     37.016227
+    ]
+   },
+   "properties": {
+    "name": "Corner",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943789,
+     37.016208
+    ]
+   },
+   "properties": {
+    "name": "No-Fly Zone",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943825,
+     37.016189
+    ]
+   },
+   "properties": {
+    "name": "B.E.B.",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943862,
+     37.01617
+    ]
+   },
+   "properties": {
+    "name": "Galup",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943898,
+     37.016151
+    ]
+   },
+   "properties": {
+    "name": "Inshallah",
+    "grade": "8c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943934,
+     37.016133
+    ]
+   },
+   "properties": {
+    "name": "Marshmallow",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943971,
+     37.016114
+    ]
+   },
+   "properties": {
+    "name": "Sposi",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944007,
+     37.016095
+    ]
+   },
+   "properties": {
+    "name": "To Proto Moro Mou / My First Baby",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944044,
+     37.016076
+    ]
+   },
+   "properties": {
+    "name": "Seal",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94408,
+     37.016058
+    ]
+   },
+   "properties": {
+    "name": "Hantsch",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944116,
+     37.016039
+    ]
+   },
+   "properties": {
+    "name": "Reize",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944153,
+     37.01602
+    ]
+   },
+   "properties": {
+    "name": "Seferis",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944189,
+     37.016001
+    ]
+   },
+   "properties": {
+    "name": "Sta Paidia Mas",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944225,
+     37.015982
+    ]
+   },
+   "properties": {
+    "name": "Les Voisins du Pre Barry",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94426,
+     37.015962
+    ]
+   },
+   "properties": {
+    "name": "Megastore",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944295,
+     37.015941
+    ]
+   },
+   "properties": {
+    "name": "Rosso di Sera",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94433,
+     37.015921
+    ]
+   },
+   "properties": {
+    "name": "Prego",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944365,
+     37.015901
+    ]
+   },
+   "properties": {
+    "name": "Grazie",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9444,
+     37.01588
+    ]
+   },
+   "properties": {
+    "name": "Scanner",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944435,
+     37.01586
+    ]
+   },
+   "properties": {
+    "name": "Leone",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94447,
+     37.01584
+    ]
+   },
+   "properties": {
+    "name": "Bolting Day",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944505,
+     37.015819
+    ]
+   },
+   "properties": {
+    "name": "Iglu",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94454,
+     37.015799
+    ]
+   },
+   "properties": {
+    "name": "Et la Cloche Sonne 3x",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944575,
+     37.015778
+    ]
+   },
+   "properties": {
+    "name": "The Sky on Fire",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94461,
+     37.015758
+    ]
+   },
+   "properties": {
+    "name": "Le Mur d'Epicure",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944645,
+     37.015738
+    ]
+   },
+   "properties": {
+    "name": "Ahimsa",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94468,
+     37.015717
+    ]
+   },
+   "properties": {
+    "name": "Orca",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944715,
+     37.015697
+    ]
+   },
+   "properties": {
+    "name": "Polar Bear",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94475,
+     37.015676
+    ]
+   },
+   "properties": {
+    "name": "Partiro",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944785,
+     37.015656
+    ]
+   },
+   "properties": {
+    "name": "French Connection",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94482,
+     37.015636
+    ]
+   },
+   "properties": {
+    "name": "Ice Age",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944855,
+     37.015615
+    ]
+   },
+   "properties": {
+    "name": "Capo dei Capi",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94489,
+     37.015595
+    ]
+   },
+   "properties": {
+    "name": "Hawk",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944925,
+     37.015575
+    ]
+   },
+   "properties": {
+    "name": "Elk",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94496,
+     37.015554
+    ]
+   },
+   "properties": {
+    "name": "Polar Star",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944995,
+     37.015534
+    ]
+   },
+   "properties": {
+    "name": "Nordic Walking",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94503,
+     37.015513
+    ]
+   },
+   "properties": {
+    "name": "Les Diadoques",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945065,
+     37.015493
+    ]
+   },
+   "properties": {
+    "name": "Skarsvåg",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9451,
+     37.015473
+    ]
+   },
+   "properties": {
+    "name": "North Light",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945135,
+     37.015452
+    ]
+   },
+   "properties": {
+    "name": "Eureka",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94517,
+     37.015432
+    ]
+   },
+   "properties": {
+    "name": "Funatiker",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945184,
+     37.0154
+    ]
+   },
+   "properties": {
+    "name": "Saglis",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945193,
+     37.015367
+    ]
+   },
+   "properties": {
+    "name": "Mudita",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945203,
+     37.015333
+    ]
+   },
+   "properties": {
+    "name": "Helios",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945213,
+     37.015299
+    ]
+   },
+   "properties": {
+    "name": "Nirvana",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945222,
+     37.015265
+    ]
+   },
+   "properties": {
+    "name": "Stachelschwein",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945232,
+     37.015232
+    ]
+   },
+   "properties": {
+    "name": "Ren",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945242,
+     37.015198
+    ]
+   },
+   "properties": {
+    "name": "Karibu",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945252,
+     37.015164
+    ]
+   },
+   "properties": {
+    "name": "Beluga",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945261,
+     37.015131
+    ]
+   },
+   "properties": {
+    "name": "Whale",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945271,
+     37.015097
+    ]
+   },
+   "properties": {
+    "name": "Krill",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944051,
+     37.016713
+    ]
+   },
+   "properties": {
+    "name": "Peterle",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944037,
+     37.01668
+    ]
+   },
+   "properties": {
+    "name": "Petersilie",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944023,
+     37.016647
+    ]
+   },
+   "properties": {
+    "name": "Schwarzer Peter",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944009,
+     37.016615
+    ]
+   },
+   "properties": {
+    "name": "Peter Pan",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943995,
+     37.016582
+    ]
+   },
+   "properties": {
+    "name": "Peter und der Wolf",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943981,
+     37.01655
+    ]
+   },
+   "properties": {
+    "name": "Petrus",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943967,
+     37.016517
+    ]
+   },
+   "properties": {
+    "name": "Zickenpeter",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943953,
+     37.016485
+    ]
+   },
+   "properties": {
+    "name": "Salpeter",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943939,
+     37.016452
+    ]
+   },
+   "properties": {
+    "name": "Hackenpeter",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942218,
+     37.018118
+    ]
+   },
+   "properties": {
+    "name": "Ugly",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942258,
+     37.018093
+    ]
+   },
+   "properties": {
+    "name": "Adonis Apollo",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94076,
+     37.018935
+    ]
+   },
+   "properties": {
+    "name": "Fancy a Jump, Geraldine?",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940787,
+     37.018921
+    ]
+   },
+   "properties": {
+    "name": "Toble Rolli",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940814,
+     37.018907
+    ]
+   },
+   "properties": {
+    "name": "Missing Siggi",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940841,
+     37.018894
+    ]
+   },
+   "properties": {
+    "name": "Salted Joint",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940867,
+     37.01888
+    ]
+   },
+   "properties": {
+    "name": "Too Fat for Tufas",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940894,
+     37.018867
+    ]
+   },
+   "properties": {
+    "name": "Roufos",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940921,
+     37.018853
+    ]
+   },
+   "properties": {
+    "name": "Lavraki",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940948,
+     37.018839
+    ]
+   },
+   "properties": {
+    "name": "Smineri",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940975,
+     37.018826
+    ]
+   },
+   "properties": {
+    "name": "Kavouras",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941001,
+     37.018812
+    ]
+   },
+   "properties": {
+    "name": "Kalymnian Lightning",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941028,
+     37.018799
+    ]
+   },
+   "properties": {
+    "name": "Barbouni",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941055,
+     37.018785
+    ]
+   },
+   "properties": {
+    "name": "Let There Be Rock",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941082,
+     37.018772
+    ]
+   },
+   "properties": {
+    "name": "Blooming",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941109,
+     37.018758
+    ]
+   },
+   "properties": {
+    "name": "Iris Production",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941136,
+     37.018744
+    ]
+   },
+   "properties": {
+    "name": "Riglos",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941162,
+     37.018731
+    ]
+   },
+   "properties": {
+    "name": "Roussos",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941189,
+     37.018717
+    ]
+   },
+   "properties": {
+    "name": "Try Me",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941216,
+     37.018704
+    ]
+   },
+   "properties": {
+    "name": "Flipper",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941243,
+     37.01869
+    ]
+   },
+   "properties": {
+    "name": "Palamida",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94127,
+     37.018676
+    ]
+   },
+   "properties": {
+    "name": "Koutsoumoura",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941296,
+     37.018663
+    ]
+   },
+   "properties": {
+    "name": "Tsipoura",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941323,
+     37.018649
+    ]
+   },
+   "properties": {
+    "name": "Siga-Siga",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94135,
+     37.018636
+    ]
+   },
+   "properties": {
+    "name": "Baklava Maniac",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941377,
+     37.018622
+    ]
+   },
+   "properties": {
+    "name": "Dimitra",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941404,
+     37.018609
+    ]
+   },
+   "properties": {
+    "name": "Trokrakhan",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941431,
+     37.018595
+    ]
+   },
+   "properties": {
+    "name": "Lena",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941457,
+     37.018581
+    ]
+   },
+   "properties": {
+    "name": "Under Wisteria Lane",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941484,
+     37.018568
+    ]
+   },
+   "properties": {
+    "name": "Blind Test",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941511,
+     37.018554
+    ]
+   },
+   "properties": {
+    "name": "Controlling Crew",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941538,
+     37.018541
+    ]
+   },
+   "properties": {
+    "name": "Coco Rose",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941565,
+     37.018527
+    ]
+   },
+   "properties": {
+    "name": "Kiss My... Axe",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941592,
+     37.018513
+    ]
+   },
+   "properties": {
+    "name": "Festival 2009",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941618,
+     37.0185
+    ]
+   },
+   "properties": {
+    "name": "Irène",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941645,
+     37.018486
+    ]
+   },
+   "properties": {
+    "name": "Agelos",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941672,
+     37.018473
+    ]
+   },
+   "properties": {
+    "name": "Easyland",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941699,
+     37.018459
+    ]
+   },
+   "properties": {
+    "name": "Bang-Bang",
+    "grade": "5a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941726,
+     37.018445
+    ]
+   },
+   "properties": {
+    "name": "For VIP",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946045,
+     37.01279
+    ]
+   },
+   "properties": {
+    "name": "Power of Goofiness",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946037,
+     37.01278
+    ]
+   },
+   "properties": {
+    "name": "Island Highway",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946029,
+     37.012769
+    ]
+   },
+   "properties": {
+    "name": "Island Highway Ext",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946021,
+     37.012758
+    ]
+   },
+   "properties": {
+    "name": "Troya",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946013,
+     37.012748
+    ]
+   },
+   "properties": {
+    "name": "Il Gigante e la Bambina",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946005,
+     37.012737
+    ]
+   },
+   "properties": {
+    "name": "Satyros",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945997,
+     37.012727
+    ]
+   },
+   "properties": {
+    "name": "Bubù Pensaci Tu",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945989,
+     37.012716
+    ]
+   },
+   "properties": {
+    "name": "Triton",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945981,
+     37.012705
+    ]
+   },
+   "properties": {
+    "name": "LA 19 CM",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945973,
+     37.012695
+    ]
+   },
+   "properties": {
+    "name": "Andromeda",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945965,
+     37.012684
+    ]
+   },
+   "properties": {
+    "name": "Orion",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945957,
+     37.012673
+    ]
+   },
+   "properties": {
+    "name": "Tagmania",
+    "grade": "8c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945949,
+     37.012663
+    ]
+   },
+   "properties": {
+    "name": "Ari Superdog",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945941,
+     37.012652
+    ]
+   },
+   "properties": {
+    "name": "Meltemi",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938917,
+     37.017097
+    ]
+   },
+   "properties": {
+    "name": "Get a Grip",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938872,
+     37.017129
+    ]
+   },
+   "properties": {
+    "name": "Tsarouhis",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938827,
+     37.017162
+    ]
+   },
+   "properties": {
+    "name": "Gyzis",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938781,
+     37.017192
+    ]
+   },
+   "properties": {
+    "name": "Gikas",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93872,
+     37.017195
+    ]
+   },
+   "properties": {
+    "name": "Pampachoum",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938659,
+     37.017198
+    ]
+   },
+   "properties": {
+    "name": "Pillar of the Sea",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938602,
+     37.017194
+    ]
+   },
+   "properties": {
+    "name": "Merci Brothers",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938566,
+     37.017155
+    ]
+   },
+   "properties": {
+    "name": "Shy Talk",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93853,
+     37.017116
+    ]
+   },
+   "properties": {
+    "name": "Männer(tor) Tour",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938495,
+     37.017077
+    ]
+   },
+   "properties": {
+    "name": "Mikros Pripigas",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938459,
+     37.017037
+    ]
+   },
+   "properties": {
+    "name": "Nadelkissen",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938423,
+     37.016998
+    ]
+   },
+   "properties": {
+    "name": "Ruheloser Pirat",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938387,
+     37.016959
+    ]
+   },
+   "properties": {
+    "name": "Gefährliche Brandung",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938367,
+     37.016914
+    ]
+   },
+   "properties": {
+    "name": "Piccolo Diavolo",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938348,
+     37.016867
+    ]
+   },
+   "properties": {
+    "name": "Hocla",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938329,
+     37.016821
+    ]
+   },
+   "properties": {
+    "name": "Gruselino",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938311,
+     37.016775
+    ]
+   },
+   "properties": {
+    "name": "Gunesli Kiz / Sunshine girl",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938292,
+     37.016729
+    ]
+   },
+   "properties": {
+    "name": "Scarabeus",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938273,
+     37.016683
+    ]
+   },
+   "properties": {
+    "name": "Damokles",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938254,
+     37.016637
+    ]
+   },
+   "properties": {
+    "name": "Ataolaa",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938236,
+     37.01659
+    ]
+   },
+   "properties": {
+    "name": "Rewithia",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938235,
+     37.016542
+    ]
+   },
+   "properties": {
+    "name": "Ghecko's Home",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938236,
+     37.016494
+    ]
+   },
+   "properties": {
+    "name": "Yahurti me Meli",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938236,
+     37.016445
+    ]
+   },
+   "properties": {
+    "name": "Psomi ki Elies",
+    "grade": "4c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938237,
+     37.016397
+    ]
+   },
+   "properties": {
+    "name": "Sisyphus",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938245,
+     37.016349
+    ]
+   },
+   "properties": {
+    "name": "Captain Adonis",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938272,
+     37.016306
+    ]
+   },
+   "properties": {
+    "name": "Kokkinidis",
+    "grade": "4c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938314,
+     37.016277
+    ]
+   },
+   "properties": {
+    "name": "A Tight Squeeze",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938372,
+     37.016264
+    ]
+   },
+   "properties": {
+    "name": "Mathilde",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938431,
+     37.01625
+    ]
+   },
+   "properties": {
+    "name": "Bricounet",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938489,
+     37.016237
+    ]
+   },
+   "properties": {
+    "name": "Yia ton Kyriako",
+    "grade": "3c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938549,
+     37.016238
+    ]
+   },
+   "properties": {
+    "name": "Ligo Akoma",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93861,
+     37.016242
+    ]
+   },
+   "properties": {
+    "name": "Bambola Blue",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.93867,
+     37.016246
+    ]
+   },
+   "properties": {
+    "name": "Krotdebiki",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946171,
+     37.013173
+    ]
+   },
+   "properties": {
+    "name": "Bonnie",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946166,
+     37.013158
+    ]
+   },
+   "properties": {
+    "name": "Clyde",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946161,
+     37.013143
+    ]
+   },
+   "properties": {
+    "name": "Atatahuuu…",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946156,
+     37.013128
+    ]
+   },
+   "properties": {
+    "name": "Mythos",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946152,
+     37.013112
+    ]
+   },
+   "properties": {
+    "name": "Early Bird",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946147,
+     37.013098
+    ]
+   },
+   "properties": {
+    "name": "Mon Père ce Blaireau",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946142,
+     37.013083
+    ]
+   },
+   "properties": {
+    "name": "Salade, Tomate, Oignon",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946137,
+     37.013067
+    ]
+   },
+   "properties": {
+    "name": "Le Vieil Homme et ta Mère",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946133,
+     37.013053
+    ]
+   },
+   "properties": {
+    "name": "Prometheus",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946128,
+     37.013038
+    ]
+   },
+   "properties": {
+    "name": "Hyma sto Kyma",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946123,
+     37.013022
+    ]
+   },
+   "properties": {
+    "name": "Arugliopoulus",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946118,
+     37.013007
+    ]
+   },
+   "properties": {
+    "name": "Kulturistika",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946114,
+     37.012992
+    ]
+   },
+   "properties": {
+    "name": "Ya Agori Mou",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946109,
+     37.012977
+    ]
+   },
+   "properties": {
+    "name": "Elies",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946104,
+     37.012962
+    ]
+   },
+   "properties": {
+    "name": "Feta",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946099,
+     37.012947
+    ]
+   },
+   "properties": {
+    "name": "Moon Bridge",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946095,
+     37.012932
+    ]
+   },
+   "properties": {
+    "name": "Bosmogy",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94609,
+     37.012917
+    ]
+   },
+   "properties": {
+    "name": "Island in the Sun",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946085,
+     37.012902
+    ]
+   },
+   "properties": {
+    "name": "Island in the Sun Ext",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946081,
+     37.012887
+    ]
+   },
+   "properties": {
+    "name": "Lucky Strike",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946076,
+     37.012872
+    ]
+   },
+   "properties": {
+    "name": "Las Gallinas que Entran por las que Salen",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946071,
+     37.012857
+    ]
+   },
+   "properties": {
+    "name": "Morfeas",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946066,
+     37.012842
+    ]
+   },
+   "properties": {
+    "name": "Morfeas Plus",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946061,
+     37.012827
+    ]
+   },
+   "properties": {
+    "name": "Los Kukos",
+    "grade": "8c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946057,
+     37.012812
+    ]
+   },
+   "properties": {
+    "name": "Pindaro",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94507,
+     37.012
+    ]
+   },
+   "properties": {
+    "name": "Eurycleia",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945055,
+     37.011992
+    ]
+   },
+   "properties": {
+    "name": "Lotophagos",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945041,
+     37.011984
+    ]
+   },
+   "properties": {
+    "name": "Lotophagos Ext",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945026,
+     37.011976
+    ]
+   },
+   "properties": {
+    "name": "Itaca",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945011,
+     37.011967
+    ]
+   },
+   "properties": {
+    "name": "Ciao Vecchio",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944997,
+     37.011959
+    ]
+   },
+   "properties": {
+    "name": "Saxana",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942298,
+     37.018067
+    ]
+   },
+   "properties": {
+    "name": "Heike",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942338,
+     37.018041
+    ]
+   },
+   "properties": {
+    "name": "Theo",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942378,
+     37.018015
+    ]
+   },
+   "properties": {
+    "name": "Detlev",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942418,
+     37.017989
+    ]
+   },
+   "properties": {
+    "name": "Brother",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942459,
+     37.017965
+    ]
+   },
+   "properties": {
+    "name": "Sister",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9425,
+     37.017941
+    ]
+   },
+   "properties": {
+    "name": "Family",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942542,
+     37.017917
+    ]
+   },
+   "properties": {
+    "name": "Dad",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942584,
+     37.017893
+    ]
+   },
+   "properties": {
+    "name": "Mum",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942625,
+     37.017869
+    ]
+   },
+   "properties": {
+    "name": "Birdy",
+    "grade": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942667,
+     37.017845
+    ]
+   },
+   "properties": {
+    "name": "Cat",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942708,
+     37.017821
+    ]
+   },
+   "properties": {
+    "name": "Mouse",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94275,
+     37.017797
+    ]
+   },
+   "properties": {
+    "name": "Dog",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942792,
+     37.017773
+    ]
+   },
+   "properties": {
+    "name": "Pig",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942833,
+     37.017749
+    ]
+   },
+   "properties": {
+    "name": "3 Colour",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945626,
+     37.012377
+    ]
+   },
+   "properties": {
+    "name": "Sirene",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945611,
+     37.012366
+    ]
+   },
+   "properties": {
+    "name": "Inti Raymi",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945595,
+     37.012354
+    ]
+   },
+   "properties": {
+    "name": "Sardonique",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94558,
+     37.012343
+    ]
+   },
+   "properties": {
+    "name": "Inti Watana",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945564,
+     37.012331
+    ]
+   },
+   "properties": {
+    "name": "Boom Boom",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945549,
+     37.012319
+    ]
+   },
+   "properties": {
+    "name": "Fourtouna",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945533,
+     37.012308
+    ]
+   },
+   "properties": {
+    "name": "Oldie Argos",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945518,
+     37.012296
+    ]
+   },
+   "properties": {
+    "name": "Tiresias",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945503,
+     37.012285
+    ]
+   },
+   "properties": {
+    "name": "Calibos",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945487,
+     37.012273
+    ]
+   },
+   "properties": {
+    "name": "Mon Amour",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945472,
+     37.012262
+    ]
+   },
+   "properties": {
+    "name": "Odisseo",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945456,
+     37.01225
+    ]
+   },
+   "properties": {
+    "name": "Nausicaa, Nausicaa",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946171,
+     37.013173
+    ]
+   },
+   "properties": {
+    "name": "Bonnie",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946166,
+     37.013158
+    ]
+   },
+   "properties": {
+    "name": "Clyde",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946161,
+     37.013143
+    ]
+   },
+   "properties": {
+    "name": "Atatahuuu…",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946156,
+     37.013128
+    ]
+   },
+   "properties": {
+    "name": "Mythos",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946152,
+     37.013112
+    ]
+   },
+   "properties": {
+    "name": "Early Bird",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946147,
+     37.013098
+    ]
+   },
+   "properties": {
+    "name": "Mon Père ce Blaireau",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946142,
+     37.013083
+    ]
+   },
+   "properties": {
+    "name": "Salade, Tomate, Oignon",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946137,
+     37.013067
+    ]
+   },
+   "properties": {
+    "name": "Le Vieil Homme et ta Mère",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946133,
+     37.013053
+    ]
+   },
+   "properties": {
+    "name": "Prometheus",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946128,
+     37.013038
+    ]
+   },
+   "properties": {
+    "name": "Hyma sto Kyma",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946123,
+     37.013022
+    ]
+   },
+   "properties": {
+    "name": "Arugliopoulus",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946118,
+     37.013007
+    ]
+   },
+   "properties": {
+    "name": "Kulturistika",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946114,
+     37.012992
+    ]
+   },
+   "properties": {
+    "name": "Ya Agori Mou",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946109,
+     37.012977
+    ]
+   },
+   "properties": {
+    "name": "Elies",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946104,
+     37.012962
+    ]
+   },
+   "properties": {
+    "name": "Feta",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946099,
+     37.012947
+    ]
+   },
+   "properties": {
+    "name": "Moon Bridge",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946095,
+     37.012932
+    ]
+   },
+   "properties": {
+    "name": "Bosmogy",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94609,
+     37.012917
+    ]
+   },
+   "properties": {
+    "name": "Island in the Sun",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946085,
+     37.012902
+    ]
+   },
+   "properties": {
+    "name": "Island in the Sun Ext",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946081,
+     37.012887
+    ]
+   },
+   "properties": {
+    "name": "Lucky Strike",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946076,
+     37.012872
+    ]
+   },
+   "properties": {
+    "name": "Las Gallinas que Entran por las que Salen",
+    "grade": "8a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946071,
+     37.012857
+    ]
+   },
+   "properties": {
+    "name": "Morfeas",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946066,
+     37.012842
+    ]
+   },
+   "properties": {
+    "name": "Morfeas Plus",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946061,
+     37.012827
+    ]
+   },
+   "properties": {
+    "name": "Los Kukos",
+    "grade": "8c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946057,
+     37.012812
+    ]
+   },
+   "properties": {
+    "name": "Pindaro",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945419,
+     37.012218
+    ]
+   },
+   "properties": {
+    "name": "Fouska",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945403,
+     37.012209
+    ]
+   },
+   "properties": {
+    "name": "Gaia",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945387,
+     37.0122
+    ]
+   },
+   "properties": {
+    "name": "Polifemo",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94537,
+     37.012192
+    ]
+   },
+   "properties": {
+    "name": "Alfredo, Alfredo",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945354,
+     37.012183
+    ]
+   },
+   "properties": {
+    "name": "Why Not?",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945338,
+     37.012174
+    ]
+   },
+   "properties": {
+    "name": "The Beast",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945322,
+     37.012165
+    ]
+   },
+   "properties": {
+    "name": "Imia",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945306,
+     37.012156
+    ]
+   },
+   "properties": {
+    "name": "Eumeo",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94529,
+     37.012147
+    ]
+   },
+   "properties": {
+    "name": "Midas",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945273,
+     37.012138
+    ]
+   },
+   "properties": {
+    "name": "Midas Ext",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945257,
+     37.012129
+    ]
+   },
+   "properties": {
+    "name": "Argo",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945241,
+     37.01212
+    ]
+   },
+   "properties": {
+    "name": "Argo Navis",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945225,
+     37.012111
+    ]
+   },
+   "properties": {
+    "name": "Telemaco",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945209,
+     37.012102
+    ]
+   },
+   "properties": {
+    "name": "Telemaco Ext",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945193,
+     37.012093
+    ]
+   },
+   "properties": {
+    "name": "Penelope",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945176,
+     37.012084
+    ]
+   },
+   "properties": {
+    "name": "Penelope Ext",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94516,
+     37.012075
+    ]
+   },
+   "properties": {
+    "name": "Penelope Ext (Right)",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945144,
+     37.012066
+    ]
+   },
+   "properties": {
+    "name": "Caribbean Wedding",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945128,
+     37.012057
+    ]
+   },
+   "properties": {
+    "name": "Lestrygon",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945112,
+     37.012048
+    ]
+   },
+   "properties": {
+    "name": "Haryvdi",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945879,
+     37.012558
+    ]
+   },
+   "properties": {
+    "name": "Scylla",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945864,
+     37.012545
+    ]
+   },
+   "properties": {
+    "name": "Paris, Texas",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945849,
+     37.012532
+    ]
+   },
+   "properties": {
+    "name": "Patroclos Reborn",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945833,
+     37.012519
+    ]
+   },
+   "properties": {
+    "name": "Daphne",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945818,
+     37.012506
+    ]
+   },
+   "properties": {
+    "name": "Tupac Amaru",
+    "grade": "9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945803,
+     37.012493
+    ]
+   },
+   "properties": {
+    "name": "Gora Guta Gutarak",
+    "grade": "8c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945787,
+     37.01248
+    ]
+   },
+   "properties": {
+    "name": "Los Revolutionarios",
+    "grade": "9a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945772,
+     37.012467
+    ]
+   },
+   "properties": {
+    "name": "Lucky Luca",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945757,
+     37.012454
+    ]
+   },
+   "properties": {
+    "name": "Lucky Luca Ext",
+    "grade": "8c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945741,
+     37.01244
+    ]
+   },
+   "properties": {
+    "name": "Marci Marc",
+    "grade": "7c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945726,
+     37.012427
+    ]
+   },
+   "properties": {
+    "name": "Nadir",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945711,
+     37.012414
+    ]
+   },
+   "properties": {
+    "name": "Amphora",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944796,
+     37.011835
+    ]
+   },
+   "properties": {
+    "name": "On the Verge",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944772,
+     37.011823
+    ]
+   },
+   "properties": {
+    "name": "Don't Cry Baby",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944748,
+     37.01181
+    ]
+   },
+   "properties": {
+    "name": "The Naughty Nun",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944724,
+     37.011797
+    ]
+   },
+   "properties": {
+    "name": "The Verger",
+    "grade": "3c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944701,
+     37.011784
+    ]
+   },
+   "properties": {
+    "name": "Second Coming",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944677,
+     37.011771
+    ]
+   },
+   "properties": {
+    "name": "Altar Boy",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944653,
+     37.011758
+    ]
+   },
+   "properties": {
+    "name": "The Pulpit",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94463,
+     37.011745
+    ]
+   },
+   "properties": {
+    "name": "The Mad Monk",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945096,
+     37.012039
+    ]
+   },
+   "properties": {
+    "name": "Mikrotera Kalamarakia",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945079,
+     37.01203
+    ]
+   },
+   "properties": {
+    "name": "Mikrotera Kalamarakia Ext",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945063,
+     37.012021
+    ]
+   },
+   "properties": {
+    "name": "Mermizeli",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945047,
+     37.012012
+    ]
+   },
+   "properties": {
+    "name": "Poly Retsina No Good",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944982,
+     37.011951
+    ]
+   },
+   "properties": {
+    "name": "Ulisse Coperto di Sale",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944967,
+     37.011943
+    ]
+   },
+   "properties": {
+    "name": "Calipso",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944953,
+     37.011935
+    ]
+   },
+   "properties": {
+    "name": "Alcinoo",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944938,
+     37.011927
+    ]
+   },
+   "properties": {
+    "name": "Dionysos",
+    "grade": "7a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944923,
+     37.011919
+    ]
+   },
+   "properties": {
+    "name": "Omiros",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944909,
+     37.011911
+    ]
+   },
+   "properties": {
+    "name": "My Name is Nobody",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944894,
+     37.011903
+    ]
+   },
+   "properties": {
+    "name": "Atena",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944879,
+     37.011894
+    ]
+   },
+   "properties": {
+    "name": "Athina",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944865,
+     37.011886
+    ]
+   },
+   "properties": {
+    "name": "Circe",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94485,
+     37.011878
+    ]
+   },
+   "properties": {
+    "name": "Femio",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944835,
+     37.01187
+    ]
+   },
+   "properties": {
+    "name": "Laertes",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944821,
+     37.011862
+    ]
+   },
+   "properties": {
+    "name": "Nessuno",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944606,
+     37.011732
+    ]
+   },
+   "properties": {
+    "name": "The Kinky Cleric",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.944582,
+     37.011719
+    ]
+   },
+   "properties": {
+    "name": "Eda Tonca",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946286,
+     37.014701
+    ]
+   },
+   "properties": {
+    "name": "Mowgli",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946297,
+     37.014684
+    ]
+   },
+   "properties": {
+    "name": "Testat",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946308,
+     37.014668
+    ]
+   },
+   "properties": {
+    "name": "Red Flower",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946319,
+     37.014652
+    ]
+   },
+   "properties": {
+    "name": "Geröllheimer",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94633,
+     37.014636
+    ]
+   },
+   "properties": {
+    "name": "Dancing Queen",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94634,
+     37.01462
+    ]
+   },
+   "properties": {
+    "name": "Drei Strolche",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946351,
+     37.014603
+    ]
+   },
+   "properties": {
+    "name": "Heureka",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946362,
+     37.014587
+    ]
+   },
+   "properties": {
+    "name": "Nature Simplicity",
+    "grade": "5c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946373,
+     37.014571
+    ]
+   },
+   "properties": {
+    "name": "Oraia Stithi L1",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946395,
+     37.014575
+    ]
+   },
+   "properties": {
+    "name": "Oraia Stithi L2",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946416,
+     37.01458
+    ]
+   },
+   "properties": {
+    "name": "Oraia Stithi L3",
+    "grade": "6a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946438,
+     37.014585
+    ]
+   },
+   "properties": {
+    "name": "Oraia Stithi L4",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946384,
+     37.014555
+    ]
+   },
+   "properties": {
+    "name": "Baloo",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946394,
+     37.014538
+    ]
+   },
+   "properties": {
+    "name": "The Couch",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946399,
+     37.01452
+    ]
+   },
+   "properties": {
+    "name": "Kaa",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946404,
+     37.014502
+    ]
+   },
+   "properties": {
+    "name": "Puumba",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94641,
+     37.014485
+    ]
+   },
+   "properties": {
+    "name": "Climbing Wizard",
+    "grade": "4a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946415,
+     37.014467
+    ]
+   },
+   "properties": {
+    "name": "Euphorbia Acanthothanos",
+    "grade": "5b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94642,
+     37.014449
+    ]
+   },
+   "properties": {
+    "name": "Laudakia Stellio Stellio",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946425,
+     37.014431
+    ]
+   },
+   "properties": {
+    "name": "Falco Tinnunculus",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94643,
+     37.014413
+    ]
+   },
+   "properties": {
+    "name": "Askisi",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946435,
+     37.014395
+    ]
+   },
+   "properties": {
+    "name": "Genista",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94644,
+     37.014377
+    ]
+   },
+   "properties": {
+    "name": "Mantis Religiosa",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946445,
+     37.014359
+    ]
+   },
+   "properties": {
+    "name": "Liane",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946451,
+     37.014341
+    ]
+   },
+   "properties": {
+    "name": "Teacher L1",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946472,
+     37.014346
+    ]
+   },
+   "properties": {
+    "name": "Teacher L2",
+    "grade": "6a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946456,
+     37.014323
+    ]
+   },
+   "properties": {
+    "name": "Kalymnos 2000 L1",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946477,
+     37.014328
+    ]
+   },
+   "properties": {
+    "name": "Kalymnos 2000 L2",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946499,
+     37.014333
+    ]
+   },
+   "properties": {
+    "name": "Kalymnos 2000 L3",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946521,
+     37.014337
+    ]
+   },
+   "properties": {
+    "name": "Kalymnos 2000 L4",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946543,
+     37.014342
+    ]
+   },
+   "properties": {
+    "name": "Kalymnos 2000 L5",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946461,
+     37.014305
+    ]
+   },
+   "properties": {
+    "name": "Platon L1",
+    "grade": "4b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946482,
+     37.01431
+    ]
+   },
+   "properties": {
+    "name": "Platon L2",
+    "grade": "5a"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946504,
+     37.014315
+    ]
+   },
+   "properties": {
+    "name": "Platon L3",
+    "grade": "5b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946526,
+     37.014319
+    ]
+   },
+   "properties": {
+    "name": "Platon L4",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.946548,
+     37.014324
+    ]
+   },
+   "properties": {
+    "name": "Platon L5",
+    "grade": "4c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955983,
+     37.015226
+    ]
+   },
+   "properties": {
+    "name": "7à l'Envers",
+    "grade": "8b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956029,
+     37.015196
+    ]
+   },
+   "properties": {
+    "name": "Begraveningsplatz",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956075,
+     37.015165
+    ]
+   },
+   "properties": {
+    "name": "Finally It's Not 7a",
+    "grade": "8b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956122,
+     37.015135
+    ]
+   },
+   "properties": {
+    "name": "Agrimi",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956168,
+     37.015104
+    ]
+   },
+   "properties": {
+    "name": "A Route With a View",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956215,
+     37.015073
+    ]
+   },
+   "properties": {
+    "name": "L'Enfer du Menage",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956261,
+     37.015043
+    ]
+   },
+   "properties": {
+    "name": "Fred",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956308,
+     37.015012
+    ]
+   },
+   "properties": {
+    "name": "Nikolas",
+    "grade": "5c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956354,
+     37.014982
+    ]
+   },
+   "properties": {
+    "name": "Nikolas Ext",
+    "grade": "7a+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9564,
+     37.014951
+    ]
+   },
+   "properties": {
+    "name": "Fotini",
+    "grade": "6b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956447,
+     37.014921
+    ]
+   },
+   "properties": {
+    "name": "Honey Ball",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956493,
+     37.01489
+    ]
+   },
+   "properties": {
+    "name": "Toni",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.95654,
+     37.01486
+    ]
+   },
+   "properties": {
+    "name": "Anne",
+    "grade": "6b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956586,
+     37.014829
+    ]
+   },
+   "properties": {
+    "name": "Sabina",
+    "grade": "6c+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956633,
+     37.014799
+    ]
+   },
+   "properties": {
+    "name": "Vlasis House",
+    "grade": "6c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956679,
+     37.014768
+    ]
+   },
+   "properties": {
+    "name": "K Tsi K",
+    "grade": "7b+"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956725,
+     37.014738
+    ]
+   },
+   "properties": {
+    "name": "Vertigo",
+    "grade": "7c"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956772,
+     37.014707
+    ]
+   },
+   "properties": {
+    "name": "The Young Gods",
+    "grade": "7b"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.956818,
+     37.014677
+    ]
+   },
+   "properties": {
+    "name": "El Capitan-ios",
+    "grade": "7c"
+   }
+  }
+ ]
+}
