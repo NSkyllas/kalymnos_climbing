@@ -1,0 +1,40 @@
+gb_id,name,role,lat,lon,printed_as,scan,notes
+A01,Kefala,parking,37.043679,26.920641,"37.043679, 26.920641",app_A01_kefala_approach.jpeg,park at a large gate if it is closed
+A02,Sophie,parking,37.047559,26.934601,"37.047559, 26.934601",app_A02_sophie_approach.jpeg,
+A03,Vasilissa,parking,37.046177,26.939253,"37.046177, 26.939253",app_A03_vasilissa_approach.jpeg,junction to Kalamies / Pirate Beach
+A04,Ilias Pillar,parking,37.042513,26.972497,"37.042513, 26.972497",app_A04_ilias_pillar_approach.jpeg,"Taverna Ilias parking, Palionisos"
+A05,Gary's,parking,37.042513,26.972497,"37.042513, 26.972497",app_A05_gary_s_approach.jpeg,"Taverna Ilias parking, Palionisos"
+A06,Exo Syki,approach_start,37.041222,26.971190,"37.041222, 26.971190",app_A06_exo_syki_approach.jpeg,"Taverna Kalidonis, Palionisos"
+A07,Kardama,boat_departure,37.041222,26.971190,"37.041222, 26.971190",app_A07_kardama_approach.jpeg,sea access only: ask for a boat at Taverna Kalidonis (or from Vathy)
+A08,Elephant Slide,parking,37.043448,26.952927,"37.043448, 26.952927",app_A08_elephant_slide_approach.jpeg,parking by the chapel on the Palionisos road
+A09,Red Wine Wall,parking,37.013666,26.974002,"37.013666, 26.974002",app_A09_red_wine_wall_approach.jpeg,
+A10,Stan Lee,parking,37.015227,26.975491,"37.015227, 26.975491",app_A10_stan_lee_approach.jpeg,
+A11,Kryptos,parking,37.013144,26.979585,"37.013144, 26.979585",app_A11_kryptos_approach.jpeg,
+A12,Haute Gorge,parking,37.013144,26.979585,"37.013144, 26.979585",app_A12_haute_gorge_approach.jpeg,
+A13,Jägerwand,parking,37.013144,26.979585,"37.013144, 26.979585",app_A13_jagerwand_approach.jpeg,
+A14,Swan Song,waypoint,37.004810,26.994215,"37.004810, 26.994215",app_A14_swan_song_approach.jpeg,"col on the Arginonta-Vathy road, where you turn off; not the parking"
+A14,Swan Song,parking,37.003672,26.994442,"37.003672, 26.994442",app_A14_swan_song_approach.jpeg,dirt road towards the Pezonda parking
+A15,Highlands,parking,37.014958,26.960937,"37.014958, 26.960937",app_A15_highlands_approach.jpeg,as for sector Local Freezer
+A16,Springtime,parking,37.015938,26.957570,"37.015938, 26.957570",app_A16_springtime_approach.jpeg,
+A17,Apollo,approach_start,37.018208,26.942040,"37.018208, 26.942040",app_A17_apollo_approach.jpeg,'Apollo' sign by the road
+A18,Peter,parking,37.016216,26.942148,"37.016216, 26.942148",app_A18_peter_approach.jpeg,
+A19,Little Italy,parking,37.016216,26.942148,"37.016216, 26.942148",app_A19_little_italy_approach.jpeg,
+A20,Pyramid,parking,36.985664,26.938151,"36.985664, 26.938151",app_A20_pyramid_approach.jpeg,
+A21,Hump Piste,parking,36.985664,26.938151,"36.985664, 26.938151",app_A21_hump_piste_approach.jpeg,
+A22,Austrians,approach_start,36.968861,26.934604,"36.968861, 26.934604",app_A22_austrians_approach.jpeg,start at Kantouni Beach
+A23,Pythari,parking,36.933156,26.945607,"36.933156, 26.945607",app_A23_pythari_approach.jpeg,approach from Pothia / Vothyni
+A23,Pythari,parking_alt,36.955577,26.943662,"36.955577, 26.943662",app_A23_pythari_approach.jpeg,alternative approach from Argos village
+A24,Vlychadia,parking,36.931983,26.964552,"36.931983, 26.964552",app_A24_vlychadia_approach.jpeg,
+A25,Psili Riza,parking,36.978695,26.947488,"36.978695, 26.947488",app_A25_psili_riza_approach.jpeg,St Panteleimon monastery above Panormos
+A26,Prophet Elias,parking,36.973820,26.962073,"36.973820, 26.962073",app_A26_prophet_elias_approach.jpeg,start of a rough dirt road near Hora castle; drive on if the vehicle allows
+A27,Saint George,parking,36.941797,26.978078,"36.941797, 26.978078",app_A27_saint_george_approach.jpeg,
+A29,Je T'Aime,parking,36.997302,26.984322,"36.997302, 26.984322",app_A29_je_t_aime_approach.jpeg,
+A30,Julian,parking,36.998420,26.992513,"36.998420, 26.992513",app_A30_julian_approach.jpeg,
+A31,Rockland,parking,36.997195,26.993550,"36.997195, 26.993550",app_A31_rockland_approach.jpeg,
+A32,Magic Roundabout,none,,,,app_A32_magic_roundabout_approach.jpeg,Telendos: no coordinate in the app (approach via sector Pescatore)
+A33,Princess Canyon,none,,,,app_A33_princess_canyon_approach.jpeg,Telendos: no coordinate in the app (boat drop-off below Crystal Cave)
+A34,Crescendo,none,,,,app_A34_crescendo_approach.jpeg,Telendos: no coordinate in the app
+A35,Inspiration,none,,,,app_A35_inspiration_approach.jpeg,Telendos: no coordinate in the app (from Telendos village)
+A36,Titan Towers,none,,,,app_A36_titan_towers_approach.jpeg,Telendos: no coordinate in the app (from Telendos village)
+A37,Snow White,none,,,,app_A37_snow_white_approach.jpeg,Telendos: no coordinate in the app (from Telendos village)
+A38,Pserimos,none,,,,app_A38_pserimos_approach.jpeg,Pserimos: no coordinate in the app (boat from Pothia)

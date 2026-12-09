@@ -21,7 +21,10 @@ The ranks live in `SOURCE_RANK` in `scripts/common.py`; `scripts/build_layers.py
   and `sources_all` record where each value came from.
 - **Paths**, per crag: all paths from the best-ranked source that has any. A guidebook
   approach replaces every OSM path to that crag.
-- **Parking**: all sources together, but a point within 40 m of a better-ranked point is dropped.
+- **Parking**: all sources together, but a point within 40 m of a better-ranked point is dropped
+  (`PARKING_DEDUP_M`, guidebook first), and a point is kept only if it serves a crag: listed in the
+  source's own `serves` (the guidebook) or the start of a draft path (`draft_path_to`). Other OSM car
+  parks stay in `data/interim/osm/parking.geojson` and are not part of the inventory.
 
 ## Adding a source
 

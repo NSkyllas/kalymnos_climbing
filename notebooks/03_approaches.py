@@ -51,8 +51,9 @@ def _(mo, sources):
 
     - **Start point:** the guidebook's GPS point for that crag
       (<span style="color:{_g['colour']}">● magenta</span>) when we have it,
-      otherwise the nearest OpenStreetMap parking spot
-      (<span style="color:{_o['colour']}">● blue</span>).
+      otherwise the nearest parking spot along the network: a guidebook spot that serves
+      another crag, or an OpenStreetMap car park (<span style="color:{_o['colour']}">● blue</span>)
+      more than 40 m from every guidebook spot (closer than that, the guidebook point wins).
     - **Route:** the shortest walk along OSM roads and trails (roads count 3× so trails are
       preferred). **Line colour = where the start point comes from**; the line itself always
       follows OSM.

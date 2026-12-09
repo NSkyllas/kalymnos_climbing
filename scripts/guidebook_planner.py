@@ -131,38 +131,83 @@ def crosswalk(crags):
     return rows
 
 
-def build_parking(crags, merge_m: float = 10.0):
-    """Crag-page 'GPS' points -> parking points (they sit on roads, 0.4-1.6 km from the crags).
+# Roles in app_access_raw.csv that become parking / approach-start points. `waypoint` (a
+# turn-off on the way) and `none` (the app prints no coordinate) stay in the raw file only.
+APP_KIND = {
+    "parking": "parking (app)",
+    "parking_alt": "alternative parking (app)",
+    "approach_start": "approach start (app)",
+    "boat_departure": "boat departure (app)",
+}
 
-    Points within `merge_m` of each other become one parking spot serving several crags
-    (e.g. 05 The Beach and 06 Secret Garden print the same coordinates).
+
+def build_parking(crags, merge_m: float = 10.0):
+    """Guidebook coordinates -> parking / approach-start points.
+
+    Two as-printed inputs, both rank 1 (guidebook_2025):
+      gps_raw.csv         the `GPS` line on each book crag page (crags 01-61)
+      app_access_raw.csv  coordinates in the app's Approach text (app-only crags A01-A38)
+    Points within `merge_m` of each other become one spot serving several crags, across both
+    inputs (e.g. 02 Kastri in the book and A02 Sophie in the app print the same point).
     """
     from math import cos, radians, hypot
 
     names = {c["gb_id"]: c["name"] for c in crags}
+    rows = [dict(r, kind="approach start (crag page GPS)", printed_in="book")
+            for r in csv.DictReader(open(GB / "gps_raw.csv", encoding="utf-8"))]
+    rows += [dict(r, kind=APP_KIND[r["role"]], printed_in="app")
+             for r in csv.DictReader(open(GB / "app_access_raw.csv", encoding="utf-8"))
+             if r["role"] in APP_KIND]
     spots = []
-    for r in csv.DictReader(open(GB / "gps_raw.csv", encoding="utf-8")):
+    for r in rows:
         lat, lon = float(r["lat"]), float(r["lon"])
         for s in spots:
             dx = (lon - s["lon"]) * 111320 * cos(radians(lat))
             dy = (lat - s["lat"]) * 110540
             if hypot(dx, dy) <= merge_m:
-                s["serves"].append(r["gb_id"])
                 break
         else:
-            spots.append({"lat": lat, "lon": lon, "serves": [r["gb_id"]]})
-    feats = []
+            s = {"lat": lat, "lon": lon, "rows": []}
+            spots.append(s)
+        s["rows"].append(r)
+
+    def uniq(xs):
+        return list(dict.fromkeys(x for x in xs if x))
+
+    # Hand-made links (data/reference/guidebook_parking_inferred.csv): a crag with no printed
+    # coordinate joins the spot of another crag. Kept apart in `serves_inferred`, never as printed.
+    for r in csv.DictReader(open(REFERENCE / "guidebook_parking_inferred.csv", encoding="utf-8")):
+        s = next(s for s in spots if any(x["gb_id"] == r["same_start_as"] for x in s["rows"]))
+        s["rows"].append(dict(gb_id=r["gb_id"], kind=f"inferred: same start as {r['same_start_as']}",
+                              printed_in="", notes="", inferred=True))
+
+    feats, ids = [], set()
     for s in spots:
+        serves = uniq(r["gb_id"] for r in s["rows"])
+        notes = uniq(r["notes"] for r in s["rows"] if not r["notes"].startswith("identical to"))
+        printed = uniq(r["gb_id"] for r in s["rows"] if not r.get("inferred"))
+        inferred = [g for g in serves if g not in printed]
+        pid = "gb_p" + "_".join(printed)  # id from printed crags only, so it stays stable
+        if all(r.get("role") == "parking_alt" for r in s["rows"]):
+            pid += "_alt"  # e.g. A23 Pythari: second, alternative approach
+        assert pid not in ids, f"duplicate parking_id {pid}"
+        ids.add(pid)
         feats.append({
             "type": "Feature",
             "geometry": {"type": "Point", "coordinates": [s["lon"], s["lat"]]},
             "properties": {
-                "parking_id": "gb_p" + "_".join(s["serves"]),
-                "name": " / ".join(names[g] for g in s["serves"]),
-                "serves": ";".join(s["serves"]),
-                "kind": "approach start (crag page GPS)",
+                "parking_id": pid,
+                "name": " / ".join(names[g] for g in serves),
+                "serves": ";".join(serves),
+                "serves_inferred": ";".join(inferred),
+                "kind": "; ".join(uniq(r["kind"] for r in s["rows"])),
+                "printed_in": "; ".join(uniq(r["printed_in"] for r in s["rows"])),
+                "geom_method": "coordinate transcribed as printed (not surveyed)",
                 "source": "guidebook_2025",
                 "date_mapped": "2026-12-09",
+                "notes": "; ".join(notes + ([f"{', '.join(inferred)}: no coordinate printed; linked here by "
+                                             "inference (data/reference/guidebook_parking_inferred.csv)"]
+                                            if inferred else [])),
             },
         })
     write_fc(GB / "parking.geojson", feats)
@@ -184,12 +229,18 @@ def main():
     pages = [int(c["gb_page"]) for c in crags if c["gb_page"]]
     assert pages == sorted(pages), "book page numbers should increase with crag number"
     assert all(c["walk_min_low"] is not None or c["boat"] for c in crags)
+    parking = build_parking(crags)
+    for c in crags:  # which guidebook parking spot(s) serve each crag; empty = none printed / transcribed yet
+        c["parking_ids"] = ";".join(f["properties"]["parking_id"] for f in parking
+                                    if c["gb_id"] in f["properties"]["serves"].split(";"))
+        c["parking_inferred"] = any(c["gb_id"] in f["properties"]["serves_inferred"].split(";") for f in parking)
     write(GB / "crags.csv", crags)
     xw = crosswalk(crags)
     write(GB / "crosswalk.csv", xw)
-    parking = build_parking(crags)
-    print(f"guidebook parking: {len(parking)} spots serving "
-          f"{sum(len(f['properties']['serves'].split(';')) for f in parking)} crags")
+    served = {g for f in parking for g in f["properties"]["serves"].split(";")}
+    print(f"guidebook parking: {len(parking)} spots serving {len(served)}/{len(crags)} crags")
+    print("guidebook crags WITHOUT parking: "
+          f"{[c['gb_id'] + ' ' + c['name'] + (' (boat)' if c['boat'] else '') for c in crags if not c['parking_ids']]}")
     for src in ("boltbeta", "osm"):
         rs = [r for r in xw if r["source"] == src]
         um = [r["source_name"] for r in rs if r["level"] == "unmatched"]

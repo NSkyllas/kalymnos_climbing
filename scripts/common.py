@@ -34,7 +34,7 @@ SOURCES = {
         rank=1, kind="data", colour="#ff006e", label="Guidebook 2025 (Aris Theodoropoulos)",
         provides="Crag names, sector layout, parking, approaches, walking times: source of truth",
         licence="© A. Theodoropoulos / Climb Kalymnos; publication only with written permission",
-        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed; parking GPS for crags 01-20 (2026-12-09)"),
+        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed; parking GPS for book crags 01-61 except 32 + app parking for A01-A31 except A28 (2026-12-09)"),
     "field_gps": dict(
         rank=2, kind="data", colour="#fb5607", label="Own GPS tracks",
         provides="Walked approach tracks and parking waypoints",
@@ -78,6 +78,10 @@ assert all(SOURCES[k]["rank"] == r for k, r in SOURCE_RANK.items())
 
 # UTM 35N: metric CRS for buffering / distances on Kalymnos (~27 E).
 METRIC_EPSG = 32635
+
+# A parking point within this distance of a better-ranked one is the same spot: the
+# better-ranked point is kept (guidebook first). Used by approach_paths and build_layers.
+PARKING_DEDUP_M = 40
 
 
 def norm(name: str) -> str:

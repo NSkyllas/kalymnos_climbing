@@ -6,7 +6,10 @@ is a key of SOURCE_RANK (guidebook_2025 = 1 wins over everything; osm = 5 is las
   crags    per crag_id: geometry from the best-ranked source that has one; each
            attribute from the best-ranked source where it is non-empty.
   paths    per crag: all paths from the best-ranked source that has any for that crag.
-  parking  all sources, but a point within 40 m of a better-ranked point is dropped.
+  parking  all sources, but a point within PARKING_DEDUP_M (40 m) of a better-ranked point is
+           dropped, and only points that serve a crag are kept: `serves` (crags the source
+           itself links, e.g. the guidebook) or `draft_path_to` (crags whose draft approach
+           path starts there). OSM car parks with neither stay in data/interim/osm/ only.
 
 Out: data/geo/{crags,parking,paths}.geojson, data/geo/coverage.csv (one row per sector,
 Bolt Beta list + any extra crag found), and copies in notebooks/public/ for the notebooks
@@ -22,10 +25,10 @@ from shapely.geometry import shape
 
 import json
 
-from common import GEO, INTERIM, LAYERS, PUBLIC, REFERENCE, SOURCE_RANK, SOURCES, METRIC_EPSG, read_fc, slug, write_fc
+from common import (GEO, INTERIM, LAYERS, PARKING_DEDUP_M, PUBLIC, REFERENCE, SOURCE_RANK, SOURCES,
+                    METRIC_EPSG, read_fc, slug, write_fc)
 
 FWD = Transformer.from_crs(4326, METRIC_EPSG, always_xy=True).transform
-PARKING_DEDUP_M = 40
 
 
 def load(layer):
@@ -69,14 +72,22 @@ def merge_paths():
     return [f for _, fs in sorted(best.values(), key=lambda x: x[0]) for f in fs]
 
 
-def merge_parking():
+def merge_parking(paths):
+    starts = {}
+    for p in paths:
+        starts.setdefault(p["properties"]["from_parking"], []).append(p["properties"]["to_crag"])
     kept, kept_m = [], []
     for rank, src, f in load("parking"):
         x, y = FWD(*f["geometry"]["coordinates"])
         if any((x - a) ** 2 + (y - b) ** 2 < PARKING_DEDUP_M**2 for a, b in kept_m):
             continue
-        kept.append(f)
-        kept_m.append((x, y))
+        kept_m.append((x, y))  # still blocks worse-ranked duplicates even if not kept below
+        p = f["properties"]
+        p["draft_path_to"] = ";".join(sorted(starts.get(p["parking_id"], [])))
+        if p.get("serves") or p["draft_path_to"]:
+            kept.append(f)
+    missing = set(starts) - {f["properties"]["parking_id"] for f in kept}
+    assert not missing, f"paths start from parking that is not in the merged layer: {missing}"
     return kept
 
 
@@ -120,7 +131,8 @@ def publish():
 
 
 def main():
-    crags, parking, paths = merge_crags(), merge_parking(), merge_paths()
+    crags, paths = merge_crags(), merge_paths()
+    parking = merge_parking(paths)
     write_fc(GEO / "crags.geojson", crags)
     write_fc(GEO / "parking.geojson", parking)
     write_fc(GEO / "paths.geojson", paths)

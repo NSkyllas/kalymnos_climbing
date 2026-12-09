@@ -6,8 +6,11 @@ In:  OSM network (latest data/raw/osm/osm_kalymnos_*.json), data/interim/osm/cra
 Out: data/interim/osm/paths.geojson  (geometry follows the OSM network, so source = "osm")
 
 Start point for each crag, best first (`start_method`):
-  guidebook_parking    the guidebook's GPS point for that crag (its `serves` list)
-  nearest_osm_parking  otherwise the OSM parking spot closest along the network
+  guidebook_parking    the guidebook's point for that crag (its `serves` list)
+  nearest_parking      otherwise the parking spot closest along the network, chosen among the
+                       guidebook spots and the OSM car parks more than PARKING_DEDUP_M from any
+                       guidebook spot (an OSM car park next to a guidebook spot is the same
+                       place, and the guidebook point wins). `parking_source` says which.
 Route: shortest walk on OSM roads + trails, roads cost 3x so trails are preferred.
 
 Every path records what it rests on, so nothing looks more certain than it is:
@@ -27,7 +30,7 @@ from shapely import STRtree
 from shapely.geometry import LineString, Point, mapping, shape
 from shapely.ops import nearest_points
 
-from common import INTERIM, RAW, SOURCE_RANK, read_fc, round_coords, write_fc
+from common import INTERIM, PARKING_DEDUP_M, RAW, SOURCE_RANK, read_fc, round_coords, write_fc
 from osm_extract import ROAD_COST, build_graph, to_ll, to_m
 
 TODAY = dt.date.today().isoformat()
@@ -38,14 +41,21 @@ SPEED_OK_KMH = (1.5, 5.0)  # plausible average approach speed on Kalymnos terrai
 
 
 def load_parking():
-    """-> list of (rank, source, parking_id, metric point, serves set)."""
+    """-> list of (rank, source, parking_id, metric point, serves set), best rank first.
+
+    Same de-duplication as build_layers.merge_parking: a point within PARKING_DEDUP_M of a
+    better-ranked one is dropped, so every path starts from a point of the final layer.
+    """
     out = []
     for src, rank in SOURCE_RANK.items():
         for f in read_fc(INTERIM / src / "parking.geojson")["features"]:
             p = f["properties"]
+            pt = to_m(shape(f["geometry"]))
+            if any(pt.distance(q[3]) < PARKING_DEDUP_M for q in out if q[0] < rank):
+                continue
             serves = set(filter(None, str(p.get("serves", "")).split(";")))
-            out.append((rank, src, p["parking_id"], to_m(shape(f["geometry"])), serves))
-    return sorted(out, key=lambda x: x[0])
+            out.append((rank, src, p["parking_id"], pt, serves))
+    return out
 
 
 def main():
@@ -68,9 +78,12 @@ def main():
     pk_node = {pid: snap(pt) for _, _, pid, pt, _ in parking}
     pk_info = {pid: (src, pt) for _, src, pid, pt, _ in parking}
 
-    # fallback: nearest OSM parking along the network
-    osm_src = {pk_node[pid]: pid for _, src, pid, _, _ in parking if src == "osm" and pk_node[pid] is not None}
-    _, osm_paths = nx.multi_source_dijkstra(G, set(osm_src), weight="cost", cutoff=MAX_APPROACH_M * ROAD_COST)
+    # fallback: nearest parking spot (guidebook or remaining OSM) along the network
+    any_src = {}
+    for _, _, pid, _, _ in parking:  # best rank first: a guidebook spot keeps a shared node
+        if pk_node[pid] is not None:
+            any_src.setdefault(pk_node[pid], pid)
+    _, near_paths = nx.multi_source_dijkstra(G, set(any_src), weight="cost", cutoff=MAX_APPROACH_M * ROAD_COST)
 
     feats, summary = [], {}
     for cid, cg in crag_m.items():
@@ -87,9 +100,9 @@ def main():
                 except nx.NetworkXNoPath:
                     route = None
         else:
-            method = "nearest_osm_parking"
-            route = osm_paths.get(end) if end is not None else None
-            pid = osm_src[route[0]] if route else None
+            method = "nearest_parking"
+            route = near_paths.get(end) if end is not None else None
+            pid = any_src[route[0]] if route else None
         if not route:
             summary[cid] = f"no route ({method})"
             continue
@@ -122,8 +135,8 @@ def main():
                 implied = round(ls.length / 1000 / (mid / 60), 1)
                 if not SPEED_OK_KMH[0] <= implied <= SPEED_OK_KMH[1]:
                     checks.append(f"length vs book time: {implied} km/h")
-        if method == "nearest_osm_parking":
-            checks.append("start = nearest OSM parking, not from guidebook")
+        if method == "nearest_parking":
+            checks.append(f"start = nearest {p_src} parking; the guidebook gives none for this crag")
 
         summary[cid] = "ok" if not checks else "check"
         feats.append({
@@ -143,7 +156,7 @@ def main():
     write_fc(INTERIM / "osm/paths.geojson", feats)
     by = lambda m: sum(1 for f in feats if f["properties"]["start_method"] == m)
     print(f"paths: {len(feats)} ({by('guidebook_parking')} from guidebook parking, "
-          f"{by('nearest_osm_parking')} from nearest OSM parking); "
+          f"{by('nearest_parking')} from the nearest parking spot); "
           f"without flags: {sum(1 for f in feats if not f['properties']['check'])}; "
           f"no route: {sum(1 for v in summary.values() if v.startswith('no route'))}")
 

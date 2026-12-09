@@ -15,9 +15,13 @@
     "parking_id": "gb_p01",
     "name": "Styx",
     "serves": "01",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -30,12 +34,16 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p02",
-    "name": "Kastri",
-    "serves": "02",
-    "kind": "approach start (crag page GPS)",
+    "parking_id": "gb_p02_A02",
+    "name": "Kastri / Sophie",
+    "serves": "02;A02",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -51,9 +59,13 @@
     "parking_id": "gb_p03",
     "name": "Palace",
     "serves": "03",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -69,9 +81,13 @@
     "parking_id": "gb_p04",
     "name": "Sikati Cave",
     "serves": "04",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -87,9 +103,13 @@
     "parking_id": "gb_p05_06",
     "name": "The Beach / Secret Garden",
     "serves": "05;06",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -102,12 +122,16 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p07",
-    "name": "Palionisos",
-    "serves": "07",
-    "kind": "approach start (crag page GPS)",
+    "parking_id": "gb_p07_A04_A05",
+    "name": "Palionisos / Ilias Pillar / Gary's",
+    "serves": "07;A04;A05",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": "93 m from nearest OSM road; on a trail; Taverna Ilias parking, Palionisos"
    }
   },
   {
@@ -120,12 +144,16 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p08_09",
-    "name": "Heroes / Prophitis Andreas",
-    "serves": "08;09",
-    "kind": "approach start (crag page GPS)",
+    "parking_id": "gb_p08_09_A08",
+    "name": "Heroes / Prophitis Andreas / Elephant Slide",
+    "serves": "08;09;A08",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": "only 5 decimals printed; 4 m from 09; parking by the chapel on the Palionisos road"
    }
   },
   {
@@ -141,9 +169,13 @@
     "parking_id": "gb_p10_11",
     "name": "Skalia / Ghost Kitchen",
     "serves": "10;11",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -159,9 +191,13 @@
     "parking_id": "gb_p12",
     "name": "Cave",
     "serves": "12",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -177,9 +213,13 @@
     "parking_id": "gb_p13",
     "name": "Galatianí",
     "serves": "13",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -195,9 +235,13 @@
     "parking_id": "gb_p14",
     "name": "Noúfaro",
     "serves": "14",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -213,9 +257,13 @@
     "parking_id": "gb_p15_16",
     "name": "Belgian Chocolates / Arhi",
     "serves": "15;16",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -231,9 +279,13 @@
     "parking_id": "gb_p17",
     "name": "Sea Breeze",
     "serves": "17",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -249,9 +301,13 @@
     "parking_id": "gb_p18",
     "name": "Star Wall",
     "serves": "18",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -267,9 +323,13 @@
     "parking_id": "gb_p19",
     "name": "Arginonta",
     "serves": "19",
+    "serves_inferred": "",
     "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   },
   {
@@ -282,12 +342,786 @@
     ]
    },
    "properties": {
-    "parking_id": "gb_p20",
-    "name": "Arginonta Skyline",
-    "serves": "20",
-    "kind": "approach start (crag page GPS)",
+    "parking_id": "gb_p20_A11_A12_A13",
+    "name": "Arginonta Skyline / Kryptos / Haute Gorge / Jägerwand",
+    "serves": "20;A11;A12;A13",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
-    "date_mapped": "2026-12-09"
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.971809,
+     37.01377
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p21",
+    "name": "Arginonta Valley",
+    "serves": "21",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.955627,
+     37.01673
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p22",
+    "name": "Summertime",
+    "serves": "22",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.941313,
+     37.016287
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p23_24",
+    "name": "Dolphin Bay / Kasteli",
+    "serves": "23;24",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.942148,
+     37.016216
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p25_A18_A19",
+    "name": "North Cape / Peter / Little Italy",
+    "serves": "25;A18;A19",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943004,
+     37.011474
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p26_27_28_29",
+    "name": "School / Odyssey / Olympic Wall / Iliada",
+    "serves": "26;27;28;29",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.940815,
+     37.004151
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p30_31_33_34_35_36",
+    "name": "Jurassic Park / Spartacus / Afternoon / Grande Grotta / Panorama / Ivory Tower",
+    "serves": "30;31;33;34;35;36",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939005,
+     36.999981
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p37_38",
+    "name": "Kalydna / Poets",
+    "serves": "37;38",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.934002,
+     36.992986
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p39_40",
+    "name": "Gerakios / Trois Îlots",
+    "serves": "39;40",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.938151,
+     36.985664
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p41_A20_A21",
+    "name": "Symplegades / Pyramid / Hump Piste",
+    "serves": "41;A20;A21",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); parking (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.934604,
+     36.968861
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p42_43_A22",
+    "name": "Monastery / Saint Photis / Austrians",
+    "serves": "42;43;A22",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS); approach start (app)",
+    "printed_in": "book; app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "start at Kantouni Beach"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.962318,
+     36.965513
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p44",
+    "name": "Dodoni",
+    "serves": "44",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.979866,
+     36.956606
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p45",
+    "name": "Aghios Mamas",
+    "serves": "45",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0267,
+     36.974754
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p46",
+    "name": "Vathy",
+    "serves": "46",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.991046,
+     36.981285
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p47",
+    "name": "E.T.",
+    "serves": "47",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.961595,
+     36.997773
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p48_49",
+    "name": "Griffig / Milianos",
+    "serves": "48;49",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.995894,
+     37.003703
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p50",
+    "name": "Pezonda",
+    "serves": "50",
+    "serves_inferred": "",
+    "kind": "approach start (crag page GPS)",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "32 m from nearest OSM way (a path)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.931268,
+     36.990969
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p51_52_53_54_55_56_57_58_59_60_61",
+    "name": "Three Caves / Telendos North Face / Saint Constantine / Miltiadis / Eros / Irox / Glaros / Pescatore / Lambda / Crystal Cave / Telendos South Face / Magic Roundabout / Princess Canyon / Crescendo / Inspiration / Titan Towers / Snow White",
+    "serves": "51;52;53;54;55;56;57;58;59;60;61;A32;A33;A34;A35;A36;A37",
+    "serves_inferred": "A32;A33;A34;A35;A36;A37",
+    "kind": "approach start (crag page GPS); inferred: same start as 51",
+    "printed_in": "book",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "same point printed for all Telendos crags 51-61; it lies on Kalymnos at Myrties, 70 m from the Myrties-Panormos road: probably the boat to Telendos (inferred, not checked on site); A32, A33, A34, A35, A36, A37: no coordinate printed; linked here by inference (data/reference/guidebook_parking_inferred.csv)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.920641,
+     37.043679
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA01",
+    "name": "Kefala",
+    "serves": "A01",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "park at a large gate if it is closed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.939253,
+     37.046177
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA03",
+    "name": "Vasilissa",
+    "serves": "A03",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "junction to Kalamies / Pirate Beach"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.97119,
+     37.041222
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA06_A07",
+    "name": "Exo Syki / Kardama",
+    "serves": "A06;A07",
+    "serves_inferred": "",
+    "kind": "approach start (app); boat departure (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "Taverna Kalidonis, Palionisos; sea access only: ask for a boat at Taverna Kalidonis (or from Vathy)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.974002,
+     37.013666
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA09",
+    "name": "Red Wine Wall",
+    "serves": "A09",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.975491,
+     37.015227
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA10",
+    "name": "Stan Lee",
+    "serves": "A10",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.994442,
+     37.003672
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA14",
+    "name": "Swan Song",
+    "serves": "A14",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "dirt road towards the Pezonda parking"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.960937,
+     37.014958
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA15",
+    "name": "Highlands",
+    "serves": "A15",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "as for sector Local Freezer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.95757,
+     37.015938
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA16",
+    "name": "Springtime",
+    "serves": "A16",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.94204,
+     37.018208
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA17",
+    "name": "Apollo",
+    "serves": "A17",
+    "serves_inferred": "",
+    "kind": "approach start (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "'Apollo' sign by the road"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.945607,
+     36.933156
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA23",
+    "name": "Pythari",
+    "serves": "A23",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "approach from Pothia / Vothyni"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.943662,
+     36.955577
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA23_alt",
+    "name": "Pythari",
+    "serves": "A23",
+    "serves_inferred": "",
+    "kind": "alternative parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "alternative approach from Argos village"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.964552,
+     36.931983
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA24",
+    "name": "Vlychadia",
+    "serves": "A24",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.947488,
+     36.978695
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA25",
+    "name": "Psili Riza",
+    "serves": "A25",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "St Panteleimon monastery above Panormos"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.962073,
+     36.97382
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA26",
+    "name": "Prophet Elias",
+    "serves": "A26",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "start of a rough dirt road near Hora castle; drive on if the vehicle allows"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.978078,
+     36.941797
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA27",
+    "name": "Saint George",
+    "serves": "A27",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.984322,
+     36.997302
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA29",
+    "name": "Je T'Aime",
+    "serves": "A29",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.992513,
+     36.99842
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA30",
+    "name": "Julian",
+    "serves": "A30",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.99355,
+     36.997195
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA31",
+    "name": "Rockland",
+    "serves": "A31",
+    "serves_inferred": "",
+    "kind": "parking (app)",
+    "printed_in": "app",
+    "geom_method": "coordinate transcribed as printed (not surveyed)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": ""
    }
   }
  ]

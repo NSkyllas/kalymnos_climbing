@@ -40,8 +40,12 @@ def _(io, json, mo, pd):
     parking = load_geojson("parking.geojson")
     paths = load_geojson("paths.geojson")
     route_nodes = load_geojson("osm/route_nodes.geojson")
+    # OSM car parks that serve no crag: not in the final layer, shown dimmed for reference only
+    _kept = {f["properties"]["parking_id"] for f in parking["features"]}
+    other_parking = {"type": "FeatureCollection", "features": [
+        f for f in load_geojson("osm/parking.geojson")["features"] if f["properties"]["parking_id"] not in _kept]}
     coverage = pd.read_csv(io.StringIO(_read("coverage.csv")))
-    return coverage, crags, parking, paths, route_nodes, sources
+    return coverage, crags, other_parking, parking, paths, route_nodes, sources
 
 
 @app.cell
@@ -139,7 +143,7 @@ def _(crags, mo):
 
 
 @app.cell
-def _(crags, focus, folium, mo, parking, paths, route_nodes, source_counts, sources):
+def _(crags, focus, folium, mo, other_parking, parking, paths, route_nodes, source_counts, sources):
     def _col(key):
         return sources.get(key, {}).get("colour", "#999999")
 
@@ -208,8 +212,20 @@ def _(crags, focus, folium, mo, parking, paths, route_nodes, source_counts, sour
             {"type": "FeatureCollection", "features": _feats},
             name=f"<span style='color:{_c}'>●</span> Parking · {_label(_src)}",
             marker=folium.CircleMarker(radius=6, color="white", weight=2, fill=True, fill_color=_c, fill_opacity=1),
-            tooltip=folium.GeoJsonTooltip(["parking_id", "name", "source"], aliases=["Parking", "Name", "Source"]),
+            tooltip=folium.GeoJsonTooltip(
+                ["parking_id", "name", "kind", "serves", "serves_inferred", "draft_path_to", "source", "geom_method", "notes"],
+                aliases=["Parking", "Crags (guidebook)", "Kind", "Serves (guidebook ids)", "Of which inferred", "Draft paths to",
+                         "Source", "Location", "Notes"],
+            ),
         ).add_to(m)
+
+    folium.GeoJson(
+        other_parking,
+        name="<span style='color:#999'>○</span> Other car parks · OSM, serve no crag (not in the inventory)",
+        show=False,
+        marker=folium.CircleMarker(radius=4, color="#999999", weight=1.5, fill=True, fill_color="#ffffff", fill_opacity=0.5),
+        tooltip=folium.GeoJsonTooltip(["parking_id", "source"], aliases=["OSM car park", "Source"]),
+    ).add_to(m)
 
     _c = _col("osm")
     folium.GeoJson(
@@ -249,8 +265,10 @@ def _(mo):
     **How the OSM draft was made.** Crag shapes are approximate. When OSM only has a line
     along the cliff foot or the route start points, the crag is a 12 m buffer around them.
     Paths are the shortest walk on OSM trails and roads (roads counted 3× longer), starting
-    from the guidebook's parking point where we have it, otherwise from the nearest OSM parking
-    spot (see step 3). Telendos crags should start from the boat jetty, not from parking.
+    from the guidebook's parking point for that crag, otherwise from the nearest parking spot along
+    the network (see step 3). Parking dots are only spots that serve a crag (all from the
+    guidebook so far); other OSM car parks are a separate grey layer, off by default.
+    Telendos crags should start from the boat jetty, not from parking.
 
     ## Sector checklist
     One row per Bolt Beta sector, plus crags that Bolt Beta doesn't list.

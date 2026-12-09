@@ -19,3 +19,43 @@ gb_id,name,lat,lon,printed_as,scan,notes
 18,Star Wall,37.015760,26.970426,"37.015760, 26.970426",crag_18_star_wall_gps.jpeg,
 19,Arginonta,37.014301,26.972157,"37.014301, 26.972157",crag_19_arginonta_gps.jpeg,
 20,Arginonta Skyline,37.013144,26.979585,"37.013144, 26.979585",crag_20_arginonta_skyline_gps.jpeg,
+21,Arginonta Valley,37.013770,26.971809,"37.013770, 26.971809",crag_21_arginonta_valley_gps.jpeg,
+22,Summertime,37.016730,26.955627,"37.016730, 26.955627",crag_22_summertime_gps.jpeg,
+23,Dolphin Bay,37.016287,26.941313,"37.016287, 26.941313",crag_23_dolphin_bay_gps.jpeg,
+24,Kasteli,37.016287,26.941313,"37.016287, 26.941313",crag_24_kasteli_gps.jpeg,identical to 23 as printed
+25,North Cape,37.016216,26.942148,"37.016216, 26.942148",crag_25_north_cape_gps.jpeg,
+26,School,37.011474,26.943004,"37.011474, 26.943004",crag_26_school_gps.jpeg,
+27,Odyssey,37.011474,26.943004,"37.011474, 26.943004",crag_27_odyssey_gps.jpeg,identical to 26 as printed
+28,Olympic Wall,37.011474,26.943004,"37.011474, 26.943004",crag_28_olympic_wall_gps.jpeg,identical to 26 as printed
+29,Iliada,37.011474,26.943004,"37.011474, 26.943004",crag_29_iliada_gps.jpeg,identical to 26 as printed
+30,Jurassic Park,37.004151,26.940815,"37.004151, 26.940815",crag_30_jurassic_park_gps.jpeg,
+31,Spartacus,37.004151,26.940815,"37.004151, 26.940815",crag_31_spartacus_gps.jpeg,identical to 30 as printed
+33,Afternoon,37.004151,26.940815,"37.004151, 26.940815",crag_33_afternoon_gps.jpeg,identical to 30 as printed
+34,Grande Grotta,37.004151,26.940815,"37.004151, 26.940815",crag_34_grande_grotta_gps.jpeg,identical to 30 as printed
+35,Panorama,37.004151,26.940815,"37.004151, 26.940815",crag_35_panorama_gps.jpeg,identical to 30 as printed
+36,Ivory Tower,37.004151,26.940815,"37.004151, 26.940815",crag_36_ivory_tower_gps.jpeg,identical to 30 as printed
+37,Kalydna,36.999981,26.939005,"36.999981, 26.939005",crag_37_kalydna_gps.jpeg,
+38,Poets,36.999981,26.939005,"36.999981, 26.939005",crag_38_poets_gps.jpeg,identical to 37 as printed
+39,Gerakios,36.992986,26.934002,"36.992986, 26.934002",crag_39_gerakios_gps.jpeg,
+40,Trois Îlots,36.992986,26.934002,"36.992986, 26.934002",crag_40_trois_ilots_gps.jpeg,identical to 39 as printed
+41,Symplegades,36.985664,26.938151,"36.985664, 26.938151",crag_41_symplegades_gps.jpeg,
+42,Monastery,36.968861,26.934604,"36.968861, 26.934604",crag_42_monastery_gps.jpeg,
+43,Saint Photis,36.968861,26.934604,"36.968861, 26.934604",crag_43_saint_photis_gps.jpeg,identical to 42 as printed
+44,Dodoni,36.965513,26.962318,"36.965513, 26.962318",crag_44_dodoni_gps.jpeg,
+45,Aghios Mamas,36.956606,26.979866,"36.956606, 26.979866",crag_45_aghios_mamas_gps.jpeg,
+46,Vathy,36.974754,27.026700,"36.974754, 27.026700",crag_46_vathy_gps.jpeg,
+47,E.T.,36.981285,26.991046,"36.981285, 26.991046",crag_47_e_t_gps.jpeg,
+48,Griffig,36.997773,26.961595,"36.997773, 26.961595",crag_48_griffig_gps.jpeg,
+49,Milianos,36.997773,26.961595,"36.997773, 26.961595",crag_49_milianos_gps.jpeg,identical to 48 as printed
+50,Pezonda,37.003703,26.995894,"37.003703, 26.995894",crag_50_pezonda_gps.jpeg,32 m from nearest OSM way (a path)
+51,Three Caves,36.990969,26.931268,"36.990969, 26.931268",crag_51_three_caves_gps.jpeg,"same point printed for all Telendos crags 51-61; it lies on Kalymnos at Myrties, 70 m from the Myrties-Panormos road: probably the boat to Telendos (inferred, not checked on site)"
+52,Telendos North Face,36.990969,26.931268,"36.990969, 26.931268",crag_52_telendos_north_face_gps.jpeg,identical to 51 as printed
+53,Saint Constantine,36.990969,26.931268,"36.990969, 26.931268",crag_53_saint_constantine_gps.jpeg,identical to 51 as printed
+54,Miltiadis,36.990969,26.931268,"36.990969, 26.931268",crag_54_miltiadis_gps.jpeg,identical to 51 as printed
+55,Eros,36.990969,26.931268,"36.990969, 26.931268",crag_55_eros_gps.jpeg,identical to 51 as printed
+56,Irox,36.990969,26.931268,"36.990969, 26.931268",crag_56_irox_gps.jpeg,identical to 51 as printed
+57,Glaros,36.990969,26.931268,"36.990969, 26.931268",crag_57_glaros_gps.jpeg,identical to 51 as printed
+58,Pescatore,36.990969,26.931268,"36.990969, 26.931268",crag_58_pescatore_gps.jpeg,identical to 51 as printed
+59,Lambda,36.990969,26.931268,"36.990969, 26.931268",crag_59_lambda_gps.jpeg,identical to 51 as printed
+60,Crystal Cave,36.990969,26.931268,"36.990969, 26.931268",crag_60_crystal_cave_gps.jpeg,identical to 51 as printed
+61,Telendos South Face,36.990969,26.931268,"36.990969, 26.931268",crag_61_telendos_south_face_gps.jpeg,identical to 51 as printed
