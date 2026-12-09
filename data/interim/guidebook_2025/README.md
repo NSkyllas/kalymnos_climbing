@@ -22,7 +22,9 @@
   coordinate can be linked to another crag's spot by hand in
   `data/reference/guidebook_parking_inferred.csv` (Telendos app crags A32-A37 → the Myrties point of
   51-61); they are listed in `serves_inferred` and `crags.csv` has `parking_inferred = True`.
-  Still without parking: 32 Spartan Wall, A28 Cross, A38 Pserimos.
+  A row with `lat`/`lon` instead adds a point located from another source: A38 Pserimos → the
+  Pothia ferry terminal (OSM node 3131766303, also the Kalymnos end of the OSM Kalymnos-Pserimos
+  ferry route); `geom_method` says so. Still without parking: 32 Spartan Wall, A28 Cross.
 
 Both transcriptions were read by eye from the photos (`data/raw/guidebook_2025/scans/`, indexed in
 `data/reference/guidebook_2025_scans.csv` with the original WhatsApp file names) and cross-checked

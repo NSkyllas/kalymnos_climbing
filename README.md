@@ -28,7 +28,7 @@ docs/
   schema.md     # attribute fields for each layer
   sources.md    # source ranking (guidebook first) and merge rules
 scripts/        # pipeline steps
-notebooks/      # one marimo notebook per step (interactive map), exported to site/
+notebooks/      # map.py: the one marimo notebook (map + checklist), exported to site/
 ```
 
 ## Decisions (2026-12-09)
@@ -41,24 +41,26 @@ notebooks/      # one marimo notebook per step (interactive map), exported to si
 - **Geometry sources**, in priority order: the guidebook (2025), then our own GPS
   tracks, then satellite tracing, with OpenStreetMap as the automatic first draft. OSM-derived data
   is ODbL, so the map must credit OSM and any data we share back stays ODbL.
-- **Sharing:** every step gets a marimo notebook with an interactive map, exported as a
-  static in-browser site (`scripts/export_site.sh`).
+- **Sharing:** one marimo notebook, `notebooks/map.py`, with a single map (parking, paths, crags,
+  touched cadastre parcels) and a per-crag checklist, exported as a static in-browser page
+  (`scripts/export_site.sh`).
 
 ## Source of truth
 
 Aris' **Kalymnos Climbing Guidebook (revised 2025)** always has priority over every other
 source. See `docs/sources.md` for the full ranking and how the merge applies it.
 
-## Pipeline: every step has an interactive map notebook
+## Pipeline
 
-| Step | Script | Notebook (marimo) |
+| Step | Script | Output |
 |---|---|---|
-| 0. download OSM | `scripts/fetch_osm.py` | n/a |
-| 1. OSM → draft layers | `scripts/osm_extract.py` → `data/interim/osm/` | `notebooks/01_osm_draft.py` |
-| 2. guidebook Crag Planner → table + name links | `scripts/guidebook_planner.py` → `data/interim/guidebook_2025/{crags,crosswalk}.csv` | `notebooks/02_guidebook_crags.py` |
-| 3. draft approach paths (guidebook parking first) | `scripts/approach_paths.py` → `data/interim/osm/paths.geojson` | `notebooks/03_approaches.py` |
-| 4. cadastre parcels under crags/paths/parking | `scripts/ktimatologio_parcels.py` → `data/interim/ktimatologio/` | `notebooks/04_land_parcels.py` |
-| merge all sources by priority | `scripts/build_layers.py` → `data/geo/` + `notebooks/public/` | (used by all notebooks) |
+| 0. download OSM | `scripts/fetch_osm.py` | `data/raw/osm/` |
+| 1. OSM → draft layers | `scripts/osm_extract.py` | `data/interim/osm/` |
+| 2. guidebook planner + parking (book GPS, app coordinates, inferred links) | `scripts/guidebook_planner.py` | `data/interim/guidebook_2025/{crags,crosswalk}.csv`, `parking.geojson` |
+| 3. draft approach paths (guidebook parking first) | `scripts/approach_paths.py` | `data/interim/osm/paths.geojson` |
+| merge all sources by priority | `scripts/build_layers.py` | `data/geo/` + `notebooks/public/` |
+| 4. cadastre parcels under crags/paths/parking | `scripts/ktimatologio_parcels.py` | `data/interim/ktimatologio/` |
+| review | `notebooks/map.py` (one map + checklist) | `site/` via `scripts/export_site.sh` |
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
@@ -68,7 +70,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
 .venv/bin/python scripts/approach_paths.py
 .venv/bin/python scripts/build_layers.py
 .venv/bin/python scripts/ktimatologio_parcels.py   # step 4; run after build_layers   # needs data/raw/ktimatologio/ (not in git)
-.venv/bin/marimo edit notebooks/01_osm_draft.py   # explore / edit locally
+.venv/bin/marimo edit notebooks/map.py            # explore / edit locally
 scripts/export_site.sh                            # static site in site/, runs in the browser
 python -m http.server --directory site            # preview, then host site/ anywhere static
 ```
@@ -93,8 +95,9 @@ folder can go on GitHub Pages or the Rebolt website to share with Aris and Dimit
   Parking coordinates in the access text were transcribed to
   `data/interim/guidebook_2025/app_access_raw.csv` (31 points for A01–A31; the Telendos and Pserimos app
   crags are reached by boat and give none). The app text itself is not copied.
-- Guidebook parking total (book + app, identical points merged): 51 spots serving 96 of 99 crags
-  (6 Telendos app crags linked to the Myrties point by inference, labelled as such).
+- Guidebook parking total (book + app, identical points merged): 52 spots serving 97 of 99 crags.
+  Inferred, and labelled as such: the 6 Telendos app crags share the Myrties point; A38 Pserimos
+  starts at the Pothia ferry terminal (located from OSM). Missing: 32 Spartan Wall, A28 Cross.
   Every point lies within 32 m of an OSM road or path.
 - **Hellenic Cadastre (Ktimatologio):** South Aegean parcel shapefile, extract 2026-12-04, kept as the
   original zip in `data/raw/ktimatologio/` (git-ignored) and read in place. Used as background

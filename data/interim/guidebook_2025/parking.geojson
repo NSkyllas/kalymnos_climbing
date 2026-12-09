@@ -725,7 +725,7 @@
     "geom_method": "coordinate transcribed as printed (not surveyed)",
     "source": "guidebook_2025",
     "date_mapped": "2026-12-09",
-    "notes": "same point printed for all Telendos crags 51-61; it lies on Kalymnos at Myrties, 70 m from the Myrties-Panormos road: probably the boat to Telendos (inferred, not checked on site); A32, A33, A34, A35, A36, A37: no coordinate printed; linked here by inference (data/reference/guidebook_parking_inferred.csv)"
+    "notes": "same point printed for all Telendos crags 51-61; it lies on Kalymnos at Myrties, 70 m from the Myrties-Panormos road: probably the boat to Telendos (inferred, not checked on site); Telendos app crag, no coordinate in the app; book prints Myrties (36.990969, 26.931268) for every Telendos crag 51-61; Telendos app crag, no coordinate in the app (boat drop-off below Crystal Cave); book prints Myrties for every Telendos crag 51-61; Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61; A32, A33, A34, A35, A36, A37: no coordinate printed; linked here by inference (data/reference/guidebook_parking_inferred.csv)"
    }
   },
   {
@@ -1122,6 +1122,28 @@
     "source": "guidebook_2025",
     "date_mapped": "2026-12-09",
     "notes": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.987258,
+     36.948716
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_pA38_inferred",
+    "name": "Pserimos",
+    "serves": "A38",
+    "serves_inferred": "A38",
+    "kind": "inferred: boat departure",
+    "printed_in": "",
+    "geom_method": "inferred location, not printed in the guidebook: OSM node 3131766303 (amenity=ferry_terminal, Pothia); also the Kalymnos end of OSM ferry route way 938382632 'Kálymnos - Psérimos' (data/raw/osm/pothia_harbour_20261209.json, pserimos_ferry_route_20261209.json)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "notes": "app: Pserimos is reached by boat from Pothia, no coordinate printed; exact departure quay of the excursion boats not verified; A38: no coordinate printed; linked here by inference (data/reference/guidebook_parking_inferred.csv)"
    }
   }
  ]

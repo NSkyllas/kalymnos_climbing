@@ -17,8 +17,10 @@ eooa.gr)**, a member federation of the Hellenic Olympic Committee
    when (`date_mapped`). Approximate or inferred geometry must be labelled as such, never shown as surveyed.
 3. Keep the audit trail: raw (`data/raw/`, git-ignored) → as-printed transcriptions
    (`data/interim/<source>/*_raw.csv`) → parsed/derived files. Never edit derived files by hand.
-4. Every pipeline step gets a marimo notebook with a map (`notebooks/NN_*.py`), exportable as a
-   static site (`scripts/export_site.sh`), for review by Aris, Dimitris and the club.
+4. One marimo notebook, `notebooks/map.py` (decided 2026-12-09): a single map with parking, paths,
+   crags and only the cadastre parcels they touch, plus a per-crag checklist. Keep it clear and
+   simple for non-technical readers. Exported as a static site (`scripts/export_site.sh`) for review
+   by Aris, Dimitris and the club.
 5. Guidebook scans and description text are copyrighted: never commit or publish them.
 6. Don't use the guidebook's overview-map photo for locations. Crag pages print a `GPS` point
    = parking / approach start.

@@ -1,7 +1,8 @@
-gb_id,name,same_start_as,reason,decided
-A32,Magic Roundabout,51,"Telendos app crag, no coordinate in the app; book prints Myrties (36.990969, 26.931268) for every Telendos crag 51-61",user 2026-12-09
-A33,Princess Canyon,51,"Telendos app crag, no coordinate in the app (boat drop-off below Crystal Cave); book prints Myrties for every Telendos crag 51-61",user 2026-12-09
-A34,Crescendo,51,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
-A35,Inspiration,51,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
-A36,Titan Towers,51,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
-A37,Snow White,51,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+gb_id,name,same_start_as,lat,lon,point_source,reason,decided
+A32,Magic Roundabout,51,,,,"Telendos app crag, no coordinate in the app; book prints Myrties (36.990969, 26.931268) for every Telendos crag 51-61",user 2026-12-09
+A33,Princess Canyon,51,,,,"Telendos app crag, no coordinate in the app (boat drop-off below Crystal Cave); book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+A34,Crescendo,51,,,,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+A35,Inspiration,51,,,,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+A36,Titan Towers,51,,,,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+A37,Snow White,51,,,,"Telendos app crag, no coordinate in the app; book prints Myrties for every Telendos crag 51-61",user 2026-12-09
+A38,Pserimos,,36.948716,26.987258,"OSM node 3131766303 (amenity=ferry_terminal, Pothia); also the Kalymnos end of OSM ferry route way 938382632 'Kálymnos - Psérimos' (data/raw/osm/pothia_harbour_20261209.json, pserimos_ferry_route_20261209.json)","app: Pserimos is reached by boat from Pothia, no coordinate printed; exact departure quay of the excursion boats not verified",user 2026-12-09

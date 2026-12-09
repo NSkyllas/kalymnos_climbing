@@ -26,7 +26,7 @@ SOURCE_RANK = {
     "osm": 5,              # OpenStreetMap (ODbL), automatic draft
 }
 
-# Everything shown on the maps, with one fixed colour per source (used in every notebook
+# Everything shown on the maps, with one fixed colour per source (used in the notebook
 # via notebooks/public/data/sources.json). `kind`: data that becomes features, a
 # names-only reference, or a basemap.
 SOURCES = {

@@ -174,12 +174,19 @@ def build_parking(crags, merge_m: float = 10.0):
     def uniq(xs):
         return list(dict.fromkeys(x for x in xs if x))
 
-    # Hand-made links (data/reference/guidebook_parking_inferred.csv): a crag with no printed
-    # coordinate joins the spot of another crag. Kept apart in `serves_inferred`, never as printed.
+    # Hand-made links (data/reference/guidebook_parking_inferred.csv) for crags with no printed
+    # coordinate: either join the spot of another crag (`same_start_as`), or a point located from
+    # another source (`lat`/`lon` + `point_source`, e.g. the Pothia ferry terminal for Pserimos).
+    # Kept apart in `serves_inferred`, never as printed.
     for r in csv.DictReader(open(REFERENCE / "guidebook_parking_inferred.csv", encoding="utf-8")):
-        s = next(s for s in spots if any(x["gb_id"] == r["same_start_as"] for x in s["rows"]))
-        s["rows"].append(dict(gb_id=r["gb_id"], kind=f"inferred: same start as {r['same_start_as']}",
-                              printed_in="", notes="", inferred=True))
+        if r["same_start_as"]:
+            s = next(s for s in spots if any(x["gb_id"] == r["same_start_as"] for x in s["rows"]))
+            kind = f"inferred: same start as {r['same_start_as']}"
+        else:
+            s = {"lat": float(r["lat"]), "lon": float(r["lon"]), "rows": [], "located_by": r["point_source"]}
+            spots.append(s)
+            kind = "inferred: boat departure"
+        s["rows"].append(dict(gb_id=r["gb_id"], kind=kind, printed_in="", notes=r["reason"], inferred=True))
 
     feats, ids = [], set()
     for s in spots:
@@ -187,7 +194,8 @@ def build_parking(crags, merge_m: float = 10.0):
         notes = uniq(r["notes"] for r in s["rows"] if not r["notes"].startswith("identical to"))
         printed = uniq(r["gb_id"] for r in s["rows"] if not r.get("inferred"))
         inferred = [g for g in serves if g not in printed]
-        pid = "gb_p" + "_".join(printed)  # id from printed crags only, so it stays stable
+        # id from printed crags only, so it stays stable; a wholly inferred spot says so
+        pid = "gb_p" + "_".join(printed) if printed else "gb_p" + "_".join(serves) + "_inferred"
         if all(r.get("role") == "parking_alt" for r in s["rows"]):
             pid += "_alt"  # e.g. A23 Pythari: second, alternative approach
         assert pid not in ids, f"duplicate parking_id {pid}"
@@ -202,12 +210,13 @@ def build_parking(crags, merge_m: float = 10.0):
                 "serves_inferred": ";".join(inferred),
                 "kind": "; ".join(uniq(r["kind"] for r in s["rows"])),
                 "printed_in": "; ".join(uniq(r["printed_in"] for r in s["rows"])),
-                "geom_method": "coordinate transcribed as printed (not surveyed)",
+                "geom_method": (f"inferred location, not printed in the guidebook: {s['located_by']}"
+                                if s.get("located_by") else "coordinate transcribed as printed (not surveyed)"),
                 "source": "guidebook_2025",
                 "date_mapped": "2026-12-09",
-                "notes": "; ".join(notes + ([f"{', '.join(inferred)}: no coordinate printed; linked here by "
-                                             "inference (data/reference/guidebook_parking_inferred.csv)"]
-                                            if inferred else [])),
+                "notes": "; ".join(uniq(notes + ([f"{', '.join(inferred)}: no coordinate printed; linked here by "
+                                                  "inference (data/reference/guidebook_parking_inferred.csv)"]
+                                                 if inferred else []))),
             },
         })
     write_fc(GB / "parking.geojson", feats)

@@ -97,4 +97,4 @@ A34,crescendo,Crescendo,Telendos,False,,,,Boat and 60-minute walk plus fixed rop
 A35,inspiration,Inspiration,Telendos,False,,,,60-minute walk,60,60,False,,2,1,3,7,13,S,Until 13:00,13:00,,False,False,"Spring, Autumn","3,4,5,9,10,11",1,guidebook_2025,gb_p51_52_53_54_55_56_57_58_59_60_61,True
 A36,titan_towers,Titan Towers,Telendos,False,,,,45-minute walk,45,45,False,,1,2,2,1,6,S,Until 10:00,10:00,,False,False,"Spring, Autumn","3,4,5,9,10,11",1,guidebook_2025,gb_p51_52_53_54_55_56_57_58_59_60_61,True
 A37,snow_white,Snow White,Telendos,False,,,,12-minute walk,12,12,False,,6,6,4,1,17,SE,After 16:00,,16:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025,gb_p51_52_53_54_55_56_57_58_59_60_61,True
-A38,pserimos,Pserimos,Pserimos,False,,,,15 to 20-minute walk from Pserimos port,15,20,False,,9,2,0,0,11,NW,Until 14:00,14:00,,False,False,April to October,"4,5,6,7,8,9,10",1,guidebook_2025,,False
+A38,pserimos,Pserimos,Pserimos,False,,,,15 to 20-minute walk from Pserimos port,15,20,False,,9,2,0,0,11,NW,Until 14:00,14:00,,False,False,April to October,"4,5,6,7,8,9,10",1,guidebook_2025,gb_pA38_inferred,True
