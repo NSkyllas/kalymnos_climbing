@@ -1,0 +1,13 @@
+alias,gb_name,level,sub_sector,confidence,evidence
+Gerakios Main,Gerakios,crag,,sure,Bolt Beta's main sector of guidebook crag 39
+Vathy Fjord,Vathy,crag,,sure,guidebook 46 Vathy is the fjord
+South Face - Multi-Pitches,Telendos South Face,sub_sector,Multi-pitches,sure,index: 61 Telendos South Face (Multi-pitches)
+Ourania,Symplegades,sub_sector,Ourania Cave,sure,index: 41 Symplegades (Mystery, Ourania Cave); OSM 27 m from Mystery
+Magoulias Wall,Summertime,sub_sector,Magoulias,sure,index: 22 Summertime (… Magoulias …)
+Palionisos Bay,Palionisos,sub_sector,,likely,planner 07: three separate crags above Palionisos Beach
+Palionisos Red Wall,Palionisos,sub_sector,,likely,planner 07: three separate crags above Palionisos Beach
+Paradise Beach,Palionisos,sub_sector,,likely,planner A05: 'left of sector Paradise Beach (Palionisos)'
+South Face,Telendos South Face,crag,,likely,OSM feature on the south side of Telendos
+Milianos Cave,Milianos,sub_sector,,likely,OSM 37 m from Milianos
+Main Buttress,E.T.,sub_sector,,likely,OSM overlaps E.T.
+Apache,Sea Breeze,sub_sector,Apache Gorge,likely,index: 17 Sea Breeze (… Apache Gorge)

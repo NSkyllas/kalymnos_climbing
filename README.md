@@ -50,12 +50,14 @@ source. See `docs/sources.md` for the full ranking and how the merge applies it.
 |---|---|---|
 | 0. download OSM | `scripts/fetch_osm.py` | n/a |
 | 1. OSM → draft layers | `scripts/osm_extract.py` → `data/interim/osm/` | `notebooks/01_osm_draft.py` |
+| 2. guidebook Crag Planner → table + name links | `scripts/guidebook_planner.py` → `data/interim/guidebook_2025/{crags,crosswalk}.csv` | `notebooks/02_guidebook_crags.py` |
 | merge all sources by priority | `scripts/build_layers.py` → `data/geo/` + `notebooks/public/` | (used by all notebooks) |
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # once
 .venv/bin/python scripts/fetch_osm.py        # optional: refresh OSM
 .venv/bin/python scripts/osm_extract.py
+.venv/bin/python scripts/guidebook_planner.py
 .venv/bin/python scripts/build_layers.py
 .venv/bin/marimo edit notebooks/01_osm_draft.py   # explore / edit locally
 scripts/export_site.sh                            # static site in site/, runs in the browser
@@ -71,7 +73,10 @@ folder can go on GitHub Pages or the Rebolt website to share with Aris and Dimit
   (retrieved 2026-12-09) → `data/reference/sectors_boltbeta.csv`. Bolt Beta has no
   coordinates, so every geometry has to come from elsewhere.
 - **OpenStreetMap** (2026-12-09): 57/123 sectors have a crag shape, 45 have a path. Draft only.
-- **Guidebook 2025:** not yet received (`data/interim/guidebook_2025/`).
+- **Guidebook 2025:** printed copy only. Crag index + Crag Planner (pp. 4–15) were hand-transcribed
+  to `data/interim/guidebook_2025/planner_raw.csv` (99 crags, no descriptions). Photos of the pages
+  are in `data/raw/guidebook_2025/scans/` (git-ignored, never published). The overview map photo
+  is deliberately **not** used for locations; parking coordinates will come from our own survey.
 
 ## Conventions
 

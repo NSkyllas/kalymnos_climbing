@@ -26,6 +26,46 @@ SOURCE_RANK = {
     "osm": 5,              # OpenStreetMap (ODbL), automatic draft
 }
 
+# Everything shown on the maps, with one fixed colour per source (used in every notebook
+# via notebooks/public/data/sources.json). `kind`: data that becomes features, a
+# names-only reference, or a basemap.
+SOURCES = {
+    "guidebook_2025": dict(
+        rank=1, kind="data", colour="#ff006e", label="Guidebook 2025 (Aris Theodoropoulos)",
+        provides="Crag names, sector layout, parking, approaches, walking times: source of truth",
+        licence="© A. Theodoropoulos / Climb Kalymnos; publication only with written permission",
+        url="https://aristheodoropoulos.com/gr/", status="printed copy; Crag Planner (pp. 4-15) + crag index transcribed 2026-12-09; no locations yet"),
+    "field_gps": dict(
+        rank=2, kind="data", colour="#fb5607", label="Own GPS tracks",
+        provides="Walked approach tracks and parking waypoints",
+        licence="own data", url="", status="not started"),
+    "satellite_trace": dict(
+        rank=3, kind="data", colour="#ffbe0b", label="Satellite tracing (QGIS)",
+        provides="Crag outlines and paths drawn on imagery",
+        licence="own data (traced on Esri imagery)", url="", status="not started"),
+    "boltbeta": dict(
+        rank=4, kind="reference", colour="#8338ec", label="Bolt Beta",
+        provides="123 sector names and route counts (no coordinates); used for the checklist",
+        licence="© Bolt Beta / Rebolt Kalymnos", url="https://boltbeta.org/kalymnos",
+        status="retrieved 2026-12-09"),
+    "osm": dict(
+        rank=5, kind="data", colour="#3a86ff", label="OpenStreetMap",
+        provides="Automatic draft: crags, route start points, parking, trail and road network",
+        licence="ODbL 1.0, © OpenStreetMap contributors", url="https://www.openstreetmap.org/copyright",
+        status="downloaded 2026-12-09"),
+    "esri_imagery": dict(
+        rank=None, kind="basemap", colour="#888888", label="Esri World Imagery",
+        provides="Satellite basemap (background only)",
+        licence="© Esri, Maxar, Earthstar Geographics",
+        url="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9", status="live tiles"),
+    "osm_tiles": dict(
+        rank=None, kind="basemap", colour="#888888", label="OpenStreetMap tiles",
+        provides="Street-map basemap (background only)",
+        licence="© OpenStreetMap contributors", url="https://www.openstreetmap.org/copyright",
+        status="live tiles"),
+}
+assert all(SOURCES[k]["rank"] == r for k, r in SOURCE_RANK.items())
+
 # UTM 35N: metric CRS for buffering / distances on Kalymnos (~27 E).
 METRIC_EPSG = 32635
 

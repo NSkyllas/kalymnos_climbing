@@ -1,0 +1,100 @@
+gb_id,crag_id,name,island,in_book,gb_page,gb_page_check,sub_sectors,approach_text,walk_min_low,walk_min_high,boat,approach_extra,routes_upto_5c,routes_6a_6b,routes_6c_7a,routes_7b_up,routes_total,exposure,shade_text,shade_until,shade_after,shade_all_day,shade_partial,season_text,season_months,busy,source
+01,styx,Styx,Kalymnos,True,36,,Olive; François Guillot; Emporios Portal,20-minute walk,20,20,False,,9,38,27,10,84,"S, SE",Until 11:00,11:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+02,kastri,Kastri,Kalymnos,True,48,,Kreissaal,20-minute walk,20,20,False,,17,29,9,2,57,S,Until 12:00,12:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+03,palace,Palace,Kalymnos,True,56,,Thalassa; Baby House,5 to 10-minute walk,5,10,False,,9,20,15,8,52,"S, SE",Until 11:30,11:30,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+04,sikati_cave,Sikati Cave,Kalymnos,True,64,,,30-minute walk,30,30,False,,4,4,13,27,48,N,After 12:00,,12:00,False,False,Autumn and Spring,"3,4,5,9,10,11",2,guidebook_2025
+05,the_beach,The Beach,Kalymnos,True,72,,,20-minute walk,20,20,False,,8,10,6,4,28,NE,After 13:00,,13:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+06,secret_garden,Secret Garden,Kalymnos,True,78,,,20-minute walk,20,20,False,,3,8,22,25,58,N,After 10:00,,10:00,False,False,Spring to Autumn,"3,4,5,6,7,8,9,10,11",3,guidebook_2025
+07,palionisos,Palionisos,Kalymnos,True,88,,,12-minute walk,12,12,False,,22,47,21,0,90,S,Until 11:00,11:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+08,heroes,Heroes,Kalymnos,True,98,,,20-minute walk,20,20,False,,0,10,10,7,27,NW,Until 14:00,14:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+09,prophitis_andreas,Prophitis Andreas,Kalymnos,True,104,,Hercules; Chinese Wall,20-minute walk,20,20,False,,14,19,16,17,66,SW,Until 12:00,12:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+10,skalia,Skalia,Kalymnos,True,116,,Pillar; Hotel California; Balcony; Skalia Cave,15 to 25-minute walk,15,25,False,,14,21,13,20,68,S,Until 12:00,12:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+11,ghost_kitchen,Ghost Kitchen,Kalymnos,True,124,,Atlantis; Utopia; Aegean Islands,20-minute walk,20,20,False,,17,51,38,24,130,"S, W, NW",Until 17:00 at parts,17:00,,False,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+12,cave,Cave,Kalymnos,True,140,,Sevasti,5-minute walk,5,5,False,,14,22,22,5,63,"SW, NW",Until 13:30,13:30,,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+13,galatiani,Galatianí,Kalymnos,True,150,,Reservoir Dogs; Black Forest,30-minute walk,30,30,False,,10,11,18,13,52,S,Until 13:00,13:00,,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+14,noufaro,Noúfaro,Kalymnos,True,158,,Eagle Wall; Magic Wall; Nirvana; Almodóvar,10 to 55-minute walk,10,55,False,,15,48,26,25,114,S,Until 13:00,13:00,,False,False,September to May,"9,10,11,12,1,2,3,4,5",2,guidebook_2025
+15,belgian_chocolates,Belgian Chocolates,Kalymnos,True,176,verify,Dalle à Patouche; Fotisi Wall,15 to 20-minute walk,15,20,False,,15,21,12,9,57,SE,Until 11:00,11:00,,False,False,November to May,"11,12,1,2,3,4,5",2,guidebook_2025
+16,arhi,Arhi,Kalymnos,True,182,verify,Chäpi; Balcony Helvetia,6 to 20-minute walk,6,20,False,,22,67,25,52,166,S,Until 14:00 at parts,14:00,,False,True,November to May,"11,12,1,2,3,4,5",3,guidebook_2025
+17,sea_breeze,Sea Breeze,Kalymnos,True,202,verify,White Wine Wall; Great Canyon; Apache Gorge,5 to 8-minute walk,5,8,False,,38,49,49,18,154,"S, SE","Until 10:30, later at parts",10:30,,False,True,November to May,"11,12,1,2,3,4,5",2,guidebook_2025
+18,star_wall,Star Wall,Kalymnos,True,220,verify,,10-minute walk,10,10,False,,5,27,0,0,32,SE,After 16:00,,16:00,False,False,November to May,"11,12,1,2,3,4,5",1,guidebook_2025
+19,arginonta,Arginonta,Kalymnos,True,224,,,5 to 10-minute walk,5,10,False,,35,42,27,14,118,"S, SW",Until 13:30,13:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+20,arginonta_skyline,Arginonta Skyline,Kalymnos,True,240,,Ovoland; Little Verdon; Piccalia,10 to 30-minute walk,10,30,False,,23,34,16,6,79,S,Until 13:00,13:00,,False,False,Autumn to Spring,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+21,arginonta_valley,Arginonta Valley,Kalymnos,True,250,,Black Buddha; Comic Tree,5 to 25-minute walk,5,25,False,,37,60,20,26,143,N,After 11:30,,11:30,False,False,April to November,"4,5,6,7,8,9,10,11",3,guidebook_2025
+22,summertime,Summertime,Kalymnos,True,258,verify,Local Freezer; Magoulias; Summer Wine; Nikoleta; Big Shadow,3 to 45-minute walk,3,45,False,,20,29,18,46,113,NE,After 13:00,,13:00,False,False,April to October,"4,5,6,7,8,9,10",3,guidebook_2025
+23,dolphin_bay,Dolphin Bay,Kalymnos,True,286,,,5 to 10-minute walk,5,10,False,,22,12,2,0,36,S,Until 10:00,10:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+24,kasteli,Kasteli,Kalymnos,True,292,,,7 to 10-minute walk,7,10,False,,20,12,0,3,35,"N, W","Until 13:00, later at parts",13:00,,False,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+25,north_cape,North Cape,Kalymnos,True,298,,,5 to 12-minute walk,5,12,False,,10,25,10,11,56,S,Until 11:00,11:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+26,school,School,Kalymnos,True,306,,Aegean Sea Wall,20 to 25-minute walk,20,25,False,,20,8,8,9,45,S,Until 12:00,12:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+27,odyssey,Odyssey,Kalymnos,True,314,,,8-minute walk,8,8,False,,19,22,22,49,112,NW,Until 15:00,15:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+28,olympic_wall,Olympic Wall,Kalymnos,True,330,,Ocean Dream; Space Terrace; Nemo,30 to 45-minute walk,30,45,False,,5,27,30,28,90,S,Until 13:00,13:00,,False,False,October to April,"10,11,12,1,2,3,4",2,guidebook_2025
+29,iliada,Iliada,Kalymnos,True,342,,Emilio; Muses; Afghan Corridor,18 to 25-minute walk,18,25,False,,15,36,23,22,96,S,Until 13:00,13:00,,False,False,October to May,"10,11,12,1,2,3,4,5",2,guidebook_2025
+30,jurassic_park,Jurassic Park,Kalymnos,True,356,verify,,45 to 50-minute walk,45,50,False,,0,2,9,16,27,SW,Until 13:00,13:00,,False,False,October to May,"10,11,12,1,2,3,4,5",1,guidebook_2025
+31,spartacus,Spartacus,Kalymnos,True,362,verify,,25-minute walk,25,25,False,,1,6,9,13,29,N,"Until 15:00, later at parts",15:00,,False,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+32,spartan_wall,Spartan Wall,Kalymnos,True,368,verify,,25-minute walk,25,25,False,,8,5,7,15,35,NW,Until 14:30,14:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+33,afternoon,Afternoon,Kalymnos,True,374,verify,,20-minute walk,20,20,False,,12,12,19,6,49,NW,Until 16:00,16:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+34,grande_grotta,Grande Grotta,Kalymnos,True,382,verify,,20-minute walk,20,20,False,,1,3,8,12,24,SW,Until 14:30,14:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+35,panorama,Panorama,Kalymnos,True,388,verify,,25-minute walk,25,25,False,,2,9,30,24,65,W,Until 13:30,13:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+36,ivory_tower,Ivory Tower,Kalymnos,True,396,,Stankill,25 to 30-minute walk,25,30,False,,13,22,11,14,60,W,Until 15:30,15:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+37,kalydna,Kalydna,Kalymnos,True,406,,,20-minute walk,20,20,False,,0,11,21,29,61,W,Until 14:30,14:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+38,poets,Poets,Kalymnos,True,414,,Iannis; Cœur D'Armeos; White Shark; Meltemi; Zeus,15-minute walk,15,15,False,,12,71,61,43,187,W,"Until 13:00, later at parts",13:00,,False,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+39,gerakios,Gerakios,Kalymnos,True,436,,Spitfire; Rainbow Wall; Under the Rainbow; Upper Cave; Yamas,15 to 40-minute walk,15,40,False,,7,32,14,16,69,S,Until 12:30,12:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+40,trois_ilots,Trois Îlots,Kalymnos,True,446,,,20-minute walk,20,20,False,,19,46,1,0,66,S,Until 12:30,12:30,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",3,guidebook_2025
+41,symplegades,Symplegades,Kalymnos,True,456,,Mystery; Ourania Cave,10 to 15-minute walk,10,15,False,,16,29,29,15,89,"N, E, S",All day at parts,,,True,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+42,monastery,Monastery,Kalymnos,True,470,,,30-minute walk,30,30,False,,4,11,9,1,25,S,Until 12:00,12:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+43,saint_photis,Saint Photis,Kalymnos,True,474,,,35-minute walk,35,35,False,,3,23,12,23,61,W,"Until 14:30, later at parts",14:30,,False,True,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+44,dodoni,Dodoni,Kalymnos,True,482,,,10-minute walk,10,10,False,,3,12,3,0,18,SW,Until 13:30,13:30,,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+45,aghios_mamas,Aghios Mamas,Kalymnos,True,486,,La Vague; Twin Caves,10 to 25-minute walk,10,25,False,,1,5,5,13,24,"NW, W","Until 13:00, later at parts",13:00,,False,True,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+46,vathy,Vathy,Kalymnos,True,492,,Rina; DWS; Puerto Escondido; Little Eden,25-minute walk (Rina) or boat to other sectors,25,25,True,,6,32,17,8,63,"E, W","Until 12:30, after 12:00",12:30,12:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",2,guidebook_2025
+47,e_t,E.T.,Kalymnos,True,504,,Koukouvas,20 to 30-minute walk,20,30,False,,0,13,6,8,27,"NE, N",After 12:30,,12:30,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+48,griffig,Griffig,Kalymnos,True,508,,,20-minute walk,20,20,False,,8,11,8,12,39,N,All day,,,True,False,March to November,"3,4,5,6,7,8,9,10,11",3,guidebook_2025
+49,milianos,Milianos,Kalymnos,True,516,,,15 to 20-minute walk,15,20,False,,13,37,22,3,75,"S, SE","Until 12:00, after 13:00",12:00,13:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+50,pezonda,Pezonda,Kalymnos,True,522,,Eora Cave; Lemon Crumble Wall; Valhalla; Peanut Wall; Great Escape,20-minute walk,20,20,False,,7,11,17,18,53,"E, NE",After 13:00,,13:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",2,guidebook_2025
+51,three_caves,Three Caves,Telendos,True,536,,,30-minute walk,30,30,False,,3,13,6,7,29,E,After 13:00,,13:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+52,telendos_north_face,Telendos North Face,Telendos,True,540,,,50 to 80-minute walk,50,80,False,,0,2,0,0,2,N,After 09:00,,09:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+53,saint_constantine,Saint Constantine,Telendos,True,542,,Tower of Power; Lost World; Purgatory; Falcon Kingdom; Underworld; Stronghold,Boat and 20-minute walk,20,20,True,,2,32,19,17,70,NE,After 13:00,,13:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+54,miltiadis,Miltiadis,Telendos,True,550,,,Boat and 10 to 15-minute walk,10,15,True,,19,8,4,0,31,NE,After 13:00,,13:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+55,eros,Eros,Telendos,True,554,,Hocki Klocki,Boat and 15-minute walk,15,15,True,,0,11,9,4,24,NE,After 12:00,,12:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+56,irox,Irox,Telendos,True,560,,,Boat and 5-minute walk,5,5,True,,17,8,9,5,39,NE,After 14:00,,14:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",2,guidebook_2025
+57,glaros,Glaros,Telendos,True,566,,,"Boat and 20-minute walk, short via ferrata",20,20,True,via ferrata,3,5,3,8,19,N,Until 17:00,17:00,,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+58,pescatore,Pescatore,Telendos,True,568,,Zoidis,Boat and 10-minute walk,10,10,True,,4,14,11,9,38,NW,Until 16:00,16:00,,False,False,March to November,"3,4,5,6,7,8,9,10,11",2,guidebook_2025
+59,lambda,Lambda,Telendos,True,574,,,Boat and 25-minute walk,25,25,True,,16,18,7,1,42,NW,Until 13:30,13:30,,False,False,March to November,"3,4,5,6,7,8,9,10,11",2,guidebook_2025
+60,crystal_cave,Crystal Cave,Telendos,True,580,,,Boat and 35-minute walk,35,35,True,,0,1,2,11,14,S,Until 10:00,10:00,,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+61,telendos_south_face,Telendos South Face,Telendos,True,582,,Multi-pitches,Boat and 30-minute walk,30,30,True,,0,7,1,0,8,S,Until 11:00,11:00,,False,False,September to May,"9,10,11,12,1,2,3,4,5",2,guidebook_2025
+A01,kefala,Kefala,Kalymnos,False,,,,20-minute walk,20,20,False,,3,3,0,0,6,SE,After 18:00,,18:00,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A02,sophie,Sophie,Kalymnos,False,,,,20-minute walk,20,20,False,,2,9,1,1,13,S,Until 12:00,12:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A03,vasilissa,Vasilissa,Kalymnos,False,,,,15 to 30-minute walk,15,30,False,,29,13,2,0,44,S,Until 11:00,11:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A04,ilias_pillar,Ilias Pillar,Kalymnos,False,,,,25-minute walk,25,25,False,,11,0,1,0,12,S,Until 11:00,11:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A05,gary_s,Gary's,Kalymnos,False,,,,12-minute walk,12,12,False,,11,7,1,0,19,S,Until 11:30,11:30,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A06,exo_syki,Exo Syki,Kalymnos,False,,,,35-minute walk,35,35,False,,14,1,0,0,15,N,After 15:00,,15:00,False,False,April to November,"4,5,6,7,8,9,10,11",1,guidebook_2025
+A07,kardama,Kardama,Kalymnos,False,,,,15-minute boat from Palionisos,,,True,,0,18,0,0,18,E,After 13:00,,13:00,False,False,April to November,"4,5,6,7,8,9,10,11",1,guidebook_2025
+A08,elephant_slide,Elephant Slide,Kalymnos,False,,,,15-minute walk,15,15,False,,18,3,0,0,21,"W, NE",Until 12:00,12:00,,False,False,"Autumn, Spring","3,4,5,9,10,11",1,guidebook_2025
+A09,red_wine_wall,Red Wine Wall,Kalymnos,False,,,,2-minute walk,2,2,False,,0,10,2,0,12,S,Until 10:00,10:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A10,stan_lee,Stan Lee,Kalymnos,False,,,,10-minute walk,10,10,False,,4,21,4,0,29,E,After 14:00,,14:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A11,kryptos,Kryptos,Kalymnos,False,,,,75-minute walk,75,75,False,,3,11,8,3,25,E,After 14:00,,14:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+A12,haute_gorge,Haute Gorge,Kalymnos,False,,,,60-minute walk,60,60,False,,0,4,5,0,9,E,After 14:00,,14:00,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+A13,jagerwand,Jägerwand,Kalymnos,False,,,,15-minute walk,15,15,False,,6,7,0,0,13,SW,Until 13:00,13:00,,False,False,November to March,"11,12,1,2,3",1,guidebook_2025
+A14,swan_song,Swan Song,Kalymnos,False,,,,20-minute walk,20,20,False,,0,1,2,1,4,NW,Until 18:00,18:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A15,highlands,Highlands,Kalymnos,False,,,,15-minute walk,15,15,False,,1,2,0,0,3,N,After 13:00,,13:00,False,False,April to November,"4,5,6,7,8,9,10,11",1,guidebook_2025
+A16,springtime,Springtime,Kalymnos,False,,,,No walking (roadside),0,0,False,roadside,9,0,0,0,9,N,After 11:00,,11:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A17,apollo,Apollo,Kalymnos,False,,,,2-minute walk,2,2,False,,11,4,0,0,15,S,Until 12:00,12:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A18,peter,Peter,Kalymnos,False,,,,12-minute walk,12,12,False,,4,3,2,0,9,S,Until 12:00,12:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A19,little_italy,Little Italy,Kalymnos,False,,,,20-minute walk,20,20,False,,14,0,0,0,14,S,Until 12:00,12:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A20,pyramid,Pyramid,Kalymnos,False,,,,20-minute walk,20,20,False,,6,4,3,1,14,"S, SW",Until 13:00,13:00,,False,False,October to May,"10,11,12,1,2,3,4,5",1,guidebook_2025
+A21,hump_piste,Hump Piste,Kalymnos,False,,,,25-minute walk,25,25,False,,9,6,3,0,18,S,Until 11:30,11:30,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A22,austrians,Austrians,Kalymnos,False,,,,15-minute walk,15,15,False,,0,3,2,5,10,W,Until 16:00,16:00,,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A23,pythari,Pythari,Kalymnos,False,,,,60-minute walk,60,60,False,,3,5,2,0,10,S,Until 11:30,11:30,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A24,vlychadia,Vlychadia,Kalymnos,False,,,,8-minute walk,8,8,False,,4,4,0,0,8,N,After 11:00,,11:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A25,psili_riza,Psili Riza,Kalymnos,False,,,,60-minute walk,60,60,False,,0,3,9,19,31,S,Until 13:00,13:00,,False,False,November to April,"11,12,1,2,3,4",1,guidebook_2025
+A26,prophet_elias,Prophet Elias,Kalymnos,False,,,,15-minute walk,15,15,False,,0,2,3,4,9,SW,Until 12:30,12:30,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A27,saint_george,Saint George,Kalymnos,False,,,,10-minute walk,10,10,False,,2,6,3,0,11,E,After 15:00,,15:00,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+A28,cross,Cross,Kalymnos,False,,,,15-minute walk,15,15,False,,0,0,1,0,1,SE,After 17:00,,17:00,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+A29,je_t_aime,Je T'Aime,Kalymnos,False,,,,3 to 10-minute walk,3,10,False,,23,15,6,3,47,"SE, S",After 16:00,,16:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A30,julian,Julian,Kalymnos,False,,,,8 to 10-minute walk,8,10,False,,23,7,2,0,32,SE,Until 10:00,10:00,,False,False,October to April,"10,11,12,1,2,3,4",1,guidebook_2025
+A31,rockland,Rockland,Kalymnos,False,,,,30-minute walk,30,30,False,,6,8,9,10,33,W,Until 14:00,14:00,,False,False,October to May,"10,11,12,1,2,3,4,5",1,guidebook_2025
+A32,magic_roundabout,Magic Roundabout,Telendos,False,,,,Boat and 15-minute walk,15,15,True,,0,3,2,0,5,NW,Until 13:30,13:30,,False,False,March to November,"3,4,5,6,7,8,9,10,11",1,guidebook_2025
+A33,princess_canyon,Princess Canyon,Telendos,False,,,,Boat and 40-minute walk,40,40,True,,0,6,10,11,27,"S, N","Varies, all day at parts",,,True,True,"Spring, Autumn","3,4,5,9,10,11",1,guidebook_2025
+A34,crescendo,Crescendo,Telendos,False,,,,Boat and 60-minute walk plus fixed rope,60,60,True,fixed rope,0,0,0,7,7,S,Until 11:00,11:00,,False,False,September to May,"9,10,11,12,1,2,3,4,5",1,guidebook_2025
+A35,inspiration,Inspiration,Telendos,False,,,,60-minute walk,60,60,False,,2,1,3,7,13,S,Until 13:00,13:00,,False,False,"Spring, Autumn","3,4,5,9,10,11",1,guidebook_2025
+A36,titan_towers,Titan Towers,Telendos,False,,,,45-minute walk,45,45,False,,1,2,2,1,6,S,Until 10:00,10:00,,False,False,"Spring, Autumn","3,4,5,9,10,11",1,guidebook_2025
+A37,snow_white,Snow White,Telendos,False,,,,12-minute walk,12,12,False,,6,6,4,1,17,SE,After 16:00,,16:00,False,False,Year-round,"1,2,3,4,5,6,7,8,9,10,11,12",1,guidebook_2025
+A38,pserimos,Pserimos,Pserimos,False,,,,15 to 20-minute walk from Pserimos port,15,20,False,,9,2,0,0,11,NW,Until 14:00,14:00,,False,False,April to October,"4,5,6,7,8,9,10",1,guidebook_2025

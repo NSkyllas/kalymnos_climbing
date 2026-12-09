@@ -9,7 +9,8 @@ is a key of SOURCE_RANK (guidebook_2025 = 1 wins over everything; osm = 5 is las
   parking  all sources, but a point within 40 m of a better-ranked point is dropped.
 
 Out: data/geo/{crags,parking,paths}.geojson, data/geo/coverage.csv (one row per sector,
-Bolt Beta list + any extra crag found), and copies in notebooks/public/ for the notebooks.
+Bolt Beta list + any extra crag found), and copies in notebooks/public/ for the notebooks
+(plus sources.json: source metadata and colours from common.SOURCES).
 """
 from __future__ import annotations
 
@@ -19,7 +20,9 @@ import shutil
 from pyproj import Transformer
 from shapely.geometry import shape
 
-from common import GEO, INTERIM, LAYERS, PUBLIC, REFERENCE, SOURCE_RANK, METRIC_EPSG, read_fc, slug, write_fc
+import json
+
+from common import GEO, INTERIM, LAYERS, PUBLIC, REFERENCE, SOURCE_RANK, SOURCES, METRIC_EPSG, read_fc, slug, write_fc
 
 FWD = Transformer.from_crs(4326, METRIC_EPSG, always_xy=True).transform
 PARKING_DEDUP_M = 40
@@ -109,8 +112,9 @@ def publish():
     for layer in LAYERS:
         shutil.copy(GEO / f"{layer}.geojson", dst / f"{layer}.geojson")
     shutil.copy(GEO / "coverage.csv", dst / "coverage.csv")
+    (dst / "sources.json").write_text(json.dumps(SOURCES, ensure_ascii=False, indent=1))
     for src in SOURCE_RANK:
-        for p in (INTERIM / src).glob("*.geojson"):
+        for p in [*(INTERIM / src).glob("*.geojson"), *(INTERIM / src).glob("*.csv")]:
             (dst / src).mkdir(exist_ok=True)
             shutil.copy(p, dst / src / p.name)
 

@@ -7,6 +7,158 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     26.930572,
+     37.049504
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p01",
+    "name": "Styx",
+    "serves": "01",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.934601,
+     37.047559
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p02",
+    "name": "Kastri",
+    "serves": "02",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.947709,
+     37.043561
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p03",
+    "name": "Palace",
+    "serves": "03",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.952091,
+     37.050397
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p04",
+    "name": "Sikati Cave",
+    "serves": "04",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9571,
+     37.051531
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p05_06",
+    "name": "The Beach / Secret Garden",
+    "serves": "05;06",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.972497,
+     37.042513
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p07",
+    "name": "Palionisos",
+    "serves": "07",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.952927,
+     37.04348
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p08_09",
+    "name": "Heroes / Prophitis Andreas",
+    "serves": "08;09",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.957804,
+     37.033891
+    ]
+   },
+   "properties": {
+    "parking_id": "gb_p10",
+    "name": "Skalia",
+    "serves": "10",
+    "kind": "approach start (crag page GPS)",
+    "source": "guidebook_2025",
+    "date_mapped": "2026-12-09",
+    "source_rank": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      27.025197,
      36.975313
     ]
@@ -225,25 +377,6 @@
     "name": "",
     "access": "",
     "osm_ref": "way/372572927",
-    "source": "osm",
-    "date_mapped": "2026-12-09",
-    "source_rank": 5
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     26.953011,
-     37.04345
-    ]
-   },
-   "properties": {
-    "parking_id": "osm_w372580954",
-    "name": "",
-    "access": "",
-    "osm_ref": "way/372580954",
     "source": "osm",
     "date_mapped": "2026-12-09",
     "source_rank": 5

@@ -1,0 +1,11 @@
+gb_id,name,lat,lon,printed_as,scan,notes
+01,Styx,37.049504,26.930572,"37.049504, 26.930572",crag_01_styx_gps.jpeg,
+02,Kastri,37.047559,26.934601,"37.047559, 26.934601",crag_02_kastri_gps.jpeg,
+03,Palace,37.043561,26.947709,"37.043561, 26.947709",crag_03_palace_gps.jpeg,
+04,Sikati Cave,37.050397,26.952091,"37.050397, 26.952091",crag_04_sikati_cave_gps.jpeg,
+05,The Beach,37.051531,26.957100,"37.051531, 26.957100",crag_05_the_beach_gps.jpeg,
+06,Secret Garden,37.051531,26.957100,"37.051531, 26.957100",crag_06_secret_garden_gps.jpeg,identical to 05 as printed
+07,Palionisos,37.042513,26.972497,"37.042513, 26.972497",crag_07_palionisos_gps.jpeg,93 m from nearest OSM road; on a trail
+08,Heroes,37.04348,26.952927,"37.04348, 26.952927",crag_08_heroes_gps.jpeg,only 5 decimals printed; 4 m from 09
+09,Prophitis Andreas,37.043448,26.952927,"37.043448, 26.952927",crag_09_prophitis_andreas_gps.jpeg,
+10,Skalia,37.033891,26.957804,"37.033891, 26.957804",crag_10_skalia_gps.jpeg,
